@@ -1,0 +1,10 @@
+
+// V17.17 — aliases are metadata, not new study records.
+const alias1717=[
+[/^ortografia oficial$/,/^ortografia(?: oficial)?$/], [/^gestao eletronica documentos$|^ged$/,/^gestao eletronica documentos$|^ged$/], [/^descentralizacao desconcentracao administrativa$/,/^descentralizacao(?: administrativa)?$|^desconcentracao(?: administrativa)?$/], [/^anulacao revogacao autotutela$/,/^anulacao$|^revogacao$|^autotutela$|^anulacao revogacao$/], [/^cargo emprego funcao publica$/,/^cargos? empregos? funcoes? publicas?$|^cargo emprego funcao publica$/], [/^operacoes conjuntos numericos$/,/^conjuntos numericos$|^operacoes conjuntos numericos$/], [/^nocoes probabilidade$/,/^probabilidade$|^nocoes probabilidade$/], [/^uso correto sinais pontuacao$/,/^emprego sinais pontuacao$|^uso sinais pontuacao$/], [/^aplicacao penalidades$/,/^penalidades sancoes administrativas$|^sancoes administrativas$/], [/^processos rescisao$|^rescisao contratual$/,/^extincao contrato$|^rescisao contratual$/], [/^gestao qualidade$/,/^gestao qualidade$/], [/^gestao processos$/,/^gestao processos$/]];
+const n1717=v=>norm1714(v).replace(/\b(?:e|em|no|na|com)\b/g,' ').replace(/\s+/g,' ').trim();
+const disc1717old=disc75;disc75=function(v){let k=norm61(v);if(/organizacao e controle de documentos|arquivologia/.test(k)){let d=names.findIndex((n,i)=>/arquivologia/.test(norm61(n))&&masterActive121(i));if(d>=0)return d}return disc1717old(v)};
+const build1717old=build1712;build1712=function(){let idx=build1717old();idx.alias17=new Map();for(let [d,p] of idx.pools){let m=new Map();for(let a of p.items){let k=n1717(a.t.t);if(!m.has(k))m.set(k,[]);m.get(k).push(a)}idx.alias17.set(d,m)}return idx};
+
+const parse1717old=flow21.current("parse75");flow21.use("parse75","68-3955",function(raw){return parse1717old(String(raw).replace(/(\/\d{4})\s*\.\s*(?=\d{1,2}\s+(?:Processo Administrativo|Transparência|Proteção|Ética|Improbidade))/gi,'$1. '))});
+rematch79=function(i){let d=draft77(i),idx=build1712(),n=0;for(let x of d.rows||[]){if(x.manual79)continue;let a=classify1712(x,idx);Object.assign(x,a);if(a.ids.length)n++}store77();return n};

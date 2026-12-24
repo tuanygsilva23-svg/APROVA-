@@ -1,0 +1,6 @@
+
+function dashScopes52(){let v=dash172.scope,valid=['base',...s.contests.map(c=>String(c.id))];if(v==='focus52')return focusIds52().length?focusIds52():['base'];if(v==='all52')return valid;if(v==='custom52')return (dash172.selected52||[]).filter(x=>valid.includes(x));return valid.includes(String(v))?[String(v)]:['base']}
+function dashPicker52(){return `<details class="scopePicker52" open><summary>Editais selecionados (${dashScopes52().length})</summary>${[['base','Edital Mestre'],...s.contests.map(c=>[String(c.id),c.name||c.org])].map(([id,n])=>`<label><input type="checkbox" data-id="${esc(id)}" ${dashScopes52().includes(id)?'checked':''} onchange="dashToggle52(this.dataset.id,this.checked)">${esc(n)}</label>`).join('')}</details>`}
+function dashToggle52(id,on){let a=new Set(dash172.selected52||[]);on?a.add(id):a.delete(id);dash172.selected52=[...a];render()}
+let cache52=null;function focusPlanIds52(){if(cache52)return cache52;let a=focusIds52();return new Set((a.length?a.flatMap(rows171):rows171('base')).map(t=>String(t.id)))}
+const render52=flow21.current("render");flow21.use("render","113-1066",function(){if(s.scope95==='focus52')cache52=focusPlanIds52();try{return render52.apply(this,arguments)}finally{cache52=null}});

@@ -1,0 +1,7 @@
+
+function short1714(ts){let a=ts.map(t=>t.t),p=path83(ts[0]);return (ts.length>1?p[0]+' · '+a.slice(0,3).join(', ')+(a.length>3?' · +'+(a.length-3):''):p.slice(-2).join(' › '))}
+function norm1714(v){return norm61(v).replace(/\b(?:dos|das|do|da|de|os|as|o|a)\b/g,' ').replace(/\batos\b/g,'ato').replace(/\badministrativos\b/g,'administrativo').replace(/\bpoderes\b/g,'poder').replace(/\bcontratos\b/g,'contrato').replace(/\s+/g,' ').trim()}
+function law1714(v){let m=String(v).match(/\b(lei|decreto|resolu[cç][aã]o)\s*(?:n[º°o.]?\s*)?([\d.]+)\s*\/\s*(\d{2,4})/i);return m?norm61(m[1])+':'+m[2].replace(/\./g,'')+':'+m[3].slice(-2):''}
+const parse1714old=flow21.current("parse75");flow21.use("parse75","65-661",function(raw){let a=parse1714old(raw.replace(/(\/\d{4}|\bartigos?\s+\d+\s+a\s+\d+)\.(?=\d{1,2}\s+(?:Lei|Decreto|Resolu|CRFB))/gi,'$1. '));let out=[],seen=new Set();for(let x of a){let k=norm61(x.d)+'|'+x.p.map(norm61).join('|');if(seen.has(k))continue;seen.add(k);out.push(x)}return out});
+const build1714old=build1712;build1712=function(){let idx=build1714old();idx.norm=new Map();idx.laws=new Map();for(let [d,p] of idx.pools){for(let a of p.items){let k=d+'|'+norm1714(a.t.t);if(!idx.norm.has(k))idx.norm.set(k,[]);idx.norm.get(k).push(a);for(let v of [a.t.t,...path52(a.t)]){let l=law1714(v);if(l){if(!idx.laws.has(l))idx.laws.set(l,new Set());idx.laws.get(l).add(a.t.id)}}}}return idx};
+

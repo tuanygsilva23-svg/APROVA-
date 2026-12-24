@@ -1,0 +1,16 @@
+
+function orphan55(preserveHistory=false){
+ const active=new Set(s.contests.map(c=>String(c.id))), keep=new Set(s.contests.flatMap(c=>c.linked||[]).map(String));
+ for(const t of s.topics)if(!t.contestId||active.has(String(t.contestId)))for(const id of t.baseIds||[])keep.add(String(id));
+ const refs=x=>[x.topicId,...(x.group30?.ids||[])].filter(Boolean).map(String);
+ if(preserveHistory)for(const x of [...(s.logs||[]),...(s.plans||[]),...(s.errorNotes||[])])for(const id of refs(x))keep.add(id);
+ const removed=new Set(s.topics.filter(t=>t.contestId&&!active.has(String(t.contestId))&&!keep.has(String(t.id))).map(t=>String(t.id)));
+ if(!removed.size)return 0;
+ s.topics=s.topics.filter(t=>!removed.has(String(t.id)));
+ if(!preserveHistory){const bad=x=>refs(x).some(id=>removed.has(id));s.plans=(s.plans||[]).filter(x=>!bad(x));s.logs=(s.logs||[]).filter(x=>!bad(x));s.errorNotes=(s.errorNotes||[]).filter(x=>!bad(x));}
+ return removed.size;
+}
+const remove55=removeContest;removeContest=async function(i){const c=s.contests[i];if(!c)return;const result=await remove55.apply(this,arguments);if(!s.contests.some(x=>String(x.id)===String(c.id))){if(orphan55(true)){persist16();render()}}return result};
+const tips55={"Meu Dia": "O que preciso realizar hoje?", "Planejamento": "O que, quando e quanto estudar?", "Meu edital": "O que preciso estudar?", "Meus concursos": "Para quais concursos estou me preparando?", "Legislações": "Quais normas exclusivas dos meus concursos preciso estudar?", "Revisões": "Quais conteúdos preciso revisar?", "Questões": "Quais foram meus resultados nos exercícios?", "Caderno de erros": "Onde estou errando e o que preciso corrigir?", "Desempenho": "Qual é a qualidade da minha aprendizagem?", "Dashboard": "Como está minha preparação e onde devo concentrar meus esforços?", "Metas e configurações": "Como quero que o APROVA+ funcione?"};
+(()=>{let tip=document.createElement('div');tip.id='tip55';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.append(tip);let timer,active;const hide=()=>{clearTimeout(timer);tip.hidden=true;active=null};function show(b){hide();let name=b.querySelector('.navtext')?.textContent.trim()||b.textContent.trim();let text=tips55[name];if(!text)return;active=b;timer=setTimeout(()=>{if(!b.isConnected)return;let title=document.createElement('div'),body=document.createElement('div');title.className='tipTitle56';body.className='tipBody56';title.textContent=name;body.textContent=text;tip.replaceChildren(title,body);tip.hidden=false;let r=b.getBoundingClientRect();tip.style.left=Math.max(4,Math.min(r.right+7,innerWidth-tip.offsetWidth-5))+'px';tip.style.top=Math.max(4,Math.min(r.top+(r.height-tip.offsetHeight)/2,innerHeight-tip.offsetHeight-5))+'px'},400)}let nav=document.getElementById('nav');nav.addEventListener('pointerover',e=>{if(e.pointerType==='touch')return;let b=e.target.closest('button');if(b&&b!==active)show(b)});nav.addEventListener('pointerout',e=>{if(active&&!active.contains(e.relatedTarget))hide()});nav.addEventListener('focusin',e=>{if(e.target.matches('button'))show(e.target)});nav.addEventListener('focusout',hide);nav.addEventListener('click',hide);window.addEventListener('resize',hide);})();
+if(!s.orphanMigration55&&!s.timer){let n=orphan55(false);s.orphanMigration55=true;persist16();}
