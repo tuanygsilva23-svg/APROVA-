@@ -1,0 +1,6 @@
+
+// Contextual matching: require every substantive term, and a unique base path.
+function words82(v){return norm61(String(v||'').replace(/^\s*\d+(?:\.\d+)*[.)]?\s+/,'').replace(/\s+\d+\.?$/,'')).split(' ').filter(w=>w&&!['de','da','do','das','dos','e','a','o','as','os','em','no','na','ou'].includes(w)).map(w=>w.length>4&&w.endsWith('s')?w.slice(0,-1):w)}
+function covers82(q,v){let a=words82(q),b=words82(v),joined=b.join('');return a.length>0&&a.every(w=>b.includes(w));}
+function contextual82(x){let d=disc75(x.d);if(d<0)return [];let leaf=String(x.p.at(-1)||''),q=words82(leaf),parents=x.p.slice(0,-1),ts=s.topics.filter(t=>base79(t,d));if(!q.length)return [];let parent=parents.at(-1)||'',generic=q.length===1;let hits=ts.filter(t=>{let path=path52(t),text=[...path,t.t].join(' ');if(!covers82(leaf,text))return false;if(generic)return !!parent&&covers82(parent,text)&&covers82(leaf,t.t);return covers82(leaf,t.t)|| (parent&&covers82(parent,text));});if(hits.length===1)return hits;return [];}
+const before82=rematch79;rematch79=function(i){let n=before82(i),d=draft77(i);for(let x of d.rows||[]){if(x.manual79||x.mode==='link')continue;let ts=contextual82(x);if(ts.length){x.ids=ts.map(t=>t.id);x.mode='link';x.use=true;n++}}d.matchVersion82=1;store77();return n};

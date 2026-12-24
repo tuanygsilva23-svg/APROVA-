@@ -1,0 +1,75 @@
+const crypto=globalThis.crypto??require('node:crypto').webcrypto
+const vm=require('vm'),fs=require('fs'),b=process.argv[2]?JSON.parse(fs.readFileSync(process.argv[2])):{},scripts=[...fs.readFileSync('APROVA-mais-v21-11.html','utf8').matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)]
+let data=JSON.stringify(b),el=()=>new Proxy({style:{},options:[],dataset:{},children:[],classList:{add(){},remove(){},toggle(){},contains(){return false}},querySelector:()=>null,querySelectorAll:()=>[],innerHTML:'',textContent:'',value:'',getBoundingClientRect:()=>({width:800,height:200}),getContext:()=>null},{get:(o,k)=>k in o?o[k]:()=>{}})
+let els={},doc=el();doc.getElementById=k=>els[k]??=el();doc.createElement=el;doc.body=el();doc.documentElement=el();doc.head=el()
+doc.createTreeWalker=()=>({nextNode:()=>null});doc.querySelector=k=>k.includes('contest48')||k.includes('restore77')?null:el();let ctx={scrollTo(){},NodeFilter:{SHOW_TEXT:4},document:doc,console,storage187:{read:()=>data,write:x=>{data=x},mode:()=>'IndexedDB'},location:{protocol:'file:'},navigator:{},localStorage:{getItem:()=>null,setItem(){}},matchMedia:()=>({matches:false}),requestAnimationFrame(){},addEventListener(){},setInterval(){},setTimeout(){},alert(){},confirm:()=>true,MutationObserver:class{observe(){}},crypto,URL,Blob,structuredClone,performance,queueMicrotask(){},innerWidth:1280,innerHeight:900}
+ctx.TextEncoder=TextEncoder;ctx.window=ctx;vm.createContext(ctx)
+let run=x=>vm.runInContext(x,ctx,{timeout:150000})
+const assert=require('assert')
+for(const [_,a,v] of scripts){
+ if(a.includes('application/json'))els[a.match(/id="([^"]+)/)[1]]={textContent:v}
+ else if(!a.includes('application/')&&!v.includes('storage187.init()')&&!v.includes('const storage187='))run(v)
+}
+for(let [_,a,v] of scripts)if(a.includes('x-aprova'))run(v.replace('function schedule07(config){','window.schedule07=schedule07; function schedule07(config){'))
+run("install61();render();configTab='Backup e segurança'")
+console.log(run("[s.topics.length,s.contests.length,s.logs.length,names.length,cfg16().includes('Histórico local')]"))
+assert(run("cfg16().includes('Histórico local')"))
+for(const val of ['null','true','""','undefined'])assert.throws(()=>run('Backup21.validate({...s,topics:[{...s.topics[0],d:'+val+'}]})'))
+for(const k of ['assetV21','__proto__','constructor','prototype'])assert.throws(()=>run('Backup21.validate({...s,notes:[{["'+k+'"]:0}]})'))
+assert(run("key182('Resolução COFEN 700/2022')===key182('Resolução 700/2022 COFEN')"))
+assert(run("key182('IN RFB 2.000/2020')===key182('Instrução Normativa RFB nº 2000/2020')"))
+assert(run("key182('Lei Estadual 9.999/2020')!==key182('Lei Municipal 9.999/2020')"))
+assert(run("key182('Lei Municipal 9.999/2020 Recife')!==key182('Lei Municipal 9.999/2020 Natal')"))
+assert(run(`(()=>{
+ const m=new Map([['t','Fiscal'],['v','Fiscal'],['q','Outra']])
+ const l={topicId:'group30:'+JSON.stringify([1,'Tema',['a','v']]),n:80,a:75}
+ const links=[{id:'t',baseIds:['a']}]
+ const z=metrics21(m,links,[l])
+ return z.get('Fiscal').join()==='80,75'&&metrics21(m,links,[{...l,topicId:'group30:'+JSON.stringify([1,'Tema',['a','q']])}]).size===0
+})()`))
+assert(run(`(()=>{
+ const tmp=s
+ try{
+ s={eq213:{'1|a':['m1','m2'],'2|b':['m1']},contests:[{id:'a',rf20:1},{id:'b',rf20:2}],topics:['m1','m2','a','b'].map((id,i)=>({id,done:i!==2,was213:true,...(i>1?{contestId:id,rKey20:id}:{})}))}
+ sync213();sync213()
+ return s.topics.map(t=>t.done).join()==='true,true,false,true'
+ }finally{s=tmp}
+})()`))
+assert(run(`(()=>{
+ const x={pair21:'test',topics:[],customDisciplines:[],logs:[],plans:[],intervals:[],contests:[]}
+ const record=id=>({id,day:'2026-12-19'})
+ const l={...x,logs:[record('a')]},r={...x,logs:[record('b')]}
+ if(reconcile21(x,l,r).logs.length!==2)return false
+ if(reconcile21(l,l,x).logs.length)return false
+ try{reconcile21(l,{...l,logs:[{...record('a'),n:3}]},x);return false}catch(e){return /Conflito/.test(e.message)}
+})()`))
+console.log('OK: vínculos, normas, validação, grupos, combinação e conflitos')
+assert(run('Backup21.validate(s)===s'))
+assert(run("let copy21=JSON.stringify(s);JSON.stringify(Backup21.migrate(JSON.parse(copy21)))===copy21"))
+assert(run("let p21=R20.pack[1],testRef=p21.find(x=>x.t==='Remoção');testRef.path.some(k=>key182(k)==='lei:8112:90')"))
+if(b.contests)assert.deepStrictEqual(JSON.parse(run("JSON.stringify(s.contests.map(c=>c.id))")),b.contests.map(c=>c.id))
+if(b.contests?.length===3){assert(run("exam31('2027-02-28')&&exam31('2027-03-21')"));assert(run("let x=R20.inspect202(1);x.length===R20.pack[1].length&&x.every(m=>m.kind>=1&&m.kind<=3)"))}
+assert(run('s.contests.every(c=>contestsPage().includes(c.name))'))
+assert(run('s.topics.filter(t=>t.pt209===29).length===6'))
+assert(run('parse75("Direito Administrativo | Atos administrativos | Conceito").length>0'))
+if(b.contests?.length===3){
+ assert.deepStrictEqual(JSON.parse(JSON.stringify(run("let sim=schedule07({start:'2026-12-20',single:true,changes:{},replace:true,review:30,flex:true,choices:[{id:'rfb26-1',minutes:300,n:4}]});sim.out.filter(p=>p.t.includes('indicativo')).map(p=>[p.t,p.joint07.ids.length])"))),[["Verbo › Modo indicativo",6]])
+}
+assert(run("key182('Lei nº 8.112/1990')===key182('Lei 8.112/90')"))
+assert(run("key182('Lei nº 8.112/1990')!==key182('Lei nº 14.133/2021')"))
+assert(run("count212(4073,true)==='4.073'&&count212('Lei 8.112/1990',true)==='Lei 8.112/1990'"))
+assert(run("let nTest={id:'test-review',reviewEnabled:true,reviewFirst:'2027-01-01',reviewFrequency:9,d:0};s.spaced21=true;syncNote38(nTest);let rTest=s.plans.at(-1);rTest.done=true;syncNote38(nTest);let rTest2=s.plans.at(-1);rTest2.day===date(rTest.day,1)&&rTest2.errorNote38===nTest.id"))
+assert.throws(()=>run("Backup21.validate({...s,topics:[s.topics[0],s.topics[0]]})"))
+assert.throws(()=>run("Backup21.validate({...s,schema21:200})"))
+assert.throws(()=>run("Backup21.merge(s,{...s,customDisciplines:['ABC']})"))
+if(process.argv[3]){
+ ctx.mobile21=fs.readFileSync(process.argv[3],'utf8')
+ run("s.markerOld=true;incoming164=Backup21.migrate(JSON.parse(mobile21));ask18=async()=>true;backupChoice11=async()=>true;storage187.flush=async()=>true;storage187.replace=async x=>{globalThis.restored=x};Backup21.apply('replace')").then(()=>{
+ const result=JSON.parse(ctx.restored)
+ assert(!result.markerOld)
+ assert.deepStrictEqual(result.contests,JSON.parse(ctx.mobile21).contests)
+ assert.deepStrictEqual(result.customDisciplines,JSON.parse(ctx.mobile21).customDisciplines)
+ console.log('OK: substituição limpa')
+ })
+}
+console.log('OK: integração')

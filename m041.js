@@ -1,0 +1,15 @@
+
+async function deleteBranch106(i,k){
+ const t=s.topics[i];if(!t||t.contestId)return;
+ const p=path52(t).slice(0,k+1), rows=s.topics.filter(x=>!x.contestId&&x.d===t.d&&samePrefix52(x,p));
+ if(!rows.length||protected08(rows))return;
+ const ids=new Set(rows.map(x=>String(x.id)));
+ const linked=s.contests.filter(c=>(c.linked||[]).some(id=>ids.has(String(id))));
+ if(!await ask18('Excluir o grupo “'+p[k]+'” e seus '+rows.length+' conteúdos do Edital Mestre?\n'+(linked.length?'Atenção: '+linked.length+' concurso(s) perderão os vínculos com estes conteúdos.\n':'')+'Os registros de horas e questões serão mantidos. Os conteúdos e suas revisões serão guardados para restauração.'))return;
+ const old={topics:s.topics,deletedTopics:s.deletedTopics,archive106:s.archive106,links:s.contests.map(c=>c.linked)};
+ const entry={id:uid16(),name:p.join(' › '),rows,links:linked.map(c=>({id:c.id,ids:(c.linked||[]).filter(id=>ids.has(String(id)))})),added:[...new Set(rows.map(x=>x.id))].filter(id=>!(s.deletedTopics||[]).includes(id))};
+ s.archive106=[...(s.archive106||[]),entry];s.deletedTopics=[...new Set([...(s.deletedTopics||[]),...entry.added])];s.topics=s.topics.filter(x=>!ids.has(String(x.id)));for(const c of s.contests)c.linked=(c.linked||[]).filter(id=>!ids.has(String(id)));
+ if(!persist16()){s.topics=old.topics;s.deletedTopics=old.deletedTopics;s.archive106=old.archive106;s.contests.forEach((c,j)=>c.linked=old.links[j]);return;}render();
+}
+function restoreBranch106(i){const a=(s.archive106||[])[i];if(!a)return;if(a.rows.some(t=>s.topics.some(x=>String(x.id)===String(t.id)||(x.d===t.d&&x.t===t.t&&JSON.stringify(path52(x))===JSON.stringify(path52(t))))))return notify21('Já existem conteúdos equivalentes. Confira a base antes de restaurar para evitar duplicidades.');const old={topics:s.topics,deletedTopics:s.deletedTopics,archive106:s.archive106,links:s.contests.map(c=>c.linked)};s.topics=[...s.topics,...a.rows];s.deletedTopics=(s.deletedTopics||[]).filter(id=>!a.added.includes(id));for(const l of a.links){const c=s.contests.find(c=>c.id===l.id);if(c)c.linked=[...new Set([...(c.linked||[]),...l.ids])]}s.archive106=s.archive106.filter((_,j)=>j!==i);if(!persist16()){s.topics=old.topics;s.deletedTopics=old.deletedTopics;s.archive106=old.archive106;s.contests.forEach((c,j)=>c.linked=old.links[j]);return;}render()}
+const hierarchyBefore106=hierarchy52;hierarchy52=function(){return hierarchyBefore106()+((s.archive106||[]).length?'<div class="card"><details><summary>Grupos excluídos ('+s.archive106.length+')</summary>'+s.archive106.map((a,i)=>`<div class="v16row">${esc(a.name)} · ${a.rows.length} conteúdos <button onclick="restoreBranch106(${i})">Restaurar</button> <button class="purge113" title="Excluir definitivamente" onclick="purgeBranch113(${i})"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M5 6l1 14h12l1-14M10 10v6M14 10v6"/></svg> Definitivo</button></div>`).join('')+'</details></div>':'')};

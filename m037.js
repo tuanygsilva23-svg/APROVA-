@@ -1,0 +1,5 @@
+
+let lawReadBusy101=false,lawReadError101='';
+const lawReadPrevious101=law55Read,lawAnalyzePrevious101=law55Analyze;
+law55Read=async function(f){if(!f)return;lawReadBusy101=true;lawReadError101='';const b=document.getElementById('law55analyze');if(b)b.disabled=true;try{await lawReadPrevious101(f);const status=document.getElementById('law55status');if(status&&status.textContent.startsWith('Falha na leitura'))lawReadError101=status.textContent;}finally{lawReadBusy101=false;if(b)b.disabled=false;const raw=document.getElementById('law55raw');if(raw&&raw.value.trim())lawAnalyzePrevious101();else if(!lawReadError101&&raw){document.getElementById('law55status').textContent='Leitura concluída sem texto extraível. Selecione um PDF pesquisável ou cole o texto integral.';}}};
+law55Analyze=function(){if(lawReadBusy101)return;const raw=document.getElementById('law55raw');if(raw&&!raw.value.trim()&&lawReadError101){document.getElementById('law55status').textContent=lawReadError101;return;}lawAnalyzePrevious101();};

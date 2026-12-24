@@ -1,0 +1,1899 @@
+{
+ "format": "aprova-edital-v1",
+ "cargo": "Analista Técnico — código 406",
+ "general": {
+  "org": "Conselho Federal de Enfermagem (COFEN)",
+  "role": "Analista Técnico — código 406",
+  "board": "Instituto Quadrix",
+  "salary": "18950,52",
+  "benefits": "Auxílios refeição, alimentação, saúde e creche; plano de cargos e salários; auxílio transporte conforme legislação.",
+  "workload": "40 horas semanais",
+  "vacancies": "1 imediata + 39 cadastro de reserva (40 total)",
+  "requirements": "Graduação de nível superior em qualquer curso, reconhecida pelo MEC.",
+  "fee": "100,00",
+  "exemptionStart": "2026-11-26",
+  "exemptionEnd": "2026-11-27",
+  "exemptionResult": "2027-01-04",
+  "registrationStart": "2026-11-26",
+  "registrationEnd": "2027-01-11",
+  "paymentDeadline": "2027-01-12",
+  "examDate": "2027-02-28",
+  "examTime": "Turno da tarde; duração de 4 horas",
+  "examPlace": "Brasília/DF",
+  "answerPrelim": "2027-03-01",
+  "answerFinal": "2027-03-23",
+  "appealStart": "2027-03-02",
+  "appealEnd": "2027-03-03",
+  "minimums": "120 itens: 40 básicos, 30 complementares, 50 específicos. Mínimos: 10, 8, 12 e 36 no total. Certo +1, errado -1, em branco 0. Discursiva 10 pontos (mínimo 5); títulos 10 pontos.",
+  "officialUrl": "https://quadrix.org.br/informacoes/concursos/",
+  "observations": "Edital nº 1, de 25/11/2026. Cronograma previsto; sujeito a alterações."
+ },
+ "rows": [
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Compreensão e interpretação de textos"
+   ],
+   "num": "1",
+   "raw": "1 Compreensão e interpretação de textos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Compreensão e interpretação de textos",
+    "Análise de textos variados, incluindo digitais (e-mails, redes sociais) e multimodais (gráficos, tabelas)"
+   ],
+   "num": "1.1",
+   "raw": "1.1 Análise de textos variados, incluindo digitais (e-mails, redes sociais) e multimodais (gráficos, tabelas)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Compreensão e interpretação de textos",
+    "Identificação de tipos textuais: figuras de linguagem, denotação e conotação"
+   ],
+   "num": "1.2",
+   "raw": "1.2 Identificação de tipos textuais: figuras de linguagem, denotação e conotação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Análise linguística e semântica"
+   ],
+   "num": "2",
+   "raw": "2 Análise linguística e semântica",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Análise linguística e semântica",
+    "Ortografia oficial"
+   ],
+   "num": "2.1",
+   "raw": "2.1 Ortografia oficial",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Análise linguística e semântica",
+    "Significado de palavras (sinônimos, antônimos, etc.)"
+   ],
+   "num": "2.2",
+   "raw": "2.2 Significado de palavras (sinônimos, antônimos, etc.)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Análise linguística e semântica",
+    "Emprego das classes de palavras e colocação de pronomes"
+   ],
+   "num": "2.3",
+   "raw": "2.3 Emprego das classes de palavras e colocação de pronomes",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Estruturação textual"
+   ],
+   "num": "3",
+   "raw": "3 Estruturação textual",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Estruturação textual",
+    "Coesão, coerência e uso de conectores"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Coesão, coerência e uso de conectores",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Estruturação textual",
+    "Emprego correto de tempos e modos verbais"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Emprego correto de tempos e modos verbais",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Sintaxe"
+   ],
+   "num": "4",
+   "raw": "4 Sintaxe",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Sintaxe",
+    "Estrutura do período e pontuação"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Estrutura do período e pontuação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Sintaxe",
+    "Relações de coordenação e subordinação"
+   ],
+   "num": "4.2",
+   "raw": "4.2 Relações de coordenação e subordinação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Sintaxe",
+    "Concordância verbal e nominal"
+   ],
+   "num": "4.3",
+   "raw": "4.3 Concordância verbal e nominal",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Sintaxe",
+    "Regência verbal e nominal e uso da crase"
+   ],
+   "num": "4.4",
+   "raw": "4.4 Regência verbal e nominal e uso da crase",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Pontuação"
+   ],
+   "num": "5",
+   "raw": "5 Pontuação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Pontuação",
+    "Uso correto dos sinais de pontuação"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Uso correto dos sinais de pontuação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Reescrita e produção textual"
+   ],
+   "num": "6",
+   "raw": "6 Reescrita e produção textual",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Reescrita e produção textual",
+    "Reescrita de frases e textos"
+   ],
+   "num": "6.1",
+   "raw": "6.1 Reescrita de frases e textos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Reescrita e produção textual",
+    "Adequação da linguagem a diferentes contextos"
+   ],
+   "num": "6.2",
+   "raw": "6.2 Adequação da linguagem a diferentes contextos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Língua Portuguesa",
+   "p": [
+    "Redação oficial"
+   ],
+   "num": "7",
+   "raw": "7 Redação oficial",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática básica"
+   ],
+   "num": "1",
+   "raw": "1 Matemática básica",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática básica",
+    "Operações com conjuntos numéricos"
+   ],
+   "num": "1.1",
+   "raw": "1.1 Operações com conjuntos numéricos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática básica",
+    "Razão, proporção, porcentagem e regra de três (simples e composta)"
+   ],
+   "num": "1.2",
+   "raw": "1.2 Razão, proporção, porcentagem e regra de três (simples e composta)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática básica",
+    "Funções e equações (1º e 2º graus)"
+   ],
+   "num": "1.3",
+   "raw": "1.3 Funções e equações (1º e 2º graus)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática básica",
+    "Progressões (aritmética e geométrica)"
+   ],
+   "num": "1.4",
+   "raw": "1.4 Progressões (aritmética e geométrica)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise combinatória e probabilidade"
+   ],
+   "num": "2",
+   "raw": "2 Análise combinatória e probabilidade",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise combinatória e probabilidade",
+    "Princípios de contagem (arranjos, combinações, permutações)"
+   ],
+   "num": "2.1",
+   "raw": "2.1 Princípios de contagem (arranjos, combinações, permutações)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise combinatória e probabilidade",
+    "Noções de probabilidade"
+   ],
+   "num": "2.2",
+   "raw": "2.2 Noções de probabilidade",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio lógico"
+   ],
+   "num": "3",
+   "raw": "3 Raciocínio lógico",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio lógico",
+    "Estruturas lógicas e argumentação (dedução, indução)"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Estruturas lógicas e argumentação (dedução, indução)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio lógico",
+    "Diagramas lógicos"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Diagramas lógicos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio lógico",
+    "Proposições e conectivos"
+   ],
+   "num": "3.3",
+   "raw": "3.3 Proposições e conectivos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio analítico e espacial"
+   ],
+   "num": "4",
+   "raw": "4 Raciocínio analítico e espacial",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio analítico e espacial",
+    "Raciocínio verbal, matemático e sequencial"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Raciocínio verbal, matemático e sequencial",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Raciocínio analítico e espacial",
+    "Orientação no espaço e no tempo"
+   ],
+   "num": "4.2",
+   "raw": "4.2 Orientação no espaço e no tempo",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise de dados"
+   ],
+   "num": "5",
+   "raw": "5 Análise de dados",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise de dados",
+    "Estatística básica (média, moda, mediana)"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Estatística básica (média, moda, mediana)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Análise de dados",
+    "Interpretação de gráficos e tabelas"
+   ],
+   "num": "5.2",
+   "raw": "5.2 Interpretação de gráficos e tabelas",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática financeira"
+   ],
+   "num": "6",
+   "raw": "6 Matemática financeira",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática financeira",
+    "Juros simples e compostos"
+   ],
+   "num": "6.1",
+   "raw": "6.1 Juros simples e compostos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Raciocínio Lógico e Matemática Financeira",
+   "p": [
+    "Matemática financeira",
+    "Descontos e taxas"
+   ],
+   "num": "6.2",
+   "raw": "6.2 Descontos e taxas",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Conceitos fundamentais"
+   ],
+   "num": "1",
+   "raw": "1 Conceitos fundamentais",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Conceitos fundamentais",
+    "Hardware, software e periféricos"
+   ],
+   "num": "1.1",
+   "raw": "1.1 Hardware, software e periféricos",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Aplicativos de escritório e comunicação"
+   ],
+   "num": "2",
+   "raw": "2 Aplicativos de escritório e comunicação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Aplicativos de escritório e comunicação",
+    "Editores de texto, planilhas e apresentações (Microsoft 365, Google Workspace)"
+   ],
+   "num": "2.1",
+   "raw": "2.1 Editores de texto, planilhas e apresentações (Microsoft 365, Google Workspace)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Aplicativos de escritório e comunicação",
+    "Ferramentas de comunicação (Teams, Meet)"
+   ],
+   "num": "2.2",
+   "raw": "2.2 Ferramentas de comunicação (Teams, Meet)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Sistemas operacionais"
+   ],
+   "num": "3",
+   "raw": "3 Sistemas operacionais",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Sistemas operacionais",
+    "Noções de Windows (10 e 11)"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Noções de Windows (10 e 11)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Sistemas operacionais",
+    "Sistemas móveis (Android e iOS)"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Sistemas móveis (Android e iOS)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Redes e internet"
+   ],
+   "num": "4",
+   "raw": "4 Redes e internet",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Redes e internet",
+    "Conceitos básicos de redes, internet e intranet"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Conceitos básicos de redes, internet e intranet",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Redes e internet",
+    "Navegadores (Chrome, Firefox, Edge)"
+   ],
+   "num": "4.2",
+   "raw": "4.2 Navegadores (Chrome, Firefox, Edge)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Redes e internet",
+    "Uso de e-mail (Outlook, webmail) e sites de busca"
+   ],
+   "num": "4.3",
+   "raw": "4.3 Uso de e-mail (Outlook, webmail) e sites de busca",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Armazenamento e segurança da informação"
+   ],
+   "num": "5",
+   "raw": "5 Armazenamento e segurança da informação",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Armazenamento e segurança da informação",
+    "Organização de arquivos e pastas"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Organização de arquivos e pastas",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Armazenamento e segurança da informação",
+    "Armazenamento em nuvem (OneDrive, Google Drive)"
+   ],
+   "num": "5.2",
+   "raw": "5.2 Armazenamento em nuvem (OneDrive, Google Drive)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Armazenamento e segurança da informação",
+    "Segurança (vírus, antivírus, firewall)"
+   ],
+   "num": "5.3",
+   "raw": "5.3 Segurança (vírus, antivírus, firewall)",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Armazenamento e segurança da informação",
+    "Procedimentos de backup"
+   ],
+   "num": "5.4",
+   "raw": "5.4 Procedimentos de backup",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Transformação digital"
+   ],
+   "num": "6",
+   "raw": "6 Transformação digital",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Informática",
+   "p": [
+    "Transformação digital",
+    "Conceitos básicos de inteligência artificial e automação no trabalho"
+   ],
+   "num": "6.1",
+   "raw": "6.1 Conceitos básicos de inteligência artificial e automação no trabalho",
+   "ids": [],
+   "section": "Básicos"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Supremacia da Constituição Federal e hierarquia das normas"
+   ],
+   "num": "1",
+   "raw": "1 Supremacia da Constituição Federal e hierarquia das normas",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Princípios fundamentais"
+   ],
+   "num": "2",
+   "raw": "2 Princípios fundamentais",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Direitos e garantias fundamentais"
+   ],
+   "num": "3",
+   "raw": "3 Direitos e garantias fundamentais",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Direitos e garantias fundamentais",
+    "Direitos e deveres individuais e coletivos"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Direitos e deveres individuais e coletivos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Direitos e garantias fundamentais",
+    "Direitos sociais"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Direitos sociais",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Organização do Estado"
+   ],
+   "num": "4",
+   "raw": "4 Organização do Estado",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Organização do Estado",
+    "Administração Pública"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Administração Pública",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Organização dos Poderes"
+   ],
+   "num": "5",
+   "raw": "5 Organização dos Poderes",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Organização dos Poderes",
+    "Princípios da separação dos Poderes"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Princípios da separação dos Poderes",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Organização dos Poderes",
+    "Estrutura e competências básicas dos Poderes Legislativo, Executivo e Judiciário"
+   ],
+   "num": "5.2",
+   "raw": "5.2 Estrutura e competências básicas dos Poderes Legislativo, Executivo e Judiciário",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Funções essenciais à Justiça"
+   ],
+   "num": "6",
+   "raw": "6 Funções essenciais à Justiça",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Controle da Administração Pública"
+   ],
+   "num": "7",
+   "raw": "7 Controle da Administração Pública",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Relação entre os Poderes e os órgãos de controle"
+   ],
+   "num": "8",
+   "raw": "8 Relação entre os Poderes e os órgãos de controle",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Ordem Social"
+   ],
+   "num": "9",
+   "raw": "9 Ordem Social",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Ordem Social",
+    "Saúde"
+   ],
+   "num": "9.1",
+   "raw": "9.1 Saúde",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Conceito, características e fontes do Direito Administrativo"
+   ],
+   "num": "1",
+   "raw": "1 Conceito, características e fontes do Direito Administrativo",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Conceito, características e fontes do Direito Administrativo",
+    "Relação com outros ramos do Direito"
+   ],
+   "num": "1.1",
+   "raw": "1.1 Relação com outros ramos do Direito",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Princípios da Administração Pública"
+   ],
+   "num": "2",
+   "raw": "2 Princípios da Administração Pública",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Organização administrativa"
+   ],
+   "num": "3",
+   "raw": "3 Organização administrativa",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Organização administrativa",
+    "Órgãos públicos"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Órgãos públicos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Organização administrativa",
+    "Hierarquia"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Hierarquia",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Organização administrativa",
+    "Descentralização e desconcentração administrativa"
+   ],
+   "num": "3.3",
+   "raw": "3.3 Descentralização e desconcentração administrativa",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Organização administrativa",
+    "Administração direta e indireta"
+   ],
+   "num": "3.4",
+   "raw": "3.4 Administração direta e indireta",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Conselhos de fiscalização profissional"
+   ],
+   "num": "4",
+   "raw": "4 Conselhos de fiscalização profissional",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Conselhos de fiscalização profissional",
+    "Natureza jurídica, competências, poder de polícia administrativa, autonomia administrativa e financeira e controle do Tribunal de Contas da União"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Natureza jurídica, competências, poder de polícia administrativa, autonomia administrativa e financeira e controle do Tribunal de Contas da União",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Atos administrativos"
+   ],
+   "num": "5",
+   "raw": "5 Atos administrativos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Atos administrativos",
+    "Definição, classificação e requisitos dos atos administrativos"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Definição, classificação e requisitos dos atos administrativos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Atos administrativos",
+    "Atributos dos atos administrativos"
+   ],
+   "num": "5.2",
+   "raw": "5.2 Atributos dos atos administrativos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Atos administrativos",
+    "Vícios, invalidação e controle dos atos da Administração Pública"
+   ],
+   "num": "5.3",
+   "raw": "5.3 Vícios, invalidação e controle dos atos da Administração Pública",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Atos administrativos",
+    "Anulação, revogação e autotutela"
+   ],
+   "num": "5.4",
+   "raw": "5.4 Anulação, revogação e autotutela",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Poderes administrativos"
+   ],
+   "num": "6",
+   "raw": "6 Poderes administrativos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Poderes administrativos",
+    "Conceito, características, espécies, limites, abuso de poder e controle dos poderes administrativos"
+   ],
+   "num": "6.1",
+   "raw": "6.1 Conceito, características, espécies, limites, abuso de poder e controle dos poderes administrativos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Empregados públicos"
+   ],
+   "num": "7",
+   "raw": "7 Empregados públicos",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Empregados públicos",
+    "Espécies, cargos, empregos e funções públicas"
+   ],
+   "num": "7.1",
+   "raw": "7.1 Espécies, cargos, empregos e funções públicas",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Empregados públicos",
+    "Regime jurídico dos empregados públicos dos Conselhos de Fiscalização Profissional"
+   ],
+   "num": "7.2",
+   "raw": "7.2 Regime jurídico dos empregados públicos dos Conselhos de Fiscalização Profissional",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Responsabilidade civil, administrativa e processo administrativo disciplinar"
+   ],
+   "num": "8",
+   "raw": "8 Responsabilidade civil, administrativa e processo administrativo disciplinar",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "CRFB/1988: artigo 5º e artigos 196 a 200"
+   ],
+   "num": "1",
+   "raw": "1 CRFB/1988: artigo 5º e artigos 196 a 200",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 5.905/1973"
+   ],
+   "num": "2",
+   "raw": "2 Lei nº 5.905/1973",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Decreto nº 94.406/1987"
+   ],
+   "num": "3",
+   "raw": "3 Decreto nº 94.406/1987",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 14.133/2021"
+   ],
+   "num": "4",
+   "raw": "4 Lei nº 14.133/2021",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Resoluções COFEN nº 507/2016, nº 726/2023 e nº 751/2024, incluindo suas alterações e as normas que as substituam"
+   ],
+   "num": "5",
+   "raw": "5 Resoluções COFEN nº 507/2016, nº 726/2023 e nº 751/2024, incluindo suas alterações e as normas que as substituam",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 8.429/1992 e alterações da Lei nº 14.230/2021"
+   ],
+   "num": "6",
+   "raw": "6 Lei nº 8.429/1992 e alterações da Lei nº 14.230/2021",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 13.709/2018 (LGPD)"
+   ],
+   "num": "7",
+   "raw": "7 Lei nº 13.709/2018 (LGPD)",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 9.784/1999"
+   ],
+   "num": "8",
+   "raw": "8 Lei nº 9.784/1999",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Legislação específica",
+   "p": [
+    "Lei nº 12.846/2013"
+   ],
+   "num": "9",
+   "raw": "9 Lei nº 12.846/2013",
+   "ids": [],
+   "section": "Complementares"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Noções de Direito Constitucional"
+   ],
+   "num": "1",
+   "raw": "1 Noções de Direito Constitucional",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Noções de Direito Constitucional",
+    "Direitos e garantias fundamentais: direitos e deveres individuais e coletivos, direito à vida, à liberdade, à igualdade e à segurança"
+   ],
+   "num": "1.1",
+   "raw": "1.1 Direitos e garantias fundamentais: direitos e deveres individuais e coletivos, direito à vida, à liberdade, à igualdade e à segurança",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Noções de Direito Constitucional",
+    "Direitos humanos na Constituição Federal de 1988"
+   ],
+   "num": "1.2",
+   "raw": "1.2 Direitos humanos na Constituição Federal de 1988",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Noções de Direito Constitucional",
+    "Declaração Universal dos Direitos Humanos"
+   ],
+   "num": "1.3",
+   "raw": "1.3 Declaração Universal dos Direitos Humanos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Constitucional",
+   "p": [
+    "Noções de Direito Constitucional",
+    "Convenção Americana sobre Direitos Humanos"
+   ],
+   "num": "1.4",
+   "raw": "1.4 Convenção Americana sobre Direitos Humanos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo"
+   ],
+   "num": "2",
+   "raw": "2 Noções de Direito Administrativo",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Administração direta e indireta"
+   ],
+   "num": "2.1",
+   "raw": "2.1 Administração direta e indireta",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Administração direta e indireta",
+    "Autarquias, fundações, empresas públicas e sociedades de economia mista"
+   ],
+   "num": "2.1.1",
+   "raw": "2.1.1 Autarquias, fundações, empresas públicas e sociedades de economia mista",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Atos administrativos"
+   ],
+   "num": "2.2",
+   "raw": "2.2 Atos administrativos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Atos administrativos",
+    "Conceito, requisitos, atributos, classificação e espécies"
+   ],
+   "num": "2.2.1",
+   "raw": "2.2.1 Conceito, requisitos, atributos, classificação e espécies",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos"
+   ],
+   "num": "2.3",
+   "raw": "2.3 Agentes públicos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos",
+    "Legislação pertinente"
+   ],
+   "num": "2.3.1",
+   "raw": "2.3.1 Legislação pertinente",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos",
+    "Disposições doutrinárias"
+   ],
+   "num": "2.3.2",
+   "raw": "2.3.2 Disposições doutrinárias",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos",
+    "Disposições doutrinárias",
+    "Conceito"
+   ],
+   "num": "2.3.2.1",
+   "raw": "2.3.2.1 Conceito",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos",
+    "Disposições doutrinárias",
+    "Espécies"
+   ],
+   "num": "2.3.2.2",
+   "raw": "2.3.2.2 Espécies",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Direito Administrativo",
+   "p": [
+    "Noções de Direito Administrativo",
+    "Agentes públicos",
+    "Disposições doutrinárias",
+    "Cargo, emprego e função pública"
+   ],
+   "num": "2.3.2.3",
+   "raw": "2.3.2.3 Cargo, emprego e função pública",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública"
+   ],
+   "num": "3",
+   "raw": "3 Noções de Administração",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública",
+    "Características básicas das organizações formais modernas: tipos de estrutura organizacional; natureza; finalidades; critérios de departamentalização"
+   ],
+   "num": "3.1",
+   "raw": "3.1 Características básicas das organizações formais modernas: tipos de estrutura organizacional; natureza; finalidades; critérios de departamentalização",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública",
+    "Processo organizacional: planejamento; direção; comunicação; controle; avaliação"
+   ],
+   "num": "3.2",
+   "raw": "3.2 Processo organizacional: planejamento; direção; comunicação; controle; avaliação",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública",
+    "Gestão de processos"
+   ],
+   "num": "3.3",
+   "raw": "3.3 Gestão de processos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública",
+    "Gestão da qualidade"
+   ],
+   "num": "3.4",
+   "raw": "3.4 Gestão da qualidade",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Noções de Administração Pública",
+    "Gestão de projetos"
+   ],
+   "num": "3.5",
+   "raw": "3.5 Gestão de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública"
+   ],
+   "num": "8",
+   "raw": "8 Legislação e ética na Administração Pública",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Ética no setor público"
+   ],
+   "num": "8.1",
+   "raw": "8.1 Ética no setor público",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Ética no setor público",
+    "Conceito de ética na função pública"
+   ],
+   "num": "8.1.1",
+   "raw": "8.1.1 Conceito de ética na função pública",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Ética no setor público",
+    "Princípios fundamentais da Administração Pública"
+   ],
+   "num": "8.1.2",
+   "raw": "8.1.2 Princípios fundamentais da Administração Pública",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Improbidade administrativa"
+   ],
+   "num": "8.2",
+   "raw": "8.2 Improbidade administrativa",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Improbidade administrativa",
+    "Noções da Lei nº 8.429/1992"
+   ],
+   "num": "8.2.1",
+   "raw": "8.2.1 Noções da Lei nº 8.429/1992",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Processo administrativo"
+   ],
+   "num": "8.3",
+   "raw": "8.3 Processo administrativo",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Processo administrativo",
+    "Noções da Lei nº 9.784/1999, direitos e deveres"
+   ],
+   "num": "8.3.1",
+   "raw": "8.3.1 Noções da Lei nº 9.784/1999, direitos e deveres",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Transparência e acesso à informação"
+   ],
+   "num": "8.4",
+   "raw": "8.4 Transparência e acesso à informação",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Transparência e acesso à informação",
+    "Noções da Lei nº 12.527/2011 e seus decretos"
+   ],
+   "num": "8.4.1",
+   "raw": "8.4.1 Noções da Lei nº 12.527/2011 e seus decretos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Proteção de dados pessoais"
+   ],
+   "num": "8.5",
+   "raw": "8.5 Proteção de dados pessoais",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Administração Pública",
+   "p": [
+    "Legislação e ética na Administração Pública",
+    "Proteção de dados pessoais",
+    "Noções da Lei Geral de Proteção de Dados – LGPD (Lei nº 13.709/2018)"
+   ],
+   "num": "8.5.1",
+   "raw": "8.5.1 Noções da Lei Geral de Proteção de Dados – LGPD (Lei nº 13.709/2018)",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos"
+   ],
+   "num": "4",
+   "raw": "4 Contratos administrativos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Características e particularidades"
+   ],
+   "num": "4.1",
+   "raw": "4.1 Características e particularidades",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Cláusulas necessárias e exorbitantes"
+   ],
+   "num": "4.2",
+   "raw": "4.2 Cláusulas necessárias e exorbitantes",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Elaboração e formalização de contratos"
+   ],
+   "num": "4.3",
+   "raw": "4.3 Elaboração e formalização de contratos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Duração e prorrogação dos contratos"
+   ],
+   "num": "4.4",
+   "raw": "4.4 Duração e prorrogação dos contratos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Alterações contratuais: quantitativas e qualitativas"
+   ],
+   "num": "4.5",
+   "raw": "4.5 Alterações contratuais: quantitativas e qualitativas",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Equilíbrio econômico-financeiro: reajuste, repactuação e reequilíbrio"
+   ],
+   "num": "4.6",
+   "raw": "4.6 Equilíbrio econômico-financeiro: reajuste, repactuação e reequilíbrio",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Execução e inexecução contratual"
+   ],
+   "num": "4.7",
+   "raw": "4.7 Execução e inexecução contratual",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Contratos administrativos",
+    "Sanções administrativas e rescisão contratual"
+   ],
+   "num": "4.8",
+   "raw": "4.8 Sanções administrativas e rescisão contratual",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos"
+   ],
+   "num": "5",
+   "raw": "5 Gestão de contratos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Designação e atribuições de gestores e fiscais"
+   ],
+   "num": "5.1",
+   "raw": "5.1 Designação e atribuições de gestores e fiscais",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Fiscalização técnica e administrativa"
+   ],
+   "num": "5.2",
+   "raw": "5.2 Fiscalização técnica e administrativa",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Recebimento do objeto"
+   ],
+   "num": "5.3",
+   "raw": "5.3 Recebimento do objeto",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Acompanhamento da execução contratual"
+   ],
+   "num": "5.4",
+   "raw": "5.4 Acompanhamento da execução contratual",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Procedimentos para pagamento"
+   ],
+   "num": "5.5",
+   "raw": "5.5 Procedimentos para pagamento",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Aditamentos contratuais"
+   ],
+   "num": "5.6",
+   "raw": "5.6 Aditamentos contratuais",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Aplicação de penalidades"
+   ],
+   "num": "5.7",
+   "raw": "5.7 Aplicação de penalidades",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Processo de rescisão"
+   ],
+   "num": "5.8",
+   "raw": "5.8 Processo de rescisão",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Licitações e Gestão de Contratos",
+   "p": [
+    "Gestão de contratos",
+    "Boas práticas na gestão de contratos públicos"
+   ],
+   "num": "5.9",
+   "raw": "5.9 Boas práticas na gestão de contratos públicos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos"
+   ],
+   "num": "6",
+   "raw": "6 Gestão de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Conceitos e fundamentos"
+   ],
+   "num": "6.1",
+   "raw": "6.1 Conceitos e fundamentos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Ciclo de vida de projetos"
+   ],
+   "num": "6.2",
+   "raw": "6.2 Ciclo de vida de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Elaboração, análise e avaliação de projetos"
+   ],
+   "num": "6.3",
+   "raw": "6.3 Elaboração, análise e avaliação de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Gerenciamento de escopo, tempo, custos e recursos"
+   ],
+   "num": "6.4",
+   "raw": "6.4 Gerenciamento de escopo, tempo, custos e recursos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Gerenciamento de riscos"
+   ],
+   "num": "6.5",
+   "raw": "6.5 Gerenciamento de riscos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Gerenciamento da qualidade"
+   ],
+   "num": "6.6",
+   "raw": "6.6 Gerenciamento da qualidade",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Monitoramento e controle de projetos"
+   ],
+   "num": "6.7",
+   "raw": "6.7 Monitoramento e controle de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Gestão de Projetos",
+   "p": [
+    "Gestão de projetos",
+    "Ferramentas de gestão de projetos"
+   ],
+   "num": "6.8",
+   "raw": "6.8 Ferramentas de gestão de projetos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Arquivologia",
+   "p": [
+    "Organização e controle de documentos"
+   ],
+   "num": "7",
+   "raw": "7 Organização e controle de documentos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Arquivologia",
+   "p": [
+    "Organização e controle de documentos",
+    "Noções de arquivologia"
+   ],
+   "num": "7.1",
+   "raw": "7.1 Noções de arquivologia",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Arquivologia",
+   "p": [
+    "Organização e controle de documentos",
+    "Tipos de arquivos e métodos de arquivamento"
+   ],
+   "num": "7.2",
+   "raw": "7.2 Tipos de arquivos e métodos de arquivamento",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Arquivologia",
+   "p": [
+    "Organização e controle de documentos",
+    "Gestão eletrônica de documentos"
+   ],
+   "num": "7.3",
+   "raw": "7.3 Gestão eletrônica de documentos",
+   "ids": [],
+   "section": "Específicos"
+  },
+  {
+   "d": "Arquivologia",
+   "p": [
+    "Organização e controle de documentos",
+    "Digitalização de documentos"
+   ],
+   "num": "7.4",
+   "raw": "7.4 Digitalização de documentos",
+   "ids": [],
+   "section": "Específicos"
+  }
+ ]
+}

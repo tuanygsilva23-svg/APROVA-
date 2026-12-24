@@ -1,0 +1,3976 @@
+[
+ {
+  "id": "base-86e502a263dd8251",
+  "d": 0,
+  "t": "Compreensão e interpretação de textos de gêneros variados",
+  "group": "Compreensão e interpretação de textos de gêneros variados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-102801530cfeb14c",
+  "d": 0,
+  "t": "Reconhecimento de tipos e gêneros textuais",
+  "group": "Reconhecimento de tipos e gêneros textuais",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b96adb13e57c8029",
+  "d": 0,
+  "t": "Domínio da ortografia",
+  "group": "Domínio da ortografia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7646d456f7d78b9a",
+  "d": 0,
+  "t": "Domínio dos mecanismos de coesão textual",
+  "group": "Domínio dos mecanismos de coesão textual",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-877f52f184b2076c",
+  "d": 0,
+  "t": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual",
+  "group": "Domínio dos mecanismos de coesão textual",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-754a547d6c9488c9",
+  "d": 0,
+  "t": "Emprego de tempos e modos verbais",
+  "group": "Domínio dos mecanismos de coesão textual",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a114469d3b136ef0",
+  "d": 0,
+  "t": "Domínio da estrutura morfossintática do período",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e80fde57f8bbb9ca",
+  "d": 0,
+  "t": "Emprego das classes de palavras",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-07ec63612048ade0",
+  "d": 0,
+  "t": "Relações de coordenação entre orações e entre termos da oração",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b37214ce6ca4ce6e",
+  "d": 0,
+  "t": "Relações de subordinação entre orações e entre termos da oração",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-56cc576351d16915",
+  "d": 0,
+  "t": "Emprego dos sinais de pontuação",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a72b5418c050474e",
+  "d": 0,
+  "t": "Concordância verbal e nominal",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4f44731b1bfadad2",
+  "d": 0,
+  "t": "Regência verbal e nominal",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6ea3c59f952a4b15",
+  "d": 0,
+  "t": "Emprego do sinal indicativo de crase",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-503f8270eadbfaf6",
+  "d": 0,
+  "t": "Colocação dos pronomes átonos",
+  "group": "Domínio da estrutura morfossintática do período",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-29c87a213964b1bf",
+  "d": 5,
+  "t": "Lógica sentencial (ou proposicional)",
+  "group": "Lógica sentencial (ou proposicional)",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b639911e9e3e5e61",
+  "d": 5,
+  "t": "Proposições simples e compostas",
+  "group": "Lógica sentencial (ou proposicional)",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c09712a35bd300cc",
+  "d": 5,
+  "t": "Tabelas-verdade",
+  "group": "Lógica sentencial (ou proposicional)",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-359e76df5ca362ca",
+  "d": 5,
+  "t": "Equivalências",
+  "group": "Lógica sentencial (ou proposicional)",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff9ff4b5d85ec28d",
+  "d": 5,
+  "t": "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios; dedução de novas informações das relações fornecidas e avaliação das condições usadas para estabelecer a estrutura daquelas relações",
+  "group": "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-68c0a1f14600a14b",
+  "d": 5,
+  "t": "Compreensão e análise da lógica de uma situação, utilizando as funções intelectuais: raciocínio verbal, raciocínio matemático, raciocínio sequencial, reconhecimento de padrões, orientação espacial e temporal, formação de conceitos, discriminação de elementos Compreensão de dados apresentados em gráficos e tabelas",
+  "group": "Compreensão e análise da lógica de uma situação, utilizando as funções intelectuais:",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7c3895abc09ff84e",
+  "d": 5,
+  "t": "Problemas de lógica e raciocínio",
+  "group": "Problemas de lógica e raciocínio",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8cdac0a4c4e0848f",
+  "d": 5,
+  "t": "Problemas de contagem e noções de probabilidade",
+  "group": "Problemas de lógica e raciocínio",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-92668ad29575ae76",
+  "d": 5,
+  "t": "Falácias",
+  "group": "Falácias",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-028584acbbf58b72",
+  "d": 5,
+  "t": "Noções de estatística: média, moda, mediana e desvio padrão",
+  "group": "Noções de estatística: média, moda, mediana e desvio padrão",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-bd8c5fb852af6d25",
+  "d": 1,
+  "t": "Noções de organização administrativa",
+  "group": "Noções de organização administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff10e7d3406f6842",
+  "d": 1,
+  "t": "Centralização, descentralização, concentração e desconcentração",
+  "group": "Noções de organização administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8ea6e36047d4e7ca",
+  "d": 1,
+  "t": "Administração direta, indireta e funcional",
+  "group": "Noções de organização administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e4ad2a24160eb7d9",
+  "d": 1,
+  "t": "Autarquias, fundações, empresas públicas e sociedades de economia mista",
+  "group": "Noções de organização administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-55fa67345f3618d0",
+  "d": 1,
+  "t": "Ato administrativo",
+  "group": "Ato administrativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4b585f37170a61c7",
+  "d": 1,
+  "t": "Conceito, requisitos, atributos, classificação e espécies, extinção, nulidades e revogação",
+  "group": "Ato administrativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3c376f486dd1c423",
+  "d": 1,
+  "t": "Agentes públicos",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9d147b2d0d2a4279",
+  "d": 1,
+  "t": "Legislação pertinente",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1273a5eb283bb04c",
+  "d": 1,
+  "t": "Disposições constitucionais aplicáveis",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-da559508c622badb",
+  "d": 1,
+  "t": "Disposições doutrinárias",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-23b4ccde0ec93044",
+  "d": 1,
+  "t": "Conceito",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b1ea1e0bc20a4736",
+  "d": 1,
+  "t": "Espécies",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2b6730eb21a8abda",
+  "d": 1,
+  "t": "Cargo, emprego e função pública",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a012985be2cc9f23",
+  "d": 1,
+  "t": "Requisição",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2f9e0edc6a718460",
+  "d": 1,
+  "t": "Regime jurídico dos servidores públicos federais: admissão, demissão, concurso público, estágio probatório, vencimento básico, acumulação, regime disciplinar, licença e seguridade social",
+  "group": "Agentes públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-adef760dc85571ef",
+  "d": 1,
+  "t": "Poderes administrativos",
+  "group": "Poderes administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-70385785c3b995bb",
+  "d": 1,
+  "t": "Discricionário, hierárquico, disciplinar, regulamentar e de polícia",
+  "group": "Poderes administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fdca940c088eeca2",
+  "d": 1,
+  "t": "Uso e abuso do poder",
+  "group": "Poderes administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6f340bba25646de4",
+  "d": 1,
+  "t": "Controle da administração pública",
+  "group": "Controle da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2c868ecff438ad05",
+  "d": 1,
+  "t": "Controle exercido pela administração pública",
+  "group": "Controle da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-25c77d6a3a93e6b7",
+  "d": 1,
+  "t": "Controle judicial",
+  "group": "Controle da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1969adce003e5f29",
+  "d": 1,
+  "t": "Controle legislativo",
+  "group": "Controle da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-39d40fd711e003b6",
+  "d": 1,
+  "t": "Responsabilidade civil do Estado",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-be5780cf9a9a50ae",
+  "d": 1,
+  "t": "Responsabilidade civil do Estado no direito brasileiro",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c504a244055df51c",
+  "d": 1,
+  "t": "Responsabilidade por ato comissivo do Estado",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0facb76172bdecc8",
+  "d": 1,
+  "t": "Responsabilidade por omissão do Estado",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c75ddc968f99fbc9",
+  "d": 1,
+  "t": "Requisitos para a demonstração da responsabilidade do Estado",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2b9f9f5abeb715ec",
+  "d": 1,
+  "t": "Causas excludentes e atenuantes da responsabilidade do Estado",
+  "group": "Responsabilidade civil do Estado",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d150dcf153071b42",
+  "d": 1,
+  "t": "Improbidade Administrativa (Lei nº 8.429/1992)",
+  "group": "Improbidade Administrativa (Lei nº 8.429/1992)",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-95e5b6fbeb1041b3",
+  "d": 1,
+  "t": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+  "group": "Lei de Acesso à Informação (Lei nº 12.527/2011)",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f70c8b2dc69e9f9f",
+  "d": 1,
+  "t": "Lei Geral de Proteção de Dados (Lei nº 13.709/2018)",
+  "group": "Lei Geral de Proteção de Dados (Lei nº 13.709/2018)",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9d36c653b44953ff",
+  "d": 7,
+  "t": "Administração pública: do modelo racional-legal ao paradigma pós-burocrático",
+  "group": "Administração pública: do modelo racional-legal ao paradigma pós-burocrático",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1ff96ac89f6bf183",
+  "d": 7,
+  "t": "Estado oligárquico e patrimonial, Estado autoritário e burocrático, Estado do bem-estar, Estado regulador",
+  "group": "Administração pública: do modelo racional-legal ao paradigma pós-burocrático",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7ab5a60797e347d6",
+  "d": 7,
+  "t": "Transparência da administração pública",
+  "group": "Transparência da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b84a9d0f06a385ac",
+  "d": 7,
+  "t": "Controle social e cidadania",
+  "group": "Transparência da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c375797f7aebdc22",
+  "d": 7,
+  "t": "Accountability",
+  "group": "Transparência da administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c3b21d1a12269526",
+  "d": 7,
+  "t": "Excelência nos serviços públicos",
+  "group": "Excelência nos serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-97763f6ac79d5d3a",
+  "d": 7,
+  "t": "Gestão por resultados na produção de serviços públicos",
+  "group": "Excelência nos serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-33f16bdf3d2030ad",
+  "d": 7,
+  "t": "Gestão por competências",
+  "group": "Excelência nos serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d1bf04cace8ec61f",
+  "d": 7,
+  "t": "Comunicação na gestão pública e gestão de redes organizacionais",
+  "group": "Comunicação na gestão pública e gestão de redes organizacionais",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d1b773045c28b44f",
+  "d": 7,
+  "t": "Princípios de governança pública",
+  "group": "Princípios de governança pública",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff79c3bbc5c740db",
+  "d": 7,
+  "t": "Governabilidade e governança",
+  "group": "Governabilidade e governança",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a85972bb861045cb",
+  "d": 7,
+  "t": "Intermediação de interesses (clientelismo, corporativismo e neocorporativismo)",
+  "group": "Intermediação de interesses (clientelismo, corporativismo e neocorporativismo)",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3480fb9596ed6dcf",
+  "d": 7,
+  "t": "Políticas públicas",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ef09a396b54cc1f7",
+  "d": 7,
+  "t": "O ciclo das políticas públicas: construção de agenda, formulação da política e processo decisório",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fbfaab6364771a61",
+  "d": 7,
+  "t": "Políticas públicas no Estado brasileiro contemporâneo",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-243e652eeba2caf1",
+  "d": 7,
+  "t": "Descentralização e democracia",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-eaf63a8971203d01",
+  "d": 7,
+  "t": "Participação, atores sociais e controle social",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-80538348a422dc19",
+  "d": 7,
+  "t": "Gestão local, cidadania e equidade social",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5cff19c254c7da08",
+  "d": 7,
+  "t": "Corrupção e políticas públicas: fatores que influenciam a incidência de corrupção e fatores que promovem a qualidade das políticas públicas",
+  "group": "Políticas públicas",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a3f12de8d6118e28",
+  "d": 7,
+  "t": "Reformas administrativas e redefinição do papel do Estado; reforma do serviço civil (mérito, flexibilidade e responsabilização) e reforma do aparelho do Estado",
+  "group": "Reformas administrativas e redefinição do papel do Estado; reforma do serviço civil",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cd1d208d7888d881",
+  "d": 7,
+  "t": "Mudanças institucionais: conselhos, organizações sociais (OS), organização da",
+  "group": "Mudanças institucionais: conselhos, organizações sociais (OS), organização da",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-270a0536487a5f5a",
+  "d": 3,
+  "t": "Constituição da República Federativa do Brasil de 1988",
+  "group": "Constituição da República Federativa do Brasil de 1988",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b32c6c6a890182d7",
+  "d": 3,
+  "t": "Conceito, classificações, princípios fundamentais, emendas constitucionais",
+  "group": "Constituição da República Federativa do Brasil de 1988",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-82a1f47154e285dd",
+  "d": 3,
+  "t": "Direitos e garantias fundamentais",
+  "group": "Direitos e garantias fundamentais",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ee984a971339d6b7",
+  "d": 3,
+  "t": "Direitos e deveres individuais e coletivos, direitos sociais, nacionalidade, cidadania, direitos políticos, partidos políticos",
+  "group": "Direitos e garantias fundamentais",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7cd9545563470d6a",
+  "d": 3,
+  "t": "Organização político-administrativa",
+  "group": "Organização político-administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7a3ce1d54f79cef6",
+  "d": 3,
+  "t": "União, estados, Distrito Federal e municípios",
+  "group": "Organização político-administrativa",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0e3010fb4ddb1121",
+  "d": 3,
+  "t": "Administração pública",
+  "group": "Administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8aeb1fcace064311",
+  "d": 3,
+  "t": "Disposições gerais, servidores públicos",
+  "group": "Administração pública",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-67db97cdead53932",
+  "d": 3,
+  "t": "Poder Legislativo",
+  "group": "Poder Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a6e344db134e48fa",
+  "d": 3,
+  "t": "Congresso Nacional, Câmara dos Deputados, Senado Federal, deputados e senadores, atribuições, competências, reuniões e comissões",
+  "group": "Poder Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b6d16fe9b0843939",
+  "d": 3,
+  "t": "Poder Executivo",
+  "group": "Poder Executivo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9acf6d0aef047d8e",
+  "d": 3,
+  "t": "Atribuições do presidente da República e dos ministros de Estado",
+  "group": "Poder Executivo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3c24bd3f1ef7548f",
+  "d": 3,
+  "t": "Poder Judiciário",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cd11c8866a7b0a7e",
+  "d": 3,
+  "t": "Disposições gerais",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6954539776a11554",
+  "d": 3,
+  "t": "Órgãos do Poder Judiciário",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-18f8bd3bfa8488fa",
+  "d": 3,
+  "t": "Competências",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9a9ef6b29a949641",
+  "d": 3,
+  "t": "Conselho Nacional de Justiça (CNJ)",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c50f3b162779db26",
+  "d": 3,
+  "t": "Composição e competência",
+  "group": "Poder Judiciário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-942d03ed949895f8",
+  "d": 3,
+  "t": "Funções essenciais à Justiça",
+  "group": "Funções essenciais à Justiça",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-66ab6e8c8a03f004",
+  "d": 3,
+  "t": "Ministério Público, advocacia e defensoria públicas",
+  "group": "Funções essenciais à Justiça",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-188f0fe27b7594d4",
+  "d": 3,
+  "t": "Defesa do Estado e das Instituições Democráticas",
+  "group": "Defesa do Estado e das Instituições Democráticas",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4c59c9e0b8e22f5d",
+  "d": 3,
+  "t": "Lei Complementar nº 95/1998",
+  "group": "Lei Complementar nº 95/1998",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-399a26b48707ca5d",
+  "d": 3,
+  "t": "Crimes de Responsabilidade e abuso de autoridade",
+  "group": "Crimes de Responsabilidade e abuso de autoridade",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-91d9540744de1fe7",
+  "d": 3,
+  "t": "Lei nº 1.079/1950",
+  "group": "Crimes de Responsabilidade e abuso de autoridade",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cd9562ee7fee99e5",
+  "d": 3,
+  "t": "Lei nº 13.869/2019 (crimes de abuso de autoridade)",
+  "group": "Crimes de Responsabilidade e abuso de autoridade",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0e5bc39b5c013ba9",
+  "d": 3,
+  "t": "Procedimento Legislativo",
+  "group": "Procedimento Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b10e169c8849d399",
+  "d": 3,
+  "t": "Tipos de procedimento, ordinário, abreviado, sumário, sumaríssimo, especial e concentrado",
+  "group": "Procedimento Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-963b85b0ff40e356",
+  "d": 3,
+  "t": "Etapas e noções básicas",
+  "group": "Procedimento Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f7b1f39eb14b363c",
+  "d": 3,
+  "t": "Comissões, pareceres, deliberação, votação, sanção e veto",
+  "group": "Procedimento Legislativo",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d827ff15265bf01a",
+  "d": 3,
+  "t": "Matérias Legislativas",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7d8bb9c0d81f714f",
+  "d": 3,
+  "t": "Projeto de lei ordinária, complementar e delegada",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b61a139ae2421507",
+  "d": 3,
+  "t": "Medida provisória",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4597451c35aa1d5d",
+  "d": 3,
+  "t": "Projeto de decreto legislativo e projeto de resolução",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-547dbdd782343602",
+  "d": 3,
+  "t": "Proposta de Emenda à Constituição (PEC)",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7db63361681da59e",
+  "d": 3,
+  "t": "Indicações, pareceres, requerimentos e vetos",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4fc0cdcbc5386ab7",
+  "d": 3,
+  "t": "Iniciativa Legislativa: Presidência da República, Congresso Nacional, tribunais e cidadãos",
+  "group": "Matérias Legislativas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9a91dbd25f2a9058",
+  "d": 3,
+  "t": "Fiscalização Contábil, Financeira e Orçamentária",
+  "group": "Fiscalização Contábil, Financeira e Orçamentária",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7891e26ffbd915fc",
+  "d": 3,
+  "t": "Processo Legislativo Orçamentário",
+  "group": "Processo Legislativo Orçamentário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-88dfb4d99d08a5b9",
+  "d": 3,
+  "t": "Plano Plurianual (PPA)",
+  "group": "Processo Legislativo Orçamentário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f0f41f189f3b6b7b",
+  "d": 3,
+  "t": "Lei de Diretrizes Orçamentárias (LDO)",
+  "group": "Processo Legislativo Orçamentário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-77ed0368e4d58670",
+  "d": 3,
+  "t": "Lei Orçamentária Anual (LOA)",
+  "group": "Processo Legislativo Orçamentário",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d6ec43f16eac3a0d",
+  "d": 6,
+  "t": "Noções de Administração",
+  "group": "Noções de Administração",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff745284365e40e6",
+  "d": 6,
+  "t": "Fundamentos e evolução da administração. Abordagem sistêmica",
+  "group": "Noções de Administração",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-506f481c9a19d1d7",
+  "d": 6,
+  "t": "Fundamentos, teorias e escolas da administração e seu impacto na gestão de pessoas",
+  "group": "Noções de Administração",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-768131fe5110a84d",
+  "d": 6,
+  "t": "Noções de gestão de pessoas",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-854d2780679356d0",
+  "d": 6,
+  "t": "Comportamento organizacional: relações indivíduo/organização, motivação, desempenho, engajamento, trabalho em equipe e colaboração",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-99bb596822aebc99",
+  "d": 6,
+  "t": "Clima e cultura organizacional",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1b59eeaec40612b1",
+  "d": 6,
+  "t": "Desenvolvimento e treinamento de pessoal: levantamento de necessidades, programação, execução e avaliação",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-be1f48f8b7b32abc",
+  "d": 6,
+  "t": "Gestão por competências: abordagens e ferramentas, mapeamento e desenvolvimento das competências",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4bd901f342cfbca9",
+  "d": 6,
+  "t": "Recrutamento e seleção",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ca55bd53ec2a047e",
+  "d": 6,
+  "t": "Liderança: natureza e estilos de liderança",
+  "group": "Noções de gestão de pessoas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-327d06969064b422",
+  "d": 6,
+  "t": "Gestão por resultados na produção de serviços públicos",
+  "group": "Gestão por resultados na produção de serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-19e1c8ccad603f4f",
+  "d": 6,
+  "t": "Métricas de aferição de resultados",
+  "group": "Gestão por resultados na produção de serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e37e0bf539dc5e02",
+  "d": 6,
+  "t": "Trabalho híbrido",
+  "group": "Gestão por resultados na produção de serviços públicos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f4077e8c8eb03192",
+  "d": 6,
+  "t": "Noções de gestão patrimonial",
+  "group": "Noções de gestão patrimonial",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1da6a5f8b20141b7",
+  "d": 6,
+  "t": "Controle de bens",
+  "group": "Noções de gestão patrimonial",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cbd9adc43ee35574",
+  "d": 6,
+  "t": "Inventário",
+  "group": "Noções de gestão patrimonial",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cbb57c30eceaa1cb",
+  "d": 6,
+  "t": "Governança e estratégia",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a28e8bb6b8dd3b95",
+  "d": 6,
+  "t": "Conceito",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-25789ae8141c9258",
+  "d": 6,
+  "t": "Fundamentos de estratégia",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fd00a5afb726ddad",
+  "d": 6,
+  "t": "Planejamento estratégico",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado",
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-587152794811e1f2",
+  "d": 6,
+  "t": "Conceitos, métodos e técnicas",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-88fef1600e9ae17e",
+  "d": 6,
+  "t": "Ferramentas de planejamento estratégico",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f0de7b3ba18cf173",
+  "d": 6,
+  "t": "Análise SWOT",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3008e6adc08eaec1",
+  "d": 6,
+  "t": "Balanced scorecard (BSC): principais conceitos, aplicações, mapa estratégico, perspectivas, temas estratégicos, objetivos estratégicos, relações de causa e efeito, indicadores, metas, iniciativas estratégicas",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a2278cb15a512f8b",
+  "d": 6,
+  "t": "Indicadores de desempenho",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cb76038f823cd812",
+  "d": 6,
+  "t": "Tipos de indicadores",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-940387adea34a299",
+  "d": 6,
+  "t": "Variáveis componentes dos indicadores",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4d38dbc39b7f9349",
+  "d": 6,
+  "t": "Histórico da governança corporativa (primórdios e grandes marcos no mundo)",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-afc5fe22fc47a162",
+  "d": 6,
+  "t": "Conceito de governança corporativa",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-634756cebcdcd7cd",
+  "d": 6,
+  "t": "Governança e áreas de controle: Controles internos, auditoria e compliance",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b64f890aaf29a787",
+  "d": 6,
+  "t": "Gestão de riscos e integridade",
+  "group": "Governança e estratégia",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b9ad7213e2bb5bc6",
+  "d": 6,
+  "t": "Noções de gestão de projetos",
+  "group": "Noções de gestão de projetos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a1eda3fb4a9295a7",
+  "d": 6,
+  "t": "Ciclo de vida e organização do projeto",
+  "group": "Noções de gestão de projetos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9f78df72e67336f9",
+  "d": 6,
+  "t": "Ferramentas e técnicas de apoio ao gerenciamento de projetos",
+  "group": "Noções de gestão de projetos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d74065db76c46685",
+  "d": 6,
+  "t": "Escritório de projetos (PMO)",
+  "group": "Noções de gestão de projetos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5de23cd78e2a24a8",
+  "d": 6,
+  "t": "Conceitos de gestão de programas e de gestão de portfólio de projetos",
+  "group": "Noções de gestão de projetos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-63d869f7f17c792f",
+  "d": 6,
+  "t": "Noções de gestão de processos",
+  "group": "Noções de gestão de processos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f12ac8058a55e54a",
+  "d": 6,
+  "t": "Conceitos, modelagem de processos, análise de processos, desenho de processos, gerenciamento de desempenho de processos, transformação de processos, tecnologias de BPM",
+  "group": "Noções de gestão de processos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-acbc1b5d99af3482",
+  "d": 6,
+  "t": "Hierarquia do processo: macroprocesso, processo, subprocesso, atividades e tarefa",
+  "group": "Noções de gestão de processos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5cec934cee29aec7",
+  "d": 8,
+  "t": "Lei nº 14.133/2021",
+  "group": "Lei nº 14.133/2021",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3bb64a0470733a8c",
+  "d": 8,
+  "t": "Licitação Pública: conceito, princípios, finalidade do procedimento licitatório, fiscalização contratual, modalidades, dispensa e inexigibilidade de licitação",
+  "group": "Lei nº 14.133/2021",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f5682b5efcde5ebf",
+  "d": 8,
+  "t": "Contratos administrativos",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d0ecc868e515fd4a",
+  "d": 8,
+  "t": "Características do contrato administrativo",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-683deab3dda09749",
+  "d": 8,
+  "t": "Formalização, gestão e fiscalização do contrato",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2e938d2d09d50c03",
+  "d": 8,
+  "t": "Planejamento e fiscalização contratual",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c6633f5874948878",
+  "d": 8,
+  "t": "Cláusulas e indicadores de nível de serviço",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0b0580cb24c55905",
+  "d": 8,
+  "t": "Papel do fiscalizador do contrato",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d00a78dfa848a2f6",
+  "d": 8,
+  "t": "Papel do preposto da contratada",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-58a7c3bca091947d",
+  "d": 8,
+  "t": "Acompanhamento da execução contratual",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f57c4569acf17175",
+  "d": 8,
+  "t": "Registro e notificação de irregularidades",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3309e71ca8ecff56",
+  "d": 8,
+  "t": "Penalidades e sanções administrativas",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a599356030f281dc",
+  "d": 8,
+  "t": "Tipos de penalidades previstas na Lei nº 14.133/2021",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cde263f8ad872353",
+  "d": 8,
+  "t": "Aspectos orçamentários e financeiros da execução do contrato",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9eff072fb8d2c773",
+  "d": 8,
+  "t": "Equilíbrio econômico-financeiro",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fafbfbe09572b6c4",
+  "d": 8,
+  "t": "Garantia contratual",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6907a20074b5086c",
+  "d": 8,
+  "t": "Alteração do objeto: acréscimos e supressões",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c71be0df73882721",
+  "d": 8,
+  "t": "Prorrogação do prazo de vigência e de execução",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-651a2995c0ff3125",
+  "d": 8,
+  "t": "Ciclo de vida do contrato",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c3e9fd7902fe738c",
+  "d": 8,
+  "t": "Riscos contratuais e gestão econômico-financeira do contrato",
+  "group": "Contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a2e73b39b0dd3a38",
+  "d": 8,
+  "t": "Contratos de terceirização: cautelas em relação à responsabilidade trabalhista",
+  "group": "Contratos de terceirização: cautelas em relação à responsabilidade trabalhista",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-dd6c18d831f48138",
+  "d": 8,
+  "t": "Responsabilidades da administração e da contratada",
+  "group": "Responsabilidades da administração e da contratada",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-361f4de1fd4d2e1a",
+  "d": 8,
+  "t": "Gestão de contratos administrativos",
+  "group": "Gestão de contratos administrativos",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b8da26e09d294380",
+  "d": 4,
+  "t": "Tecnologias emergentes no setor público",
+  "group": "Tecnologias emergentes no setor público",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9304311d40464287",
+  "d": 4,
+  "t": "Conceitos básicos de inteligência artificial",
+  "group": "Tecnologias emergentes no setor público",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2241599afcad0aac",
+  "d": 4,
+  "t": "Técnicas de prompts",
+  "group": "Tecnologias emergentes no setor público",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e5cfe55497913090",
+  "d": 4,
+  "t": "Ética e responsabilidade digital no serviço público",
+  "group": "Ética e responsabilidade digital no serviço público",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-32eea08db3989e3a",
+  "d": 4,
+  "t": "Dados",
+  "group": "Dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f03048b4403d1075",
+  "d": 4,
+  "t": "Conceitos, atributos, métricas, transformação de dados",
+  "group": "Dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0ffaa3a16e92c561",
+  "d": 4,
+  "t": "Análise de dados",
+  "group": "Dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ef21e9531d46c132",
+  "d": 4,
+  "t": "Agrupamentos",
+  "group": "Dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9030667c04ea021e",
+  "d": 4,
+  "t": "Tendências. Projeções",
+  "group": "Dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4a721bcb7cd0f70d",
+  "d": 4,
+  "t": "Governança de dados",
+  "group": "Governança de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-55c7b9623be4d5d1",
+  "d": 4,
+  "t": "Governança da informação",
+  "group": "Governança da informação",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e448a4dc021efda7",
+  "d": 4,
+  "t": "Noções de Big Data",
+  "group": "Noções de Big Data",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d26a46bb4b73d391",
+  "d": 4,
+  "t": "Dados estruturados e não estruturados",
+  "group": "Dados estruturados e não estruturados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2d731bdce1502a75",
+  "d": 4,
+  "t": "Dados abertos",
+  "group": "Dados estruturados e não estruturados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-16f607d1b16331c6",
+  "d": 4,
+  "t": "Coleta, tratamento, armazenamento, integração e recuperação de dados",
+  "group": "Dados estruturados e não estruturados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ede72eb524320ca8",
+  "d": 4,
+  "t": "Processos de ETL",
+  "group": "Dados estruturados e não estruturados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0e0842220320bd6d",
+  "d": 4,
+  "t": "Representação de dados numéricos, textuais e estruturados",
+  "group": "Dados estruturados e não estruturados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ec6fdc2e3eb58c40",
+  "d": 4,
+  "t": "Noções de bancos de dados relacionais",
+  "group": "Noções de bancos de dados relacionais",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-38839d6b303796c0",
+  "d": 4,
+  "t": "Exploração de dados: conceituação e características",
+  "group": "Exploração de dados: conceituação e características",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6d75719975b8c29c",
+  "d": 4,
+  "t": "Técnicas para pré-processamento de dados",
+  "group": "Técnicas para pré-processamento de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b8cdc9909f862247",
+  "d": 4,
+  "t": "Técnicas e tarefas de mineração de dados",
+  "group": "Técnicas para pré-processamento de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-347b783eb5e8f32e",
+  "d": 4,
+  "t": "Classificação",
+  "group": "Técnicas para pré-processamento de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f530b0a7f1965e61",
+  "d": 4,
+  "t": "Regras de associação",
+  "group": "Técnicas para pré-processamento de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-28d4ae23e7b72482",
+  "d": 4,
+  "t": "Análise de agrupamentos (clusterização)",
+  "group": "Técnicas para pré-processamento de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-848d2d2451e8b4cb",
+  "d": 4,
+  "t": "Estatística e probabilidade básicas",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5a665c6c4b16c47c",
+  "d": 4,
+  "t": "Medidas de tendência central",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-bf03fafcdd730480",
+  "d": 4,
+  "t": "Medidas de dispersão",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e62f341f9805ed3a",
+  "d": 4,
+  "t": "Distribuição de probabilidade",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-30bda0ead3eb57bd",
+  "d": 4,
+  "t": "Formulação e validação de hipóteses",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3ac001707b720be4",
+  "d": 4,
+  "t": "Amostragem, viés e erro",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0fdc0cace9797c51",
+  "d": 4,
+  "t": "Normalização e padronização",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-689f6895212e62c6",
+  "d": 4,
+  "t": "Outliers",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a3448e1da021c1ee",
+  "d": 4,
+  "t": "Conceitos básicos de probabilidade",
+  "group": "Estatística e probabilidade básicas",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f6bc729a2e172092",
+  "d": 4,
+  "t": "Visualização de dados",
+  "group": "Visualização de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-487777b7ece54875",
+  "d": 4,
+  "t": "Princípios de visualização de dados",
+  "group": "Visualização de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-772a6b4bf150db7b",
+  "d": 4,
+  "t": "Tipos de gráficos (histograma, linha, barra, dispersão, box plot)",
+  "group": "Visualização de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5b16790adab072ee",
+  "d": 4,
+  "t": "Ferramentas de visualização de dados (Power BI, Tableau e Data Studio)",
+  "group": "Visualização de dados",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3174c4f20cd78057",
+  "d": 2,
+  "t": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-11709ff085ac12eb",
+  "d": 2,
+  "t": "Pré-empenho, empenho, liquidação e pagamento da despesa",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-40b757f5fe4104ff",
+  "d": 2,
+  "t": "Guia de Recolhimento da União (GRU)",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a682155cf01deccc",
+  "d": 2,
+  "t": "Sistemas de informações",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d58088db1319d5bb",
+  "d": 2,
+  "t": "Controle e pagamento de restos a pagar e de despesas de exercícios anteriores",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c2479135f602051a",
+  "d": 2,
+  "t": "Suprimento de fundos",
+  "group": "Programação, execução e controle de recursos orçamentários e financeiros",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-62c1faddfed016d0",
+  "d": 2,
+  "t": "Retenção e recolhimento de tributos incidentes sobre bens e serviços",
+  "group": "Retenção e recolhimento de tributos incidentes sobre bens e serviços",
+  "sources": [
+   "Câmara — edital verticalizado"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-13cd64626bb58fa2",
+  "d": 0,
+  "t": "1.Gramática normativa: uso da língua culta",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8adf49cb9dfac8a3",
+  "d": 0,
+  "t": "Fonética e fonologia",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f41771fcbb3daff7",
+  "d": 0,
+  "t": "Morfologia",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-865ffcaee12debcf",
+  "d": 0,
+  "t": "Sintaxe",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-befad084ab154eb3",
+  "d": 0,
+  "t": "Semântica",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c56a5bbabbaceec9",
+  "d": 0,
+  "t": "Literatura: texto literário, gêneros literários, principais movimentos literários",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d6c35e5db9192218",
+  "d": 0,
+  "t": "Tipos de textos e gêneros textuais",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-998a03bba827f111",
+  "d": 0,
+  "t": "Produção e interpretação de texto",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-de693fb725bd1f85",
+  "d": 0,
+  "t": "Intertextualidade",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-19bb9a5770911ffc",
+  "d": 0,
+  "t": "Citações e transcrições",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c1015d5ac7438956",
+  "d": 0,
+  "t": "Redação Oficial (conforme o Manual de Redação Oficial da Presidência da República): uso da norma culta da linguagem, clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-eb3cbd1141b94e20",
+  "d": 5,
+  "t": "Estruturas lógicas e noções básicas de lógica: conectivos, tautologia, contradições, contingência, implicações, equivalências, quantificadores, afirmações e negações",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-16f556b0bae99299",
+  "d": 5,
+  "t": "Lógica de argumentação e análise crítica de informações: analogias, inferências, deduções, conclusões e silogismos. Lógica sentencial ou proposicional: proposições simples e composta, tabelas-verdade, diagramas lógicos",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a9ed22415fb7c7a9",
+  "d": 5,
+  "t": "Operações com conjuntos",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-aa7dd6f971e900b0",
+  "d": 5,
+  "t": "Análise, interpretação e utilização de dados apresentados em tabelas, gráficos e diagramas",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-036de54abb168840",
+  "d": 5,
+  "t": "Características e relações matemáticas envolvendo problemas aritméticos, figuras geométricas e matrizes",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6f3b828fc773ab65",
+  "d": 5,
+  "t": "Noções básicas de Contagem e Probabilidades",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d3bad5537f4c558e",
+  "d": 3,
+  "t": "Constituição de 1988: conceito, contexto histórico, características, estrutura do texto",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-955ef43055dfa262",
+  "d": 3,
+  "t": "Poder constituinte: conceito, espécies, limites",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1608799fd24a7e5c",
+  "d": 3,
+  "t": "Controle de constitucionalidade: conceito, espécies, instrumentos de controle",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6b728300e1fb347e",
+  "d": 3,
+  "t": "Princípios Fundamentais. Direitos e Garantias Fundamentais: Direitos e Deveres Individuais e Coletivos, Direitos Sociais, Nacionalidade, Direitos Políticos e Partidos Políticos",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-42a29519c94bae8e",
+  "d": 3,
+  "t": "Organização do Estado: Organização Político-Administrativa, União, Estados, Municípios, Distrito Federal e Territórios. Intervenção Federal",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-996f95f093f8b5f0",
+  "d": 3,
+  "t": "Administração Pública: Disposições Gerais, Servidores Públicos Civis e Militares",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-08c4b8542cdda43b",
+  "d": 3,
+  "t": "Poder Legislativo. O Congresso Nacional e suas Casas: atribuições, competências, reuniões e comissões. Regime Jurídico-constitucional dos Parlamentares. Processo Legislativo. Fiscalização Contábil, Financeira e Orçamentária",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-bd736e0f4b23eb0e",
+  "d": 3,
+  "t": "Poder Executivo: atribuições e responsabilidades do Presidente da República. Atribuições dos Ministros de Estado",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d64bae5a6c8af026",
+  "d": 3,
+  "t": "Poder Judiciário: órgãos, composição, garantias e competências. Funções Essenciais à Justiça",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4915713eeb3f1e9e",
+  "d": 1,
+  "t": "Conceitos e princípios. Estado. Governo. Administração Pública. Reformas administrativas",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-db58a37ca0a8449c",
+  "d": 1,
+  "t": "Organização da Administração. Entidades paraestatais e o Terceiro Setor. A Administração na Constituição de 1988",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-cd36cd72acce7970",
+  "d": 1,
+  "t": "Poderes e Deveres Administrativos: poder discricionário, poder regulamentar, poder hierárquico e disciplinar, poder de polícia. Uso e abuso de poder",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1d040b6dfb450707",
+  "d": 1,
+  "t": "Atos Administrativos: conceito, requisitos, atributos, classificação, espécies, extinção, nulidades e revogação",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fa924836aca10841",
+  "d": 1,
+  "t": "Agentes Públicos: disposições constitucionais, regime jurídico, Lei nº 8.112/1990, cargo público, provimento, investidura, estabilidade, acumulação, regime disciplinar e seguridade social",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9ceb7844b1884bd4",
+  "d": 1,
+  "t": "Processo Administrativo Federal. Lei nº 9.784/1999",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f52e157c371901b0",
+  "d": 1,
+  "t": "Licitações e contratos administrativos: Lei nº 8.666/1993 e Lei nº 14.133/2021, conceito, princípios, contratação direta, modalidades, tipos e aspectos procedimentais. Pregão: Lei nº 10.520/2002, conceito, espécies, objeto, regulamentação e aspectos procedimentais",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ae1c16c8167edb81",
+  "d": 1,
+  "t": "Controle Interno e Externo da Administração",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-696a53f4b3e1f3e7",
+  "d": 1,
+  "t": "Improbidade Administrativa",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-88c567c33197dfc9",
+  "d": 1,
+  "t": "Regime jurídico-administrativo na Lei de Introdução às Normas do Direito Brasileiro (Lei nº 4.657/1942) e suas alterações",
+  "group": "",
+  "sources": [
+   "Senado 2022"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-087e9527bbf055b3",
+  "d": 6,
+  "t": "Estrutura e desenho organizacional: princípios, valores, missão institucional, objetivos, metas, indicadores, desafios, sistemas e métodos de trabalho",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0e55e91ae96488fc",
+  "d": 6,
+  "t": "Cultura e clima organizacionais",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d3b6b4017e330a24",
+  "d": 6,
+  "t": "Administração de projetos e operações",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d51307e4b472c7ce",
+  "d": 6,
+  "t": "Qualidade e excelência na gestão dos serviços públicos. Foco no cliente. Escassez de recursos e redução de custos. Desburocratização. Eficiência. Eficácia. Efetividade",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6b65904a4961ff8f",
+  "d": 6,
+  "t": "Gestão e controle de processos e projetos: planejamento, elaboração, desenvolvimento, decisão, direção, execução e implantação, controle, resultados, avaliação de desempenho, análise e documentação",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-dedb0370a03c8bf5",
+  "d": 6,
+  "t": "Gestão de Pessoas. Políticas de recursos humanos. Recrutamento e seleção. Treinamento, desenvolvimento e capacitação. Avaliação de desempenho: conceito, objetivos, métodos de avaliação",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f2a3f9d4daa055f7",
+  "d": 6,
+  "t": "Gestão por competências: conceito, modelos, desenho de carreiras, trajetórias de desenvolvimento",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-03363c6e9001440c",
+  "d": 6,
+  "t": "Direção, liderança, poder e gerenciamento de equipes. Funções e habilidades do administrador. Estilos de administração. Empreendedorismo governamental",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d8a403f0591806ed",
+  "d": 6,
+  "t": "Divisão de tarefas e trabalho em equipe",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-873c51b33c6f317d",
+  "d": 6,
+  "t": "Motivação, satisfação e engajamento no trabalho. Qualidade de vida no trabalho",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-617598a652a20fb8",
+  "d": 6,
+  "t": "Gerenciamento de crises e conflitos",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d2b02a76ecb5c748",
+  "d": 6,
+  "t": "Comunicação organizacional. Sistemas de informações gerenciais. Gestão do conhecimento: teorias e aplicação, melhores práticas, comunidades de práticas virtuais",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2ea46e17094f9d71",
+  "d": 6,
+  "t": "Organização, Sistemas e Métodos: análise organizacional, organogramas, fluxogramas, instrumentos de pesquisa, layout, diagramas, análise de processos, estruturas, procedimentos, ferramentas de produtividade, fluxo de trabalho e de informações, formulários, manuais e documentação",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a6206b7f39a00aa9",
+  "d": 6,
+  "t": "Reengenharia organizacional: reorganização, reestruturação, estratégias, fatores internos e externos de mudanças, inovações e necessidades organizacionais",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8bdb4ec1d225790b",
+  "d": 6,
+  "t": "Elaboração, gestão e avaliação de políticas públicas. Orçamento Público. Contabilidade Pública. Sistema Integrado de Administração Financeira do Governo Federal (SIAFI)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6f287345b728682e",
+  "d": 6,
+  "t": "Ética e responsabilidade profissional",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d7feec331bc04087",
+  "d": 7,
+  "t": "Administração Pública do modelo racional-legal ao paradigma pós-burocrático",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-728389eb7c521971",
+  "d": 7,
+  "t": "Políticas públicas. O ciclo das políticas públicas (construção de agenda, formulação da política, processo decisório, implementação e avaliação)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-52d39d70412db0fc",
+  "d": 7,
+  "t": "Processos participativos de gestão pública: conselhos de gestão, orçamento participativo, parceria entre governo e sociedade",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8382ab94a968f9f4",
+  "d": 7,
+  "t": "Planejamento nas organizações públicas. O ciclo do planejamento (análise do ambiente, objetivos estratégicos, missão, visão, valores)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fd46ca203e62abe7",
+  "d": 7,
+  "t": "Governo eletrônico. Transparência da administração pública. Controle social e cidadania. Accountability",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c4ddf85d7bd259c4",
+  "d": 7,
+  "t": "Gestão de Pessoas por Competências",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3946aeb5fc7bb19f",
+  "d": 7,
+  "t": "Mudanças institucionais. Conselhos, Organizações Sociais, Organização da Sociedade Civil de Interesse Público (OSCIP), agência reguladora, agência executiva, consórcios públicos",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1f4aa3aaa4a5dc1c",
+  "d": 7,
+  "t": "As políticas públicas no Estado brasileiro contemporâneo",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ed4b34cc9657ec68",
+  "d": 7,
+  "t": "O ciclo do planejamento em organizações (PDCA)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8b5900294d8cab85",
+  "d": 7,
+  "t": "Referencial Estratégico das Organizações",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5d6e590266c7fff2",
+  "d": 7,
+  "t": "Análise de ambiente interno e externo",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f7f33108e05eb83e",
+  "d": 7,
+  "t": "Ferramentas de análise de ambiente: análise SWOT, análise de cenários, matriz GUT",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-0fd6ef47763d662e",
+  "d": 7,
+  "t": "Negócio, missão, visão de futuro, valores",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ac4fbada84e94caa",
+  "d": 7,
+  "t": "Indicadores de desempenho",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff0b6d040f738434",
+  "d": 7,
+  "t": "Tipos de indicadores",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-c3be49a339c87ae5",
+  "d": 7,
+  "t": "Variáveis componentes dos indicadores",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-012fc39935208883",
+  "d": 7,
+  "t": "Processo administrativo (Lei nº 9.784/1999)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f9e14d0c9f0b19b1",
+  "d": 7,
+  "t": "Regime Jurídico dos servidores públicos Civis da União, das autarquias e das fundações públicas federais (Lei nº 8.112/1990)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b7073d0dfa31a9ae",
+  "d": 7,
+  "t": "A administração pública na Constituição Federal (art. 37 ao art. 41 da CF/88). 17",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9af7d4d74ac1f6a2",
+  "d": 7,
+  "t": "Improbidade administrativa (Lei nº 8.429/1992)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8e51fc8419249d5b",
+  "d": 2,
+  "t": "Orçamento Público: conceitos e princípios. Orçamento- programa: fundamentos e técnicas. O orçamento na Constituição de",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-fd1bbd2c582ea4a5",
+  "d": 2,
+  "t": "Processo de planejamento orçamentário: plano plurianual, lei de diretrizes orçamentárias e lei orçamentária anual. Leis de créditos adicionais",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-f38810e4cd78ec0e",
+  "d": 2,
+  "t": "Ciclo orçamentário: elaboração, discussão, votação, aprovação, execução e avaliação",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-d0b8e19d1f91ecef",
+  "d": 2,
+  "t": "Classificações orçamentárias: conceituação, classificação e estágios da receita e da despesa públicas",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9f289c01389cbb5f",
+  "d": 2,
+  "t": "Dívida ativa. Regime de adiantamento (suprimento de fundo). Restos a pagar. Despesas de exercícios anteriores. Dívida pública. Descentralização de créditos. Conta única do Tesouro Nacional",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-93af33184dcf45d4",
+  "d": 2,
+  "t": "Manual Técnico de Orçamento: itens 1 a 4 e 7",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5f8529d3d7d6f20d",
+  "d": 2,
+  "t": "Retenção de tributos federais: Instrução Normativa RFB nº 1.234/2012",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3dab85d9e3b8b487",
+  "d": 2,
+  "t": "Sistema Integrado de Administração Financeira do Governo Federal (SIAFI): conceito, objetivos, usuários e segurança do sistema (princípios e instrumentos)",
+  "group": "",
+  "sources": [
+   "Senado 2022 — Administração"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-b58ea88f3b82cad7",
+  "d": 2,
+  "t": "Conformidade diária e documental",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-794ad12c1a2d0f95",
+  "d": 2,
+  "t": "Rol de responsáveis",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-65cdb45ff8e8d567",
+  "d": 2,
+  "t": "Noções de SIAFI e CPR - contas a pagar e a receber",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-4b2b68aa329a49e2",
+  "d": 2,
+  "t": "MCASP 11ª Edição",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-51260ce509b27eca",
+  "d": 2,
+  "t": "Lei de Responsabilidade Fiscal (Lei complementar nº 101/2000 e suas alterações)",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-de8febb0862c020a",
+  "d": 6,
+  "t": "Abordagens clássica, burocrática e sistêmica da administração",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-241ee116cc8d6b71",
+  "d": 6,
+  "t": "Funções da administração: planejamento, organização, direção e controle",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ddef2d4fb0ff502b",
+  "d": 6,
+  "t": "Ciclo PDCA",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-8e8ae8d603f88e37",
+  "d": 6,
+  "t": "Ferramentas de gestão da qualidade",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2427fda9aeb4e6c9",
+  "d": 6,
+  "t": "Modelo do Gespública",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6b488385fe4617eb",
+  "d": 6,
+  "t": "Metodologia ágil",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-2678fa8ce69c11bd",
+  "d": 6,
+  "t": "Noções de administração de recursos materiais",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-a3afa14bdefeb8ef",
+  "d": 6,
+  "t": "Noções de ESG",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ad04642441b736a7",
+  "d": 8,
+  "t": "Instrução Normativa nº 5/2017 da Secretaria de Gestão do Ministério do Planejamento, Desenvolvimento e Gestão",
+  "group": "",
+  "sources": [
+   "TCU TEFC 2025"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-de4ede1820e46a5a",
+  "d": 4,
+  "t": "Engenharia de prompts",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-6e9308db571a8e22",
+  "d": 4,
+  "t": "Aprendizado supervisionado, não supervisionado e por reforço",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-7e56775495c11368",
+  "d": 4,
+  "t": "IA generativa: conceitos, exemplos e casos de uso",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-ff2aa99f622e8eac",
+  "d": 8,
+  "t": "Estudo Técnico Preliminar e Termo de Referência",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-3dd63ed0c2af7353",
+  "d": 7,
+  "t": "Nova Governança Pública (New Public Governance): conceito, fundamentos e evolução",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-e13923b9f36745b1",
+  "d": 7,
+  "t": "Coprodução do bem público, participação cidadã e transparência ativa",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-77b1a070e3857987",
+  "d": 7,
+  "t": "Valor Público, cadeia de valor público",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-80484fdc7592cbf6",
+  "d": 7,
+  "t": "Decreto Federal nº 9.203/2017 e suas alterações",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-9005f4fabe557e0e",
+  "d": 1,
+  "t": "Parecer: responsabilidade do emissor do parecer",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-be3a5e234be25ddd",
+  "d": 1,
+  "t": "Direito administrativo disciplinar: fontes e princípios",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-1ca17a991b9bfd62",
+  "d": 1,
+  "t": "Ilícito de direito administrativo disciplinar",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ },
+ {
+  "id": "base-5be0934d5b80670e",
+  "d": 1,
+  "t": "Procedimentos disciplinares da administração pública",
+  "group": "",
+  "sources": [
+   "Câmara — edital 04.10"
+  ],
+  "done": false,
+  "q": false,
+  "reviews": []
+ }
+]
