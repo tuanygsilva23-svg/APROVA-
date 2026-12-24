@@ -7,380 +7,91 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <style>
     :root {
-      --navy: #0e1e36;
-      --navy-2: #162b4d;
-      --sand: #e6d7be;
-      --sand-dark: #d5c19e;
-      --bg: #f3f4f6;
-      --card: #ffffff;
-      --text: #1b2533;
-      --muted: #64748b;
-      --border: #e5e7eb;
-      --green: #0f766e;
-      --green-bg: #e6f7f5;
-      --blue: #1d4ed8;
-      --blue-bg: #eff6ff;
-      --amber: #b45309;
-      --amber-bg: #fef3c7;
+      --navy: #0e1e36; --navy-2: #162b4d; --sand: #e6d7be; --sand-dark: #d5c19e;
+      --bg: #f3f4f6; --card: #ffffff; --text: #1b2533; --muted: #64748b;
+      --border: #e5e7eb; --green: #0f766e; --green-bg: #e6f7f5;
+      --blue: #1d4ed8; --blue-bg: #eff6ff; --amber: #b45309; --amber-bg: #fef3c7;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Manrope', sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      font-size: 14px;
-    }
-
-    header {
-      background: var(--navy);
-      color: #fff;
-      padding: 12px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      border-bottom: 3px solid var(--sand);
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 1.25rem;
-      font-weight: 800;
-      letter-spacing: 0.4px;
-    }
-    .brand-plus {
-      background: var(--sand);
-      color: var(--navy);
-      padding: 1px 7px;
-      border-radius: 5px;
-      font-size: 1rem;
-    }
-    .header-sub {
-      font-size: 0.8rem;
-      color: rgba(255,255,255,0.72);
-      font-weight: 500;
-      margin-left: 6px;
-    }
+    body { font-family: 'Manrope', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; font-size: 14px; }
+    header { background: var(--navy); color: #fff; padding: 12px 22px; display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 3px solid var(--sand); }
+    .brand { display: flex; align-items: center; gap: 8px; font-size: 1.25rem; font-weight: 800; }
+    .brand-plus { background: var(--sand); color: var(--navy); padding: 1px 7px; border-radius: 5px; font-size: 1rem; }
+    .header-sub { font-size: 0.8rem; color: rgba(255,255,255,0.72); margin-left: 6px; }
     .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-
-    .btn {
-      font-family: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      border: none;
-      border-radius: 8px;
-      padding: 7px 12px;
-      cursor: pointer;
-      transition: 0.15s;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 5px;
-    }
+    .btn { font-family: inherit; font-size: 0.78rem; font-weight: 700; border: none; border-radius: 8px; padding: 7px 12px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px; }
     .btn-sand { background: var(--sand); color: var(--navy); }
-    .btn-sand:hover { background: var(--sand-dark); }
-    .btn-outline {
-      background: transparent;
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.28);
-    }
-    .btn-outline:hover { background: rgba(255,255,255,0.08); }
+    .btn-outline { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.28); }
     .btn-navy { background: var(--navy); color: #fff; }
-    .btn-navy:hover { background: var(--navy-2); }
     .btn-soft { background: #f8fafc; color: var(--navy); border: 1px solid var(--border); }
-    .btn-soft:hover { background: #edf2f7; }
-
-    .container {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 16px 20px 40px;
-    }
-
-    .top-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
+    .container { max-width: 1180px; margin: 0 auto; padding: 16px 20px 40px; }
+    .top-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
     .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-    .tab-btn {
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.82rem;
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #fff;
-      color: var(--muted);
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: var(--navy);
-      color: var(--sand);
-      border-color: var(--navy);
-    }
-    .focus-chips { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-    .focus-chip {
-      background: var(--navy);
-      color: var(--sand);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
+    .tab-btn { font-family: inherit; font-weight: 700; font-size: 0.82rem; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: #fff; color: var(--muted); cursor: pointer; }
+    .tab-btn.active { background: var(--navy); color: var(--sand); border-color: var(--navy); }
+    .focus-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+    .focus-chip { background: var(--navy); color: var(--sand); font-size: 0.72rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
-
-    .toolbar {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-    .toolbar input, .toolbar select {
-      font-family: inherit;
-      padding: 8px 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #fff;
-      font-size: 0.84rem;
-      color: var(--text);
-    }
+    .toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .toolbar input, .toolbar select { font-family: inherit; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: #fff; font-size: 0.84rem; }
     .toolbar input { flex: 1; min-width: 200px; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 14px;
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .card.focused {
-      border: 1.5px solid var(--navy);
-      box-shadow: 0 3px 10px rgba(14,30,54,0.06);
-    }
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .foco-pill {
-      display: inline-block;
-      background: var(--sand);
-      color: var(--navy);
-      font-size: 0.65rem;
-      font-weight: 800;
-      padding: 2px 7px;
-      border-radius: 4px;
-      margin-bottom: 4px;
-      letter-spacing: 0.3px;
-    }
-    .card h2 { font-size: 1rem; color: var(--navy); line-height: 1.25; }
-    .orgao-sub { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
-
-    .badge {
-      font-size: 0.65rem;
-      font-weight: 800;
-      padding: 3px 8px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .card.focused { border: 1.5px solid var(--navy); }
+    .card-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .foco-pill { display: inline-block; background: var(--sand); color: var(--navy); font-size: 0.65rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; margin-bottom: 4px; }
+    .card h2 { font-size: 1rem; color: var(--navy); }
+    .orgao-sub { font-size: 0.78rem; color: var(--muted); }
+    .badge { font-size: 0.65rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; text-transform: uppercase; }
     .badge-aberto { background: var(--green-bg); color: var(--green); }
     .badge-previsto { background: var(--amber-bg); color: var(--amber); }
     .badge-autorizado { background: var(--blue-bg); color: var(--blue); }
-
-    .meta-line {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-      font-size: 0.76rem;
-      color: var(--muted);
-      background: var(--bg);
-      padding: 8px 10px;
-      border-radius: 8px;
-    }
+    .meta-line { display: flex; flex-direction: column; gap: 4px; font-size: 0.76rem; color: var(--muted); background: var(--bg); padding: 8px 10px; border-radius: 8px; }
     .meta-line b { color: var(--navy); }
-
-    .dates-box {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px 10px;
-      font-size: 0.74rem;
-      border: 1px dashed var(--border);
-      padding: 8px 10px;
-      border-radius: 8px;
-      background: #fafbfc;
-    }
+    .dates-box { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 0.74rem; border: 1px dashed var(--border); padding: 8px 10px; border-radius: 8px; background: #fafbfc; }
     .dates-box span { color: var(--muted); }
     .dates-box b { color: var(--navy); display: block; font-size: 0.76rem; }
-
-    .progress-label {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--navy);
-      margin-bottom: 4px;
-    }
-    .progress-bar {
-      height: 6px;
-      background: var(--border);
-      border-radius: 999px;
-      overflow: hidden;
-    }
-    .progress-fill {
-      height: 100%;
-      background: var(--green);
-      border-radius: 999px;
-      transition: width 0.2s;
-    }
-
-    .card-actions {
-      display: flex;
-      gap: 6px;
-      margin-top: 2px;
-    }
+    .progress-label { display: flex; justify-content: space-between; font-size: 0.75rem; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+    .progress-bar { height: 6px; background: var(--border); border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--green); border-radius: 999px; }
+    .card-actions { display: flex; gap: 6px; }
     .card-actions .btn { flex: 1; padding: 7px 8px; font-size: 0.75rem; }
-
-    .card-footer-links {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: -2px;
-    }
-    .link-btn {
-      background: none;
-      border: none;
-      font-family: inherit;
-      font-size: 0.73rem;
-      font-weight: 700;
-      cursor: pointer;
-      text-decoration: underline;
-      padding: 0;
-    }
+    .card-footer-links { display: flex; justify-content: space-between; }
+    .link-btn { background: none; border: none; font-family: inherit; font-size: 0.73rem; font-weight: 700; cursor: pointer; text-decoration: underline; }
     .link-edit { color: var(--navy); }
     .link-del { color: #dc2626; }
-
-    .compare-controls {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 16px;
-      margin-bottom: 14px;
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
+    .compare-controls { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 16px; margin-bottom: 14px; display: flex; gap: 12px; flex-wrap: wrap; }
     .compare-controls .field { flex: 1; min-width: 200px; margin: 0; }
-    .compare-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 14px;
-    }
-    .compare-col {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px;
-    }
+    .compare-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 14px; }
+    .compare-col { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
     .compare-col.common { border-top: 3px solid var(--green); }
     .compare-col.only-a { border-top: 3px solid var(--blue); }
     .compare-col.only-b { border-top: 3px solid var(--amber); }
     .compare-col h3 { font-size: 0.9rem; color: var(--navy); margin-bottom: 10px; }
-
-    .topic-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 9px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      margin-bottom: 6px;
-      cursor: pointer;
-    }
+    .topic-item { display: flex; align-items: center; gap: 8px; padding: 7px 9px; border: 1px solid var(--border); border-radius: 7px; margin-bottom: 6px; cursor: pointer; }
     .topic-item.done { background: #f0fdfa; border-color: #99f6e4; }
     .topic-item.done .topic-name { text-decoration: line-through; color: var(--green); }
-    .topic-item input[type="checkbox"] { accent-color: var(--green); width: 15px; height: 15px; }
     .topic-name { font-size: 0.8rem; font-weight: 600; flex: 1; }
-    .shared-tag {
-      font-size: 0.65rem;
-      background: var(--green-bg);
-      color: var(--green);
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-weight: 800;
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(14,30,54,0.55);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 14px;
-      z-index: 100;
-    }
+    .shared-tag { font-size: 0.65rem; background: var(--green-bg); color: var(--green); padding: 2px 6px; border-radius: 4px; font-weight: 800; }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(14,30,54,0.55); display: none; align-items: center; justify-content: center; padding: 14px; z-index: 100; }
     .modal-backdrop.open { display: flex; }
-    .modal {
-      background: #fff;
-      border-radius: 12px;
-      width: 100%;
-      max-width: 540px;
-      padding: 20px;
-      max-height: 92vh;
-      overflow-y: auto;
-    }
+    .modal { background: #fff; border-radius: 12px; width: 100%; max-width: 580px; padding: 20px; max-height: 92vh; overflow-y: auto; }
     .modal h3 { color: var(--navy); margin-bottom: 12px; font-size: 1.05rem; }
     .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .field { margin-bottom: 10px; }
     .field label { display: block; font-size: 0.76rem; font-weight: 700; margin-bottom: 3px; color: var(--navy); }
-    .field input, .field select, .field textarea {
-      width: 100%;
-      font-family: inherit;
-      padding: 8px 10px;
-      border: 1px solid var(--border);
-      border-radius: 7px;
-      font-size: 0.84rem;
-    }
-    .modal-section-title {
-      font-size: 0.74rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: var(--muted);
-      margin: 10px 0 8px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-    }
+    .field input, .field select, .field textarea { width: 100%; font-family: inherit; padding: 8px 10px; border: 1px solid var(--border); border-radius: 7px; font-size: 0.84rem; }
+    .status-msg { font-size: 0.78rem; color: var(--green); font-weight: 700; margin-bottom: 8px; min-height: 18px; }
     .modal-footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
   </style>
 </head>
 <body>
-
   <header>
-    <div class="brand">
-      APROVA <span class="brand-plus">+</span>
-      <span class="header-sub">Radar & Comparador</span>
-    </div>
+    <div class="brand">APROVA <span class="brand-plus">+</span><span class="header-sub">Radar & Comparador</span></div>
     <div class="header-actions">
       <a href="index.html" class="btn btn-outline">← Meu Dia</a>
       <button class="btn btn-outline" onclick="restaurarPadrao()">↻ Restaurar Padrão</button>
@@ -421,14 +132,8 @@
 
     <section id="tab-comparar" class="tab-panel">
       <div class="compare-controls">
-        <div class="field">
-          <label>Concurso A</label>
-          <select id="comp-a" onchange="renderComparador()"></select>
-        </div>
-        <div class="field">
-          <label>Concurso B</label>
-          <select id="comp-b" onchange="renderComparador()"></select>
-        </div>
+        <div class="field"><label>Concurso A</label><select id="comp-a" onchange="renderComparador()"></select></div>
+        <div class="field"><label>Concurso B</label><select id="comp-b" onchange="renderComparador()"></select></div>
       </div>
       <div id="compare-result" class="compare-grid"></div>
     </section>
@@ -438,79 +143,29 @@
     </section>
   </main>
 
-  <!-- Modal Criar / Editar Concurso -->
+  <!-- Modal Novo / Editar -->
   <div class="modal-backdrop" id="modal-concurso">
     <div class="modal">
       <h3 id="modal-concurso-titulo">Adicionar Concurso</h3>
       <form onsubmit="salvarConcurso(event)">
-        <div class="field">
-          <label>Órgão *</label>
-          <input type="text" id="c-nome" required placeholder="Ex.: Receita Federal, ANPD..." />
-        </div>
-        <div class="field">
-          <label>Cargo(s)</label>
-          <input type="text" id="c-cargo" placeholder="Ex.: Auditor-Fiscal / Analista-Tributário" />
+        <div class="field"><label>Órgão *</label><input type="text" id="c-nome" required /></div>
+        <div class="field"><label>Cargo(s)</label><input type="text" id="c-cargo" /></div>
+        <div class="row-2">
+          <div class="field"><label>Área</label><select id="c-area"><option>Fiscal</option><option>Agências / Regulação</option><option>Tribunais</option><option>Controle</option><option>Outras</option></select></div>
+          <div class="field"><label>Status</label><select id="c-status"><option>Aberto</option><option>Autorizado</option><option>Previsto</option></select></div>
         </div>
         <div class="row-2">
-          <div class="field">
-            <label>Área</label>
-            <select id="c-area">
-              <option value="Fiscal">Fiscal</option>
-              <option value="Agências / Regulação">Agências / Regulação</option>
-              <option value="Tribunais">Tribunais</option>
-              <option value="Controle">Controle</option>
-              <option value="Outras">Outras</option>
-            </select>
-          </div>
-          <div class="field">
-            <label>Status</label>
-            <select id="c-status">
-              <option value="Aberto">Aberto</option>
-              <option value="Autorizado">Autorizado</option>
-              <option value="Previsto">Previsto</option>
-            </select>
-          </div>
+          <div class="field"><label>Banca</label><input type="text" id="c-banca" /></div>
+          <div class="field"><label>Vagas</label><input type="text" id="c-vagas" /></div>
+        </div>
+        <div class="field"><label>Salário inicial</label><input type="text" id="c-salario" /></div>
+        <div class="row-2">
+          <div class="field"><label>Inscrição</label><input type="text" id="c-inscricao" /></div>
+          <div class="field"><label>Isenção</label><input type="text" id="c-isencao" /></div>
         </div>
         <div class="row-2">
-          <div class="field">
-            <label>Banca</label>
-            <input type="text" id="c-banca" placeholder="Ex.: FGV, Cebraspe" />
-          </div>
-          <div class="field">
-            <label>Vagas</label>
-            <input type="text" id="c-vagas" placeholder="Ex.: 146 vagas imediatas" />
-          </div>
-        </div>
-        <div class="field">
-          <label>Salário inicial</label>
-          <input type="text" id="c-salario" placeholder="Ex.: R$ 22.921,71 (Auditor) / R$ 12.735,99 (Analista)" />
-        </div>
-
-        <div class="modal-section-title">📅 Cronograma do Edital</div>
-        <div class="row-2">
-          <div class="field">
-            <label>Período de Inscrição</label>
-            <input type="text" id="c-inscricao" />
-          </div>
-          <div class="field">
-            <label>Isenção de Taxa</label>
-            <input type="text" id="c-isencao" />
-          </div>
-        </div>
-        <div class="row-2">
-          <div class="field">
-            <label>Envio de Documentação</label>
-            <input type="text" id="c-documentacao" />
-          </div>
-          <div class="field">
-            <label>Data da Prova</label>
-            <input type="text" id="c-prova" />
-          </div>
-        </div>
-
-        <div class="field" id="wrap-topicos-modal">
-          <label>Tópicos do Edital (um por linha)</label>
-          <textarea id="c-topicos" rows="3"></textarea>
+          <div class="field"><label>Documentação</label><input type="text" id="c-documentacao" /></div>
+          <div class="field"><label>Data da prova</label><input type="text" id="c-prova" /></div>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-soft" onclick="fecharModal('modal-concurso')">Cancelar</button>
@@ -520,402 +175,285 @@
     </div>
   </div>
 
-  <!-- Modal Importar Edital -->
+  <!-- Modal Importar PDF + Seletor de Cargo -->
   <div class="modal-backdrop" id="modal-import">
     <div class="modal">
-      <h3 id="import-title">Importar Edital</h3>
-      <p style="font-size:0.8rem;color:var(--muted);margin-bottom:10px;">
-        Copie o conteúdo programático do PDF do edital e cole abaixo (um tópico por linha, ou separado por ponto e vírgula).
-      </p>
-      <textarea id="import-text" rows="8"></textarea>
+      <h3 id="import-title">Importar Edital (PDF)</h3>
+      <div class="field">
+        <label>1. Anexar PDF do edital</label>
+        <input type="file" id="pdf-file" accept="application/pdf" onchange="processarPdf(event)" />
+      </div>
+      <div id="pdf-status" class="status-msg"></div>
+      <div class="field">
+        <label>2. Selecionar cargo identificado no edital</label>
+        <select id="cargo-select" onchange="aplicarCargoSelecionado()">
+          <option value="">— Selecione um cargo após anexar o PDF —</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>3. Conteúdo programático extraído (editável antes de importar)</label>
+        <textarea id="import-text" rows="8" placeholder="Os tópicos do cargo selecionado aparecem aqui automaticamente..."></textarea>
+      </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-soft" onclick="fecharModal('modal-import')">Cancelar</button>
-        <button type="button" class="btn btn-navy" onclick="confirmarImportacao()">Importar Tópicos</button>
+        <button type="button" class="btn btn-navy" onclick="confirmarImportacao()">Importar para o Radar</button>
       </div>
     </div>
   </div>
 
   <script>
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+
     const CONCURSOS_KEY = 'aprovamais_radar_concursos_v4';
     const FOCOS_KEY = 'aprovamais_radar_focos_v4';
     const ESTUDADOS_KEY = 'aprovamais_topicos_estudados_v1';
     let importTargetId = null;
     let editTargetId = null;
+    let cargosExtraidos = {};
 
     const INICIAIS = [
       {
-        id: 'rfb',
-        nome: 'Receita Federal (RFB) — Edital nº 1/2026',
-        cargo: 'Auditor-Fiscal (30) / Analista-Tributário (116)',
-        area: 'Fiscal',
-        status: 'Aberto',
-        banca: 'FGV',
-        vagas: '146 vagas imediatas',
-        salario: 'R$ 22.921,71 (Auditor) / R$ 12.735,99 (Analista)',
-        inscricao: '21/12/2026 a 04/02/2027',
-        isencao: '21/12/2026 a 05/01/2027',
-        documentacao: 'Conforme edital / etapas',
-        prova: '21/03/2027',
-        topicos: [
-          'Direito Constitucional — Arts. 1º ao 10',
-          'Direito Constitucional — Arts. 11 ao 17',
-          'Direito Administrativo — Princípios e Poderes',
-          'Direito Administrativo — Lei 14.133/2021 (Licitações)',
-          'Língua Portuguesa — Interpretação e Gramática',
-          'Direito Tributário — Sistema Tributário Nacional (CTN)',
-          'Contabilidade Geral e Avançada',
-          'Comércio Internacional e Legislação Aduaneira'
-        ]
+        id: 'rfb', nome: 'Receita Federal (RFB) — Edital nº 1/2026', cargo: 'Auditor-Fiscal (30) / Analista-Tributário (116)',
+        area: 'Fiscal', status: 'Aberto', banca: 'FGV', vagas: '146 vagas imediatas',
+        salario: 'R$ 22.921,71 (Auditor) / R$ 12.735,99 (Analista)', inscricao: '21/12/2026 a 04/02/2027',
+        isencao: '21/12/2026 a 05/01/2027', documentacao: 'Conforme edital / etapas', prova: '21/03/2027',
+        topicos: ['Direito Constitucional — Arts. 1º ao 10', 'Direito Administrativo — Princípios e Poderes', 'Direito Tributário — CTN', 'Contabilidade Geral e Avançada']
       },
       {
-        id: 'anpd',
-        nome: 'ANPD — Edital nº 1/2026',
-        cargo: 'Especialista em Regulação de Proteção de Dados (4 áreas)',
-        area: 'Agências / Regulação',
-        status: 'Aberto',
-        banca: 'Cebraspe',
-        vagas: '50 vagas imediatas (até 286 c/ CR)',
-        salario: 'R$ 17.726,42 inicial (até R$ 29.119,71)',
-        inscricao: '28/12/2026 a 25/01/2027',
-        isencao: 'Conforme edital',
-        documentacao: 'Conforme edital / etapas',
-        prova: '18/04/2027',
-        topicos: [
-          'Direito Constitucional — Arts. 1º ao 10',
-          'Direito Administrativo — Princípios e Poderes',
-          'Direito Administrativo — Lei 14.133/2021 (Licitações)',
-          'Língua Portuguesa — Interpretação e Gramática',
-          'LGPD — Lei 13.709/2018 (Completa)',
-          'Segurança da Informação e Governança de Dados',
-          'Regulação e Agências Reguladoras'
-        ]
+        id: 'anpd', nome: 'ANPD — Edital nº 1/2026', cargo: 'Especialista em Regulação de Proteção de Dados (4 áreas)',
+        area: 'Agências / Regulação', status: 'Aberto', banca: 'Cebraspe', vagas: '50 vagas imediatas (até 286 c/ CR)',
+        salario: 'R$ 17.726,42 inicial (até R$ 29.119,71)', inscricao: '28/12/2026 a 25/01/2027',
+        isencao: 'Conforme edital', documentacao: 'Conforme edital / etapas', prova: '18/04/2027',
+        topicos: ['Direito Constitucional — Arts. 1º ao 10', 'Direito Administrativo — Princípios e Poderes', 'LGPD — Lei 13.709/2018 (Completa)', 'Segurança da Informação e Governança de Dados']
       }
     ];
 
-    function norm(s) {
-      return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
-    }
-
-    function carregarConcursos() {
-      try {
-        const s = localStorage.getItem(CONCURSOS_KEY);
-        if (s) return JSON.parse(s);
-      } catch (e) {}
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    const carregarConcursos = () => {
+      try { const s = localStorage.getItem(CONCURSOS_KEY); if (s) return JSON.parse(s); } catch (e) {}
       localStorage.setItem(CONCURSOS_KEY, JSON.stringify(INICIAIS));
       return JSON.parse(JSON.stringify(INICIAIS));
-    }
-    function salvarConcursos(l) { localStorage.setItem(CONCURSOS_KEY, JSON.stringify(l)); }
-
-    function restaurarPadrao() {
-      if (!confirm('Restaurar Receita Federal e ANPD com os dados padrão do edital?')) return;
+    };
+    const salvarConcursos = l => localStorage.setItem(CONCURSOS_KEY, JSON.stringify(l));
+    const restaurarPadrao = () => {
+      if (!confirm('Restaurar dados padrão?')) return;
       localStorage.setItem(CONCURSOS_KEY, JSON.stringify(INICIAIS));
       localStorage.setItem(FOCOS_KEY, JSON.stringify(['rfb', 'anpd']));
       renderTudo();
-    }
-
-    function carregarFocos() {
-      try {
-        const s = localStorage.getItem(FOCOS_KEY);
-        if (s) return JSON.parse(s);
-      } catch (e) {}
-      const p = ['rfb', 'anpd'];
-      localStorage.setItem(FOCOS_KEY, JSON.stringify(p));
-      return p;
-    }
-    function toggleFoco(id) {
+    };
+    const carregarFocos = () => {
+      try { const s = localStorage.getItem(FOCOS_KEY); if (s) return JSON.parse(s); } catch (e) {}
+      return ['rfb', 'anpd'];
+    };
+    const toggleFoco = id => {
       let f = carregarFocos();
       f = f.includes(id) ? f.filter(x => x !== id) : [...f, id];
       localStorage.setItem(FOCOS_KEY, JSON.stringify(f));
       renderTudo();
-    }
-
-    function carregarEstudados() {
-      try {
-        const s = localStorage.getItem(ESTUDADOS_KEY);
-        if (s) return JSON.parse(s);
-      } catch (e) {}
+    };
+    const carregarEstudados = () => {
+      try { const s = localStorage.getItem(ESTUDADOS_KEY); if (s) return JSON.parse(s); } catch (e) {}
       return [];
-    }
-    function toggleEstudado(texto) {
+    };
+    const toggleEstudado = texto => {
       const k = norm(texto);
       let e = carregarEstudados();
       e = e.includes(k) ? e.filter(x => x !== k) : [...e, k];
       localStorage.setItem(ESTUDADOS_KEY, JSON.stringify(e));
       renderTudo();
-    }
-
-    function mudarAba(aba, btn) {
+    };
+    const mudarAba = (aba, btn) => {
       document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
       document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
       document.getElementById('tab-' + aba).classList.add('active');
       btn.classList.add('active');
-    }
-
-    function fecharModal(id) { document.getElementById(id).classList.remove('open'); }
+    };
+    const fecharModal = id => document.getElementById(id).classList.remove('open');
 
     function abrirModalNovo() {
       editTargetId = null;
       document.getElementById('modal-concurso-titulo').textContent = 'Adicionar Concurso';
-      document.getElementById('wrap-topicos-modal').style.display = 'block';
-      ['c-nome','c-cargo','c-banca','c-vagas','c-salario','c-inscricao','c-isencao','c-documentacao','c-prova','c-topicos']
-        .forEach(id => document.getElementById(id).value = '');
-      document.getElementById('c-area').value = 'Fiscal';
-      document.getElementById('c-status').value = 'Aberto';
+      ['c-nome','c-cargo','c-banca','c-vagas','c-salario','c-inscricao','c-isencao','c-documentacao','c-prova'].forEach(id => document.getElementById(id).value = '');
       document.getElementById('modal-concurso').classList.add('open');
     }
-
     function abrirModalEditar(id) {
       const c = carregarConcursos().find(x => x.id === id);
       if (!c) return;
       editTargetId = id;
-      document.getElementById('modal-concurso-titulo').textContent = 'Editar Dados e Datas — ' + c.nome;
-      document.getElementById('wrap-topicos-modal').style.display = 'none';
-      document.getElementById('c-nome').value = c.nome || '';
-      document.getElementById('c-cargo').value = c.cargo || '';
-      document.getElementById('c-area').value = c.area || 'Outras';
-      document.getElementById('c-status').value = c.status || 'Aberto';
-      document.getElementById('c-banca').value = c.banca || '';
-      document.getElementById('c-vagas').value = c.vagas || '';
-      document.getElementById('c-salario').value = c.salario || '';
-      document.getElementById('c-inscricao').value = c.inscricao || '';
-      document.getElementById('c-isencao').value = c.isencao || '';
-      document.getElementById('c-documentacao').value = c.documentacao || '';
-      document.getElementById('c-prova').value = c.prova || '';
+      document.getElementById('modal-concurso-titulo').textContent = 'Editar — ' + c.nome;
+      ['nome','cargo','area','status','banca','vagas','salario','inscricao','isencao','documentacao','prova'].forEach(k => {
+        const el = document.getElementById('c-' + k);
+        if (el) el.value = c[k] || '';
+      });
       document.getElementById('modal-concurso').classList.add('open');
     }
-
-    function abrirModalImport(id) {
-      importTargetId = id;
-      const c = carregarConcursos().find(x => x.id === id);
-      document.getElementById('import-title').textContent = 'Importar Edital — ' + (c ? c.nome : '');
-      document.getElementById('import-text').value = '';
-      document.getElementById('modal-import').classList.add('open');
-    }
-
-    function confirmarImportacao() {
-      const raw = document.getElementById('import-text').value;
-      const novos = raw
-        .split(/\n|;/)
-        .map(t => t.replace(/^[\d\.\-\*\s]+/, '').trim())
-        .filter(t => t.length > 2);
-
-      if (!novos.length) { fecharModal('modal-import'); return; }
-      const lista = carregarConcursos();
-      const c = lista.find(x => x.id === importTargetId);
-      if (c) {
-        c.topicos = c.topicos || [];
-        novos.forEach(t => {
-          if (!c.topicos.some(ex => norm(ex) === norm(t))) c.topicos.push(t);
-        });
-        salvarConcursos(lista);
-      }
-      fecharModal('modal-import');
-      renderTudo();
-    }
-
     function salvarConcurso(e) {
       e.preventDefault();
       const lista = carregarConcursos();
       const dados = {
-        nome: document.getElementById('c-nome').value.trim(),
-        cargo: document.getElementById('c-cargo').value.trim() || 'A confirmar',
-        area: document.getElementById('c-area').value,
-        status: document.getElementById('c-status').value,
-        banca: document.getElementById('c-banca').value.trim() || 'A definir',
-        vagas: document.getElementById('c-vagas').value.trim() || 'A confirmar',
-        salario: document.getElementById('c-salario').value.trim() || 'A confirmar',
-        inscricao: document.getElementById('c-inscricao').value.trim() || 'A confirmar',
-        isencao: document.getElementById('c-isencao').value.trim() || 'A confirmar',
-        documentacao: document.getElementById('c-documentacao').value.trim() || 'A confirmar',
-        prova: document.getElementById('c-prova').value.trim() || 'A confirmar'
+        nome: c-nome.value.trim(), cargo: c-cargo.value.trim() || 'A confirmar', area: c-area.value,
+        status: c-status.value, banca: c-banca.value.trim() || 'A definir', vagas: c-vagas.value.trim() || 'A confirmar',
+        salario: c-salario.value.trim() || 'A confirmar', inscricao: c-inscricao.value.trim() || 'A confirmar',
+        isencao: c-isencao.value.trim() || 'A confirmar', documentacao: c-documentacao.value.trim() || 'A confirmar',
+        prova: c-prova.value.trim() || 'A confirmar'
       };
-
       if (editTargetId) {
         const idx = lista.findIndex(x => x.id === editTargetId);
         if (idx !== -1) lista[idx] = { ...lista[idx], ...dados };
       } else {
-        const topicos = document.getElementById('c-topicos').value
-          .split('\n').map(t => t.trim()).filter(Boolean);
-        lista.unshift({
-          id: 'c_' + Date.now(),
-          ...dados,
-          topicos: topicos.length ? topicos : ['Direito Constitucional — Arts. 1º ao 10']
-        });
+        lista.unshift({ id: 'c_' + Date.now(), ...dados, topicos: [] });
       }
       salvarConcursos(lista);
       fecharModal('modal-concurso');
       renderTudo();
     }
 
-    function remover(id) {
-      if (!confirm('Remover este concurso?')) return;
-      salvarConcursos(carregarConcursos().filter(c => c.id !== id));
-      localStorage.setItem(FOCOS_KEY, JSON.stringify(carregarFocos().filter(f => f !== id)));
+    function abrirModalImport(id) {
+      importTargetId = id;
+      cargosExtraidos = {};
+      const c = carregarConcursos().find(x => x.id === id);
+      document.getElementById('import-title').textContent = 'Importar PDF — ' + (c ? c.nome : '');
+      document.getElementById('pdf-file').value = '';
+      document.getElementById('pdf-status').textContent = '';
+      document.getElementById('cargo-select').innerHTML = '<option value="">— Selecione um cargo após anexar o PDF —</option>';
+      document.getElementById('import-text').value = '';
+      document.getElementById('modal-import').classList.add('open');
+    }
+
+    async function processarPdf(ev) {
+      const file = ev.target.files[0];
+      if (!file) return;
+      const statusEl = document.getElementById('pdf-status');
+      statusEl.textContent = 'Lendo PDF no navegador...';
+      try {
+        const buf = await file.arrayBuffer();
+        const pdf = await pdfjsLib.getDocument({ data: buf }).promise;
+        let textoCompleto = '';
+        for (let p = 1; p <= pdf.numPages; p++) {
+          const page = await pdf.getPage(p);
+          const content = await page.getTextContent();
+          textoCompleto += content.items.map(i => i.str).join(' ') + '\n';
+        }
+        const linhas = textoCompleto.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        cargosExtraidos = extrairCargosETopicos(textoCompleto, linhas);
+        const sel = document.getElementById('cargo-select');
+        const nomesCargos = Object.keys(cargosExtraidos);
+        sel.innerHTML = nomesCargos.map(k => `<option value="${k}">${k}</option>`).join('');
+        statusEl.textContent = `PDF lido (${pdf.numPages} págs.) — ${nomesCargos.length} cargo(s)/bloco(s) encontrado(s).`;
+        aplicarCargoSelecionado();
+      } catch (err) {
+        statusEl.textContent = 'Não foi possível extrair texto desse PDF (pode ser imagem/escaneado).';
+      }
+    }
+
+    function extrairCargosETopicos(texto, linhas) {
+      const regexCargo = /(cargo|especialidade|perfil|área)\s*[:\-–]\s*([^\n]{3,80})/gi;
+      const encontrados = [];
+      let m;
+      while ((m = regexCargo.exec(texto)) !== null) {
+        const nome = m[2].trim();
+        if (!encontrados.includes(nome)) encontrados.push(nome);
+      }
+      const topicosCandidatos = linhas
+        .filter(l => l.length > 12 && l.length < 180)
+        .filter(l => /(direito|contabilidade|portugu|lgpd|administra|tribut|inform|legisla|racioc|econom|governan|art\.|lei\s+\d)/i.test(l))
+        .slice(0, 80);
+
+      if (!encontrados.length) {
+        return { 'Conteúdo Geral do Edital': topicosCandidatos };
+      }
+      const mapa = {};
+      encontrados.slice(0, 12).forEach(cargo => {
+        mapa[cargo] = topicosCandidatos;
+      });
+      return mapa;
+    }
+
+    function aplicarCargoSelecionado() {
+      const cargo = document.getElementById('cargo-select').value;
+      const topicos = cargosExtraidos[cargo] || [];
+      document.getElementById('import-text').value = topicos.join('\n');
+    }
+
+    function confirmarImportacao() {
+      const cargo = document.getElementById('cargo-select').value;
+      const novos = document.getElementById('import-text').value.split(/\n|;/).map(t => t.trim()).filter(t => t.length > 2);
+      const lista = carregarConcursos();
+      const c = lista.find(x => x.id === importTargetId);
+      if (c) {
+        if (cargo && cargo !== 'Conteúdo Geral do Edital') c.cargo = cargo;
+        c.topicos = c.topicos || [];
+        novos.forEach(t => { if (!c.topicos.some(ex => norm(ex) === norm(t))) c.topicos.push(t); });
+        salvarConcursos(lista);
+      }
+      fecharModal('modal-import');
       renderTudo();
     }
 
-    function badgeClass(s) {
-      if (s === 'Aberto') return 'badge-aberto';
-      if (s === 'Autorizado') return 'badge-autorizado';
-      return 'badge-previsto';
-    }
-
-    function calcProg(topicos, estudados) {
-      if (!topicos || !topicos.length) return { feitos: 0, total: 0, pct: 0 };
-      const feitos = topicos.filter(t => estudados.includes(norm(t))).length;
+    const remover = id => {
+      if (!confirm('Remover este concurso?')) return;
+      salvarConcursos(carregarConcursos().filter(c => c.id !== id));
+      renderTudo();
+    };
+    const badgeClass = s => s === 'Aberto' ? 'badge-aberto' : s === 'Autorizado' ? 'badge-autorizado' : 'badge-previsto';
+    const calcProg = (topicos, est) => {
+      if (!topicos?.length) return { feitos: 0, total: 0, pct: 0 };
+      const feitos = topicos.filter(t => est.includes(norm(t))).length;
       return { feitos, total: topicos.length, pct: Math.round((feitos / topicos.length) * 100) };
-    }
+    };
 
     function renderRadar() {
-      const lista = carregarConcursos();
-      const focos = carregarFocos();
-      const estudados = carregarEstudados();
-
+      const lista = carregarConcursos(), focos = carregarFocos(), est = carregarEstudados();
       const ativos = lista.filter(c => focos.includes(c.id));
-      document.getElementById('focus-chips').innerHTML = ativos.length
-        ? ativos.map(c => `<span class="focus-chip">★ ${c.nome.split('—')[0].trim()}</span>`).join('')
-        : `<span style="font-size:0.78rem;color:var(--muted);">Nenhum foco ativo</span>`;
-
-      const q = document.getElementById('busca').value.toLowerCase();
-      const area = document.getElementById('filtro-area').value;
-      const status = document.getElementById('filtro-status').value;
-
-      const filtrados = lista.filter(c =>
-        (!q || c.nome.toLowerCase().includes(q) || c.cargo.toLowerCase().includes(q) || c.banca.toLowerCase().includes(q)) &&
-        (area === 'TODAS' || c.area === area) &&
-        (status === 'TODOS' || c.status === status)
-      );
-
+      document.getElementById('focus-chips').innerHTML = ativos.map(c => `<span class="focus-chip">★ ${c.nome.split('—')[0].trim()}</span>`).join('');
+      const q = busca.value.toLowerCase(), area = document.getElementById('filtro-area').value, status = document.getElementById('filtro-status').value;
+      const filtrados = lista.filter(c => (!q || c.nome.toLowerCase().includes(q) || c.cargo.toLowerCase().includes(q)) && (area === 'TODAS' || c.area === area) && (status === 'TODOS' || c.status === status));
       document.getElementById('lista-concursos').innerHTML = filtrados.map(c => {
-        const isFocus = focos.includes(c.id);
-        const prog = calcProg(c.topicos || [], estudados);
-        return `
-          <article class="card ${isFocus ? 'focused' : ''}">
-            <div class="card-header">
-              <div>
-                ${isFocus ? '<span class="foco-pill">★ EM FOCO</span>' : ''}
-                <h2>${c.nome}</h2>
-                <div class="orgao-sub">${c.cargo}</div>
-              </div>
-              <span class="badge ${badgeClass(c.status)}">${c.status}</span>
-            </div>
-
-            <div class="meta-line">
-              <span><b>Área:</b> ${c.area} • <b>Banca:</b> ${c.banca}</span>
-              <span><b>Vagas:</b> ${c.vagas}</span>
-              <span><b>Salário:</b> ${c.salario || 'A confirmar'}</span>
-            </div>
-
-            <div class="dates-box">
-              <div><span>Inscrição</span><b>${c.inscricao || 'A confirmar'}</b></div>
-              <div><span>Isenção de taxa</span><b>${c.isencao || 'A confirmar'}</b></div>
-              <div><span>Documentação</span><b>${c.documentacao || 'A confirmar'}</b></div>
-              <div><span>Data da prova</span><b>${c.prova || 'A confirmar'}</b></div>
-            </div>
-
-            <div>
-              <div class="progress-label">
-                <span>Progresso sincronizado</span>
-                <span>${prog.feitos}/${prog.total} (${prog.pct}%)</span>
-              </div>
-              <div class="progress-bar"><div class="progress-fill" style="width:${prog.pct}%"></div></div>
-            </div>
-
-            <div class="card-actions">
-              <button class="btn ${isFocus ? 'btn-navy' : 'btn-soft'}" onclick="toggleFoco('${c.id}')">
-                ${isFocus ? '✓ Em foco' : '+ Focar'}
-              </button>
-              <button class="btn btn-sand" onclick="abrirModalImport('${c.id}')">
-                📄 Importar Edital
-              </button>
-            </div>
-            <div class="card-footer-links">
-              <button class="link-btn link-edit" onclick="abrirModalEditar('${c.id}')">✏️ Editar banca e datas</button>
-              <button class="link-btn link-del" onclick="remover('${c.id}')">Remover</button>
-            </div>
-          </article>
-        `;
+        const isFocus = focos.includes(c.id), prog = calcProg(c.topicos, est);
+        return `<article class="card ${isFocus ? 'focused' : ''}">
+          <div class="card-header"><div>${isFocus ? '<span class="foco-pill">★ EM FOCO</span>' : ''}<h2>${c.nome}</h2><div class="orgao-sub">${c.cargo}</div></div><span class="badge ${badgeClass(c.status)}">${c.status}</span></div>
+          <div class="meta-line"><span><b>Área:</b> ${c.area} • <b>Banca:</b> ${c.banca}</span><span><b>Vagas:</b> ${c.vagas}</span><span><b>Salário:</b> ${c.salario}</span></div>
+          <div class="dates-box"><div><span>Inscrição</span><b>${c.inscricao}</b></div><div><span>Isenção</span><b>${c.isencao}</b></div><div><span>Documentação</span><b>${c.documentacao}</b></div><div><span>Prova</span><b>${c.prova}</b></div></div>
+          <div><div class="progress-label"><span>Progresso sincronizado</span><span>${prog.feitos}/${prog.total} (${prog.pct}%)</span></div><div class="progress-bar"><div class="progress-fill" style="width:${prog.pct}%"></div></div></div>
+          <div class="card-actions"><button class="btn ${isFocus ? 'btn-navy' : 'btn-soft'}" onclick="toggleFoco('${c.id}')">${isFocus ? '✓ Em foco' : '+ Focar'}</button><button class="btn btn-sand" onclick="abrirModalImport('${c.id}')">📄 Importar PDF / Cargo</button></div>
+          <div class="card-footer-links"><button class="link-btn link-edit" onclick="abrirModalEditar('${c.id}')">✏️ Editar dados</button><button class="link-btn link-del" onclick="remover('${c.id}')">Remover</button></div>
+        </article>`;
       }).join('');
     }
 
     function renderSelects() {
-      const lista = carregarConcursos();
-      const selA = document.getElementById('comp-a');
-      const selB = document.getElementById('comp-b');
-      const valA = selA.value || (lista[0] && lista[0].id);
-      const valB = selB.value || (lista[1] && lista[1].id) || valA;
+      const lista = carregarConcursos(), selA = document.getElementById('comp-a'), selB = document.getElementById('comp-b');
+      const valA = selA.value || lista[0]?.id, valB = selB.value || lista[1]?.id || valA;
       const opts = lista.map(c => `<option value="${c.id}">${c.nome}</option>`).join('');
-      selA.innerHTML = opts;
-      selB.innerHTML = opts;
-      if (valA) selA.value = valA;
-      if (valB) selB.value = valB;
+      selA.innerHTML = opts; selB.innerHTML = opts;
+      if (valA) selA.value = valA; if (valB) selB.value = valB;
     }
 
-    function topicHtml(t, estudados, tag = '') {
-      const done = estudados.includes(norm(t));
-      const safe = t.replace(/'/g, "\\'");
-      return `
-        <label class="topic-item ${done ? 'done' : ''}">
-          <input type="checkbox" ${done ? 'checked' : ''} onchange="toggleEstudado('${safe}')" />
-          <span class="topic-name">${t}</span>
-          ${tag ? `<span class="shared-tag">${tag}</span>` : ''}
-        </label>
-      `;
-    }
+    const topicHtml = (t, est, tag = '') => {
+      const done = est.includes(norm(t)), safe = t.replace(/'/g, "\\'");
+      return `<label class="topic-item ${done ? 'done' : ''}"><input type="checkbox" ${done ? 'checked' : ''} onchange="toggleEstudado('${safe}')" /><span class="topic-name">${t}</span>${tag ? `<span class="shared-tag">${tag}</span>` : ''}</label>`;
+    };
 
     function renderComparador() {
-      const lista = carregarConcursos();
-      const estudados = carregarEstudados();
-      const a = lista.find(c => c.id === document.getElementById('comp-a').value);
-      const b = lista.find(c => c.id === document.getElementById('comp-b').value);
+      const lista = carregarConcursos(), est = carregarEstudados();
+      const a = lista.find(c => c.id === document.getElementById('comp-a').value), b = lista.find(c => c.id === document.getElementById('comp-b').value);
       if (!a || !b) return;
-
-      const setB = new Set((b.topicos || []).map(norm));
-      const setA = new Set((a.topicos || []).map(norm));
-      const comuns = (a.topicos || []).filter(t => setB.has(norm(t)));
-      const soA = (a.topicos || []).filter(t => !setB.has(norm(t)));
-      const soB = (b.topicos || []).filter(t => !setA.has(norm(t)));
-
+      const setB = new Set((b.topicos || []).map(norm)), setA = new Set((a.topicos || []).map(norm));
+      const comuns = (a.topicos || []).filter(t => setB.has(norm(t))), soA = (a.topicos || []).filter(t => !setB.has(norm(t))), soB = (b.topicos || []).filter(t => !setA.has(norm(t)));
       document.getElementById('compare-result').innerHTML = `
-        <div class="compare-col common">
-          <h3>🟢 Em comum (${comuns.length})</h3>
-          ${comuns.length ? comuns.map(t => topicHtml(t, estudados, 'Nos 2')).join('') : '<p style="font-size:0.8rem;color:var(--muted);">Nenhum tópico idêntico.</p>'}
-        </div>
-        <div class="compare-col only-a">
-          <h3>🔵 Só em ${a.nome} (${soA.length})</h3>
-          ${soA.length ? soA.map(t => topicHtml(t, estudados)).join('') : '<p style="font-size:0.8rem;color:var(--muted);">Tudo já está no outro.</p>'}
-        </div>
-        <div class="compare-col only-b">
-          <h3>🟠 Só em ${b.nome} (${soB.length})</h3>
-          ${soB.length ? soB.map(t => topicHtml(t, estudados)).join('') : '<p style="font-size:0.8rem;color:var(--muted);">Tudo já está no outro.</p>'}
-        </div>
-      `;
+        <div class="compare-col common"><h3>🟢 Em comum (${comuns.length})</h3>${comuns.map(t => topicHtml(t, est, 'Nos 2')).join('') || '<p style="color:var(--muted)">Nenhum.</p>'}</div>
+        <div class="compare-col only-a"><h3>🔵 Só em ${a.nome} (${soA.length})</h3>${soA.map(t => topicHtml(t, est)).join('') || '<p style="color:var(--muted)">Nenhum.</p>'}</div>
+        <div class="compare-col only-b"><h3>🟠 Só em ${b.nome} (${soB.length})</h3>${soB.map(t => topicHtml(t, est)).join('') || '<p style="color:var(--muted)">Nenhum.</p>'}</div>`;
     }
 
     function renderBanco() {
-      const lista = carregarConcursos();
-      const estudados = carregarEstudados();
-      const mapa = new Map();
-      lista.forEach(c => {
-        (c.topicos || []).forEach(t => {
-          const k = norm(t);
-          if (!mapa.has(k)) mapa.set(k, { texto: t, count: 0 });
-          mapa.get(k).count++;
-        });
-      });
+      const lista = carregarConcursos(), est = carregarEstudados(), mapa = new Map();
+      lista.forEach(c => (c.topicos || []).forEach(t => { const k = norm(t); if (!mapa.has(k)) mapa.set(k, { texto: t, count: 0 }); mapa.get(k).count++; }));
       const itens = Array.from(mapa.values()).sort((x, y) => y.count - x.count);
-      document.getElementById('shared-topics-list').innerHTML = `
-        <h3>Banco único de tópicos (${itens.length})</h3>
-        ${itens.map(i => topicHtml(i.texto, estudados, i.count > 1 ? `Em ${i.count} editais` : '')).join('')}
-      `;
+      document.getElementById('shared-topics-list').innerHTML = `<h3>Banco único (${itens.length})</h3>` + itens.map(i => topicHtml(i.texto, est, i.count > 1 ? `Em ${i.count} editais` : '')).join('');
     }
 
-    function renderTudo() {
-      renderRadar();
-      renderSelects();
-      renderComparador();
-      renderBanco();
-    }
+    function renderTudo() { renderRadar(); renderSelects(); renderComparador(); renderBanco(); }
     renderTudo();
   </script>
 </body>
