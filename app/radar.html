@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>APROVA+ | Radar, Multi-Foco & Comparador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0b192c;
+      --navy-light: #132844;
+      --gold: #e8dcc8;
+      --gold-dark: #c9b593;
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --green: #0f766e;
+      --green-bg: #ccfbf1;
+      --blue: #1d4ed8;
+      --blue-bg: #dbeafe;
+      --amber: #b45309;
+      --amber-bg: #fef3c7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--navy);
+      color: #fff;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.12);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+    .brand span {
+      background: var(--gold);
+      color: var(--navy);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 1.1rem;
+    }
+    .header-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 15px;
+      cursor: pointer;
+      transition: 0.2s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-gold { background: var(--gold); color: var(--navy); }
+    .btn-gold:hover { background: var(--gold-dark); }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-navy:hover { background: var(--navy-light); }
+    .btn-soft { background: var(--bg); color: var(--navy); border: 1px solid var(--border); }
+    .btn-soft:hover { background: #e2e8f0; }
+
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* Abas */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      padding: 10px 18px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .tab-btn.active {
+      background: var(--navy);
+      color: var(--gold);
+      border-color: var(--navy);
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .hero h1 { font-size: 1.4rem; color: var(--navy); margin-bottom: 4px; }
+    .hero p { color: var(--muted); font-size: 0.92rem; }
+    .focus-chips { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+    .focus-chip {
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .toolbar input, .toolbar select {
+      font-family: inherit;
+      padding: 10px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fff;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+    .toolbar input { flex: 1; min-width: 220px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card.focused {
+      border: 2px solid var(--navy);
+      background: #fafbfc;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .badge-aberto { background: var(--green-bg); color: var(--green); }
+    .badge-previsto { background: var(--amber-bg); color: var(--amber); }
+    .badge-autorizado { background: var(--blue-bg); color: var(--blue); }
+
+    .card h2 { font-size: 1.12rem; color: var(--navy); margin-top: 4px; }
+    .card .orgao-sub { font-size: 0.84rem; color: var(--muted); }
+
+    .meta {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      font-size: 0.83rem;
+      background: var(--bg);
+      padding: 12px;
+      border-radius: 10px;
+    }
+    .meta div strong { display: block; color: var(--navy); font-size: 0.74rem; }
+
+    .progress-wrap { margin-top: 10px; }
+    .progress-label { display: flex; justify-content: space-between; font-size: 0.8rem; font-weight: 700; margin-bottom: 4px; color: var(--navy); }
+    .progress-bar { height: 8px; background: var(--border); border-radius: 999px; overflow: hidden; }
+    .progress-fill { height: 100%; background: var(--green); border-radius: 999px; transition: width 0.25s; }
+
+    .card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .card-actions .btn { flex: 1; justify-content: center; font-size: 0.82rem; padding: 9px 10px; }
+    .foco-pill {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+
+    /* Comparador */
+    .compare-controls {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+      margin-bottom: 20px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      align-items: flex-end;
+    }
+    .compare-controls .field { flex: 1; min-width: 220px; margin-bottom: 0; }
+    .compare-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 18px;
+    }
+    .compare-col {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .compare-col.common { border-top: 4px solid var(--green); }
+    .compare-col.only-a { border-top: 4px solid var(--blue); }
+    .compare-col.only-b { border-top: 4px solid var(--amber); }
+    .compare-col h3 { font-size: 1rem; color: var(--navy); margin-bottom: 12px; }
+
+    .topic-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: #fff;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .topic-item:hover { background: #f8fafc; }
+    .topic-item.done {
+      background: #f0fdfa;
+      border-color: #99f6e4;
+    }
+    .topic-item.done .topic-name {
+      text-decoration: line-through;
+      color: var(--green);
+    }
+    .topic-item input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--green);
+      cursor: pointer;
+    }
+    .topic-name { font-size: 0.87rem; font-weight: 600; flex: 1; }
+    .shared-tag {
+      font-size: 0.68rem;
+      background: var(--green-bg);
+      color: var(--green);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 800;
+    }
+
+    /* Base de tópicos */
+    .add-topic-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .add-topic-row input {
+      flex: 1;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.85rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11,25,44,0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      background: #fff;
+      border-radius: 14px;
+      width: 100%;
+      max-width: 520px;
+      padding: 24px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    }
+    .modal h3 { color: var(--navy); margin-bottom: 14px; font-size: 1.2rem; }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 700; margin-bottom: 4px; color: var(--navy); }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      font-family: inherit;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+    .modal-footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+    .delete-link {
+      background: none;
+      border: none;
+      color: #dc2626;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">APROVA <span>+</span> <small style="font-size:0.85rem;font-weight:500;opacity:0.8;">Radar & Comparador</small></div>
+    <div class="header-actions">
+      <a href="index.html" class="btn btn-outline">← Voltar ao Meu Dia</a>
+      <button class="btn btn-gold" onclick="abrirModal()">+ Adicionar Concurso</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="tabs">
+      <button class="tab-btn active" onclick="mudarAba('radar', this)">📡 Radar & Multi-Foco</button>
+      <button class="tab-btn" onclick="mudarAba('comparar', this)">⚖️ Comparador de Editais</button>
+      <button class="tab-btn" onclick="mudarAba('progresso', this)">✅ Tópicos Compartilhados</button>
+    </nav>
+
+    <!-- ABA 1: RADAR & MULTI-FOCO -->
+    <section id="tab-radar" class="tab-panel active">
+      <div class="hero">
+        <div>
+          <h1>Concursos no Radar (Multi-Foco)</h1>
+          <p>Você pode ativar <strong>mais de um foco ao mesmo tempo</strong> (ex.: Receita Federal e ANPD juntos).</p>
+          <div id="focus-chips" class="focus-chips"></div>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input type="text" id="busca" placeholder="Buscar órgão, cargo ou banca..." oninput="renderTudo()" />
+        <select id="filtro-area" onchange="renderTudo()">
+          <option value="TODAS">Todas as áreas</option>
+          <option value="Fiscal">Área Fiscal</option>
+          <option value="Agências / Regulação">Agências / Regulação</option>
+          <option value="Tribunais">Tribunais</option>
+          <option value="Controle">Controle</option>
+          <option value="Outras">Outras</option>
+        </select>
+        <select id="filtro-status" onchange="renderTudo()">
+          <option value="TODOS">Todos os status</option>
+          <option value="Aberto">Inscrições Abertas</option>
+          <option value="Autorizado">Autorizado</option>
+          <option value="Previsto">Previsto</option>
+        </select>
+      </div>
+
+      <div id="lista-concursos" class="grid"></div>
+    </section>
+
+    <!-- ABA 2: COMPARADOR -->
+    <section id="tab-comparar" class="tab-panel">
+      <div class="hero">
+        <div>
+          <h1>Comparador Automático de Editais</h1>
+          <p>Compare dois concursos lado a lado. Ao marcar um tópico como estudado aqui, ele <strong>já marca como estudado em todos os outros editais</strong>.</p>
+        </div>
+      </div>
+
+      <div class="compare-controls">
+        <div class="field">
+          <label>Concurso A</label>
+          <select id="comp-a" onchange="renderComparador()"></select>
+        </div>
+        <div class="field">
+          <label>Concurso B</label>
+          <select id="comp-b" onchange="renderComparador()"></select>
+        </div>
+      </div>
+
+      <div id="compare-result" class="compare-grid"></div>
+    </section>
+
+    <!-- ABA 3: TÓPICOS COMPARTILHADOS -->
+    <section id="tab-progresso" class="tab-panel">
+      <div class="hero">
+        <div>
+          <h1>Banco Único de Estudos</h1>
+          <p>Tudo que você marcar aqui (ex.: <em>Direito Constitucional — Arts. 1º ao 10</em>) sincroniza automaticamente entre Receita Federal, ANPD e qualquer novo concurso que você adicionar.</p>
+        </div>
+      </div>
+      <div id="shared-topics-list" class="compare-col"></div>
+    </section>
+  </main>
+
+  <!-- Modal Novo Concurso -->
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <h3>Adicionar Concurso ao Radar</h3>
+      <form onsubmit="salvarConcurso(event)">
+        <div class="field">
+          <label>Órgão / Concurso *</label>
+          <input type="text" id="c-nome" required placeholder="Ex.: TCDF, SEFAZ-DF..." />
+        </div>
+        <div class="field">
+          <label>Cargo(s)</label>
+          <input type="text" id="c-cargo" placeholder="Ex.: Auditor-Fiscal / Analista" />
+        </div>
+        <div class="field">
+          <label>Área *</label>
+          <select id="c-area">
+            <option value="Fiscal">Fiscal</option>
+            <option value="Agências / Regulação">Agências / Regulação</option>
+            <option value="Tribunais">Tribunais</option>
+            <option value="Controle">Controle</option>
+            <option value="Outras">Outras</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Status *</label>
+          <select id="c-status">
+            <option value="Aberto">Aberto</option>
+            <option value="Autorizado">Autorizado</option>
+            <option value="Previsto">Previsto</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Banca</label>
+          <input type="text" id="c-banca" placeholder="Ex.: FGV, Cebraspe, A definir..." />
+        </div>
+        <div class="field">
+          <label>Vagas / Remuneração</label>
+          <input type="text" id="c-vagas" placeholder="Ex.: 230 vagas • R$ 21.000" />
+        </div>
+        <div class="field">
+          <label>Tópicos do Edital (um por linha — para comparar e sincronizar)</label>
+          <textarea id="c-topicos" rows="5" placeholder="Direito Constitucional — Arts. 1º ao 10&#10;Direito Administrativo — Princípios&#10;Língua Portuguesa — Interpretação"></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-soft" onclick="fecharModal()">Cancelar</button>
+          <button type="submit" class="btn btn-navy">Salvar no Radar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const CONCURSOS_KEY = 'aprovamais_radar_concursos_v2';
+    const FOCOS_KEY = 'aprovamais_radar_focos_v2';
+    const ESTUDADOS_KEY = 'aprovamais_topicos_estudados_v1';
+
+    const INICIAIS = [
+      {
+        id: 'rfb',
+        nome: 'Receita Federal do Brasil (RFB)',
+        cargo: 'Auditor-Fiscal / Analista-Tributário',
+        area: 'Fiscal',
+        status: 'Previsto',
+        banca: 'A definir',
+        vagas: 'A confirmar',
+        topicos: [
+          'Direito Constitucional — Arts. 1º ao 10',
+          'Direito Constitucional — Arts. 11 ao 17',
+          'Direito Administrativo — Princípios e Poderes',
+          'Direito Administrativo — Lei 14.133/2021 (Licitações)',
+          'Língua Portuguesa — Interpretação e Gramática',
+          'Direito Tributário — Sistema Tributário Nacional (CTN)',
+          'Contabilidade Geral e Avançada',
+          'Comércio Internacional e Legislação Aduaneira'
+        ]
+      },
+      {
+        id: 'anpd',
+        nome: 'ANPD — Autoridade Nacional de Proteção de Dados',
+        cargo: 'Especialista / Analista em Regulação e Dados',
+        area: 'Agências / Regulação',
+        status: 'Previsto',
+        banca: 'A definir',
+        vagas: 'A confirmar',
+        topicos: [
+          'Direito Constitucional — Arts. 1º ao 10',
+          'Direito Administrativo — Princípios e Poderes',
+          'Direito Administrativo — Lei 14.133/2021 (Licitações)',
+          'Língua Portuguesa — Interpretação e Gramática',
+          'LGPD — Lei 13.709/2018 (Completa)',
+          'Segurança da Informação e Governança de Dados',
+          'Regulação e Agências Reguladoras'
+        ]
+      }
+    ];
+
+    function norm(texto) {
+      return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    }
+
+    function carregarConcursos() {
+      const salvo = localStorage.getItem(CONCURSOS_KEY);
+      if (salvo) {
+        try { return JSON.parse(salvo); } catch (e) {}
+      }
+      localStorage.setItem(CONCURSOS_KEY, JSON.stringify(INICIAIS));
+      return [...INICIAIS];
+    }
+    function salvarConcursos(lista) {
+      localStorage.setItem(CONCURSOS_KEY, JSON.stringify(lista));
+    }
+
+    function carregarFocos() {
+      const salvo = localStorage.getItem(FOCOS_KEY);
+      if (salvo) {
+        try { return JSON.parse(salvo); } catch (e) {}
+      }
+      const padrao = ['rfb', 'anpd'];
+      localStorage.setItem(FOCOS_KEY, JSON.stringify(padrao));
+      return padrao;
+    }
+    function toggleFoco(id) {
+      let focos = carregarFocos();
+      if (focos.includes(id)) {
+        focos = focos.filter(f => f !== id);
+      } else {
+        focos.push(id);
+      }
+      localStorage.setItem(FOCOS_KEY, JSON.stringify(focos));
+      renderTudo();
+    }
+
+    function carregarEstudados() {
+      const salvo = localStorage.getItem(ESTUDADOS_KEY);
+      if (salvo) {
+        try { return JSON.parse(salvo); } catch (e) {}
+      }
+      return [];
+    }
+    function toggleEstudado(topicoTexto) {
+      const chave = norm(topicoTexto);
+      let estudados = carregarEstudados();
+      if (estudados.includes(chave)) {
+        estudados = estudados.filter(x => x !== chave);
+      } else {
+        estudados.push(chave);
+      }
+      localStorage.setItem(ESTUDADOS_KEY, JSON.stringify(estudados));
+      renderTudo();
+    }
+
+    function mudarAba(aba, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById('tab-' + aba).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function abrirModal() { document.getElementById('modal').classList.add('open'); }
+    function fecharModal() { document.getElementById('modal').classList.remove('open'); }
+
+    function salvarConcurso(e) {
+      e.preventDefault();
+      const lista = carregarConcursos();
+      const rawTopicos = document.getElementById('c-topicos').value
+        .split('\n')
+        .map(t => t.trim())
+        .filter(Boolean);
+
+      const novo = {
+        id: 'c_' + Date.now(),
+        nome: document.getElementById('c-nome').value.trim(),
+        cargo: document.getElementById('c-cargo').value.trim() || 'Cargo a definir',
+        area: document.getElementById('c-area').value,
+        status: document.getElementById('c-status').value,
+        banca: document.getElementById('c-banca').value.trim() || 'A definir',
+        vagas: document.getElementById('c-vagas').value.trim() || 'A confirmar',
+        topicos: rawTopicos.length ? rawTopicos : ['Direito Constitucional — Arts. 1º ao 10', 'Língua Portuguesa — Interpretação e Gramática']
+      };
+      lista.unshift(novo);
+      salvarConcursos(lista);
+      e.target.reset();
+      fecharModal();
+      renderTudo();
+    }
+
+    function adicionarTopicoAoConcurso(concursoId) {
+      const input = document.getElementById('add-t-' + concursoId);
+      const valor = input.value.trim();
+      if (!valor) return;
+      const lista = carregarConcursos();
+      const c = lista.find(x => x.id === concursoId);
+      if (c && !c.topicos.some(t => norm(t) === norm(valor))) {
+        c.topicos.push(valor);
+        salvarConcursos(lista);
+      }
+      input.value = '';
+      renderTudo();
+    }
+
+    function remover(id) {
+      if (!confirm('Remover este concurso do radar?')) return;
+      salvarConcursos(carregarConcursos().filter(c => c.id !== id));
+      const focos = carregarFocos().filter(f => f !== id);
+      localStorage.setItem(FOCOS_KEY, JSON.stringify(focos));
+      renderTudo();
+    }
+
+    function badgeClass(s) {
+      if (s === 'Aberto') return 'badge-aberto';
+      if (s === 'Autorizado') return 'badge-autorizado';
+      return 'badge-previsto';
+    }
+
+    function calcProgresso(topicos, estudados) {
+      if (!topicos || !topicos.length) return { feitos: 0, total: 0, pct: 0 };
+      const feitos = topicos.filter(t => estudados.includes(norm(t))).length;
+      return { feitos, total: topicos.length, pct: Math.round((feitos / topicos.length) * 100) };
+    }
+
+    function renderRadar() {
+      const lista = carregarConcursos();
+      const focos = carregarFocos();
+      const estudados = carregarEstudados();
+
+      const chipsEl = document.getElementById('focus-chips');
+      const ativos = lista.filter(c => focos.includes(c.id));
+      chipsEl.innerHTML = ativos.length
+        ? ativos.map(c => `<span class="focus-chip">★ ${c.nome}</span>`).join('')
+        : `<span style="font-size:0.84rem;color:var(--muted);">Nenhum foco ativo ainda — clique em "+ Ativar Foco" nos cards abaixo.</span>`;
+
+      const q = document.getElementById('busca').value.toLowerCase();
+      const area = document.getElementById('filtro-area').value;
+      const status = document.getElementById('filtro-status').value;
+
+      const filtrados = lista.filter(c => {
+        const matchQ = !q || c.nome.toLowerCase().includes(q) || c.cargo.toLowerCase().includes(q) || c.banca.toLowerCase().includes(q);
+        return matchQ && (area === 'TODAS' || c.area === area) && (status === 'TODOS' || c.status === status);
+      });
+
+      document.getElementById('lista-concursos').innerHTML = filtrados.map(c => {
+        const isFocus = focos.includes(c.id);
+        const prog = calcProgresso(c.topicos || [], estudados);
+        return `
+          <article class="card ${isFocus ? 'focused' : ''}">
+            <div>
+              ${isFocus ? '<div class="foco-pill">★ EM FOCO</div>' : ''}
+              <div class="card-top">
+                <div>
+                  <h2>${c.nome}</h2>
+                  <div class="orgao-sub">${c.cargo}</div>
+                </div>
+                <span class="badge ${badgeClass(c.status)}">${c.status}</span>
+              </div>
+              <div class="meta" style="margin-top:12px;">
+                <div><strong>ÁREA</strong>${c.area}</div>
+                <div><strong>BANCA</strong>${c.banca}</div>
+                <div style="grid-column:1/-1;"><strong>VAGAS / INFO</strong>${c.vagas}</div>
+              </div>
+              <div class="progress-wrap">
+                <div class="progress-label">
+                  <span>Progresso sincronizado</span>
+                  <span>${prog.feitos}/${prog.total} (${prog.pct}%)</span>
+                </div>
+                <div class="progress-bar"><div class="progress-fill" style="width:${prog.pct}%"></div></div>
+              </div>
+              <div class="add-topic-row">
+                <input type="text" id="add-t-${c.id}" placeholder="Adicionar tópico ao edital..." onkeydown="if(event.key==='Enter') adicionarTopicoAoConcurso('${c.id}')" />
+                <button class="btn btn-soft" style="padding:6px 10px;" onclick="adicionarTopicoAoConcurso('${c.id}')">+</button>
+              </div>
+            </div>
+            <div>
+              <div class="card-actions">
+                <button class="btn ${isFocus ? 'btn-navy' : 'btn-soft'}" onclick="toggleFoco('${c.id}')">
+                  ${isFocus ? '✓ Em foco (clique p/ tirar)' : '+ Ativar Foco'}
+                </button>
+                <a class="btn btn-gold" href="index.html">Painel</a>
+              </div>
+              <div style="margin-top:8px;text-align:right;">
+                <button class="delete-link" onclick="remover('${c.id}')">Remover</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderSelectsComparador() {
+      const lista = carregarConcursos();
+      const selA = document.getElementById('comp-a');
+      const selB = document.getElementById('comp-b');
+      const valA = selA.value || (lista[0] && lista[0].id);
+      const valB = selB.value || (lista[1] && lista[1].id) || valA;
+
+      const opts = lista.map(c => `<option value="${c.id}">${c.nome}</option>`).join('');
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+      if (valA) selA.value = valA;
+      if (valB) selB.value = valB;
+    }
+
+    function renderTopicHtml(texto, estudados, extraTag = '') {
+      const done = estudados.includes(norm(texto));
+      const safe = texto.replace(/'/g, "\\'");
+      return `
+        <label class="topic-item ${done ? 'done' : ''}">
+          <input type="checkbox" ${done ? 'checked' : ''} onchange="toggleEstudado('${safe}')" />
+          <span class="topic-name">${texto}</span>
+          ${extraTag ? `<span class="shared-tag">${extraTag}</span>` : ''}
+        </label>
+      `;
+    }
+
+    function renderComparador() {
+      const lista = carregarConcursos();
+      const estudados = carregarEstudados();
+      const idA = document.getElementById('comp-a').value;
+      const idB = document.getElementById('comp-b').value;
+      const a = lista.find(c => c.id === idA);
+      const b = lista.find(c => c.id === idB);
+      if (!a || !b) return;
+
+      const setB = new Set((b.topicos || []).map(norm));
+      const setA = new Set((a.topicos || []).map(norm));
+
+      const comuns = (a.topicos || []).filter(t => setB.has(norm(t)));
+      const soA = (a.topicos || []).filter(t => !setB.has(norm(t)));
+      const soB = (b.topicos || []).filter(t => !setA.has(norm(t)));
+
+      document.getElementById('compare-result').innerHTML = `
+        <div class="compare-col common">
+          <h3>🟢 Em comum (${comuns.length}) — prioridade!</h3>
+          ${comuns.length ? comuns.map(t => renderTopicHtml(t, estudados, 'Nos 2 editais')).join('') : '<p style="font-size:0.85rem;color:var(--muted);">Nenhum tópico idêntico encontrado.</p>'}
+        </div>
+        <div class="compare-col only-a">
+          <h3>🔵 Só em ${a.nome} (${soA.length})</h3>
+          ${soA.length ? soA.map(t => renderTopicHtml(t, estudados)).join('') : '<p style="font-size:0.85rem;color:var(--muted);">Tudo já está coberto no outro edital.</p>'}
+        </div>
+        <div class="compare-col only-b">
+          <h3>🟠 Só em ${b.nome} (${soB.length})</h3>
+          ${soB.length ? soB.map(t => renderTopicHtml(t, estudados)).join('') : '<p style="font-size:0.85rem;color:var(--muted);">Tudo já está coberto no outro edital.</p>'}
+        </div>
+      `;
+    }
+
+    function renderBancoUnico() {
+      const lista = carregarConcursos();
+      const estudados = carregarEstudados();
+      const mapa = new Map();
+
+      lista.forEach(c => {
+        (c.topicos || []).forEach(t => {
+          const k = norm(t);
+          if (!mapa.has(k)) mapa.set(k, { texto: t, concursos: [] });
+          mapa.get(k).concursos.push(c.nome.split('—')[0].trim());
+        });
+      });
+
+      const itens = Array.from(mapa.values()).sort((x, y) => y.concursos.length - x.concursos.length);
+      document.getElementById('shared-topics-list').innerHTML = `
+        <h3>Todos os tópicos cadastrados (${itens.length})</h3>
+        ${itens.map(i => renderTopicHtml(i.texto, estudados, i.concursos.length > 1 ? `Em ${i.concursos.length} editais` : '')).join('')}
+      `;
+    }
+
+    function renderTudo() {
+      renderRadar();
+      renderSelectsComparador();
+      renderComparador();
+      renderBancoUnico();
+    }
+
+    renderTudo();
+  </script>
+</body>
+</html>
