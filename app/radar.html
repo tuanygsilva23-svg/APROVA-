@@ -66,7 +66,7 @@
       font-weight: 500;
       margin-left: 6px;
     }
-    .header-actions { display: flex; gap: 8px; }
+    .header-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
     .btn {
       font-family: inherit;
@@ -209,12 +209,12 @@
 
     .meta-line {
       display: flex;
-      flex-wrap: wrap;
-      gap: 5px 12px;
+      flex-direction: column;
+      gap: 4px;
       font-size: 0.76rem;
       color: var(--muted);
       background: var(--bg);
-      padding: 7px 10px;
+      padding: 8px 10px;
       border-radius: 8px;
     }
     .meta-line b { color: var(--navy); }
@@ -222,7 +222,7 @@
     .dates-box {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 5px 10px;
+      gap: 6px 10px;
       font-size: 0.74rem;
       border: 1px dashed var(--border);
       padding: 8px 10px;
@@ -279,7 +279,6 @@
     .link-edit { color: var(--navy); }
     .link-del { color: #dc2626; }
 
-    /* Comparador */
     .compare-controls {
       background: var(--card);
       border: 1px solid var(--border);
@@ -330,7 +329,6 @@
       font-weight: 800;
     }
 
-    /* Modais */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -385,6 +383,7 @@
     </div>
     <div class="header-actions">
       <a href="index.html" class="btn btn-outline">← Meu Dia</a>
+      <button class="btn btn-outline" onclick="restaurarPadrao()">↻ Restaurar Padrão</button>
       <button class="btn btn-sand" onclick="abrirModalNovo()">+ Novo Concurso</button>
     </div>
   </header>
@@ -450,7 +449,7 @@
         </div>
         <div class="field">
           <label>Cargo(s)</label>
-          <input type="text" id="c-cargo" placeholder="Ex.: Auditor-Fiscal / Analista" />
+          <input type="text" id="c-cargo" placeholder="Ex.: Auditor-Fiscal / Analista-Tributário" />
         </div>
         <div class="row-2">
           <div class="field">
@@ -478,36 +477,40 @@
             <input type="text" id="c-banca" placeholder="Ex.: FGV, Cebraspe" />
           </div>
           <div class="field">
-            <label>Vagas / Remuneração</label>
-            <input type="text" id="c-vagas" placeholder="Ex.: 230 vagas • R$ 21.000" />
+            <label>Vagas</label>
+            <input type="text" id="c-vagas" placeholder="Ex.: 146 vagas imediatas" />
           </div>
+        </div>
+        <div class="field">
+          <label>Salário inicial</label>
+          <input type="text" id="c-salario" placeholder="Ex.: R$ 22.921,71 (Auditor) / R$ 12.735,99 (Analista)" />
         </div>
 
         <div class="modal-section-title">📅 Cronograma do Edital</div>
         <div class="row-2">
           <div class="field">
             <label>Período de Inscrição</label>
-            <input type="text" id="c-inscricao" placeholder="Ex.: 10/01 a 10/02" />
+            <input type="text" id="c-inscricao" />
           </div>
           <div class="field">
             <label>Isenção de Taxa</label>
-            <input type="text" id="c-isencao" placeholder="Ex.: 10/01 a 15/01" />
+            <input type="text" id="c-isencao" />
           </div>
         </div>
         <div class="row-2">
           <div class="field">
             <label>Envio de Documentação</label>
-            <input type="text" id="c-documentacao" placeholder="Ex.: Até 20/02" />
+            <input type="text" id="c-documentacao" />
           </div>
           <div class="field">
             <label>Data da Prova</label>
-            <input type="text" id="c-prova" placeholder="Ex.: 26/04" />
+            <input type="text" id="c-prova" />
           </div>
         </div>
 
         <div class="field" id="wrap-topicos-modal">
           <label>Tópicos do Edital (um por linha)</label>
-          <textarea id="c-topicos" rows="3" placeholder="Direito Constitucional — Arts. 1º ao 10"></textarea>
+          <textarea id="c-topicos" rows="3"></textarea>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-soft" onclick="fecharModal('modal-concurso')">Cancelar</button>
@@ -524,7 +527,7 @@
       <p style="font-size:0.8rem;color:var(--muted);margin-bottom:10px;">
         Copie o conteúdo programático do PDF do edital e cole abaixo (um tópico por linha, ou separado por ponto e vírgula).
       </p>
-      <textarea id="import-text" rows="8" placeholder="Direito Constitucional — Arts. 1º ao 10&#10;Direito Administrativo — Licitações (Lei 14.133/2021)"></textarea>
+      <textarea id="import-text" rows="8"></textarea>
       <div class="modal-footer">
         <button type="button" class="btn btn-soft" onclick="fecharModal('modal-import')">Cancelar</button>
         <button type="button" class="btn btn-navy" onclick="confirmarImportacao()">Importar Tópicos</button>
@@ -533,8 +536,8 @@
   </div>
 
   <script>
-    const CONCURSOS_KEY = 'aprovamais_radar_concursos_v3';
-    const FOCOS_KEY = 'aprovamais_radar_focos_v3';
+    const CONCURSOS_KEY = 'aprovamais_radar_concursos_v4';
+    const FOCOS_KEY = 'aprovamais_radar_focos_v4';
     const ESTUDADOS_KEY = 'aprovamais_topicos_estudados_v1';
     let importTargetId = null;
     let editTargetId = null;
@@ -542,16 +545,17 @@
     const INICIAIS = [
       {
         id: 'rfb',
-        nome: 'Receita Federal (RFB)',
-        cargo: 'Auditor-Fiscal / Analista-Tributário',
+        nome: 'Receita Federal (RFB) — Edital nº 1/2026',
+        cargo: 'Auditor-Fiscal (30) / Analista-Tributário (116)',
         area: 'Fiscal',
-        status: 'Previsto',
+        status: 'Aberto',
         banca: 'FGV',
-        vagas: 'A confirmar',
-        inscricao: 'Informar data',
-        isencao: 'Informar data',
-        documentacao: 'Informar data',
-        prova: 'Informar data',
+        vagas: '146 vagas imediatas',
+        salario: 'R$ 22.921,71 (Auditor) / R$ 12.735,99 (Analista)',
+        inscricao: '21/12/2026 a 04/02/2027',
+        isencao: '21/12/2026 a 05/01/2027',
+        documentacao: 'Conforme edital / etapas',
+        prova: '21/03/2027',
         topicos: [
           'Direito Constitucional — Arts. 1º ao 10',
           'Direito Constitucional — Arts. 11 ao 17',
@@ -565,16 +569,17 @@
       },
       {
         id: 'anpd',
-        nome: 'ANPD',
-        cargo: 'Especialista / Analista em Regulação e Dados',
+        nome: 'ANPD — Edital nº 1/2026',
+        cargo: 'Especialista em Regulação de Proteção de Dados (4 áreas)',
         area: 'Agências / Regulação',
-        status: 'Previsto',
+        status: 'Aberto',
         banca: 'Cebraspe',
-        vagas: 'A confirmar',
-        inscricao: 'Informar data',
-        isencao: 'Informar data',
-        documentacao: 'Informar data',
-        prova: 'Informar data',
+        vagas: '50 vagas imediatas (até 286 c/ CR)',
+        salario: 'R$ 17.726,42 inicial (até R$ 29.119,71)',
+        inscricao: '28/12/2026 a 25/01/2027',
+        isencao: 'Conforme edital',
+        documentacao: 'Conforme edital / etapas',
+        prova: '18/04/2027',
         topicos: [
           'Direito Constitucional — Arts. 1º ao 10',
           'Direito Administrativo — Princípios e Poderes',
@@ -597,9 +602,16 @@
         if (s) return JSON.parse(s);
       } catch (e) {}
       localStorage.setItem(CONCURSOS_KEY, JSON.stringify(INICIAIS));
-      return [...INICIAIS];
+      return JSON.parse(JSON.stringify(INICIAIS));
     }
     function salvarConcursos(l) { localStorage.setItem(CONCURSOS_KEY, JSON.stringify(l)); }
+
+    function restaurarPadrao() {
+      if (!confirm('Restaurar Receita Federal e ANPD com os dados padrão do edital?')) return;
+      localStorage.setItem(CONCURSOS_KEY, JSON.stringify(INICIAIS));
+      localStorage.setItem(FOCOS_KEY, JSON.stringify(['rfb', 'anpd']));
+      renderTudo();
+    }
 
     function carregarFocos() {
       try {
@@ -645,17 +657,10 @@
       editTargetId = null;
       document.getElementById('modal-concurso-titulo').textContent = 'Adicionar Concurso';
       document.getElementById('wrap-topicos-modal').style.display = 'block';
-      document.getElementById('c-nome').value = '';
-      document.getElementById('c-cargo').value = '';
+      ['c-nome','c-cargo','c-banca','c-vagas','c-salario','c-inscricao','c-isencao','c-documentacao','c-prova','c-topicos']
+        .forEach(id => document.getElementById(id).value = '');
       document.getElementById('c-area').value = 'Fiscal';
-      document.getElementById('c-status').value = 'Previsto';
-      document.getElementById('c-banca').value = '';
-      document.getElementById('c-vagas').value = '';
-      document.getElementById('c-inscricao').value = '';
-      document.getElementById('c-isencao').value = '';
-      document.getElementById('c-documentacao').value = '';
-      document.getElementById('c-prova').value = '';
-      document.getElementById('c-topicos').value = '';
+      document.getElementById('c-status').value = 'Aberto';
       document.getElementById('modal-concurso').classList.add('open');
     }
 
@@ -668,9 +673,10 @@
       document.getElementById('c-nome').value = c.nome || '';
       document.getElementById('c-cargo').value = c.cargo || '';
       document.getElementById('c-area').value = c.area || 'Outras';
-      document.getElementById('c-status').value = c.status || 'Previsto';
+      document.getElementById('c-status').value = c.status || 'Aberto';
       document.getElementById('c-banca').value = c.banca || '';
       document.getElementById('c-vagas').value = c.vagas || '';
+      document.getElementById('c-salario').value = c.salario || '';
       document.getElementById('c-inscricao').value = c.inscricao || '';
       document.getElementById('c-isencao').value = c.isencao || '';
       document.getElementById('c-documentacao').value = c.documentacao || '';
@@ -712,15 +718,16 @@
       const lista = carregarConcursos();
       const dados = {
         nome: document.getElementById('c-nome').value.trim(),
-        cargo: document.getElementById('c-cargo').value.trim() || 'Cargo a definir',
+        cargo: document.getElementById('c-cargo').value.trim() || 'A confirmar',
         area: document.getElementById('c-area').value,
         status: document.getElementById('c-status').value,
         banca: document.getElementById('c-banca').value.trim() || 'A definir',
         vagas: document.getElementById('c-vagas').value.trim() || 'A confirmar',
-        inscricao: document.getElementById('c-inscricao').value.trim() || 'Informar data',
-        isencao: document.getElementById('c-isencao').value.trim() || 'Informar data',
-        documentacao: document.getElementById('c-documentacao').value.trim() || 'Informar data',
-        prova: document.getElementById('c-prova').value.trim() || 'Informar data'
+        salario: document.getElementById('c-salario').value.trim() || 'A confirmar',
+        inscricao: document.getElementById('c-inscricao').value.trim() || 'A confirmar',
+        isencao: document.getElementById('c-isencao').value.trim() || 'A confirmar',
+        documentacao: document.getElementById('c-documentacao').value.trim() || 'A confirmar',
+        prova: document.getElementById('c-prova').value.trim() || 'A confirmar'
       };
 
       if (editTargetId) {
@@ -766,7 +773,7 @@
 
       const ativos = lista.filter(c => focos.includes(c.id));
       document.getElementById('focus-chips').innerHTML = ativos.length
-        ? ativos.map(c => `<span class="focus-chip">★ ${c.nome}</span>`).join('')
+        ? ativos.map(c => `<span class="focus-chip">★ ${c.nome.split('—')[0].trim()}</span>`).join('')
         : `<span style="font-size:0.78rem;color:var(--muted);">Nenhum foco ativo</span>`;
 
       const q = document.getElementById('busca').value.toLowerCase();
@@ -794,16 +801,16 @@
             </div>
 
             <div class="meta-line">
-              <span><b>Área:</b> ${c.area}</span>
-              <span><b>Banca:</b> ${c.banca}</span>
+              <span><b>Área:</b> ${c.area} • <b>Banca:</b> ${c.banca}</span>
               <span><b>Vagas:</b> ${c.vagas}</span>
+              <span><b>Salário:</b> ${c.salario || 'A confirmar'}</span>
             </div>
 
             <div class="dates-box">
-              <div><span>Inscrição</span><b>${c.inscricao || 'Informar data'}</b></div>
-              <div><span>Isenção de taxa</span><b>${c.isencao || 'Informar data'}</b></div>
-              <div><span>Documentação</span><b>${c.documentacao || 'Informar data'}</b></div>
-              <div><span>Data da prova</span><b>${c.prova || 'Informar data'}</b></div>
+              <div><span>Inscrição</span><b>${c.inscricao || 'A confirmar'}</b></div>
+              <div><span>Isenção de taxa</span><b>${c.isencao || 'A confirmar'}</b></div>
+              <div><span>Documentação</span><b>${c.documentacao || 'A confirmar'}</b></div>
+              <div><span>Data da prova</span><b>${c.prova || 'A confirmar'}</b></div>
             </div>
 
             <div>
