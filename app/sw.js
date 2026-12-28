@@ -1,4 +1,4 @@
-const prefix='aprova21-'+self.registration.scope,cacheName=prefix+'-02c7f8bd6fceca08'
+const prefix='aprova21-'+self.registration.scope,cacheName=prefix+'-355323e6feaba893'
 const assets=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'].map(v=>new URL(v,self.registration.scope).href)
 const index=assets[0],root=self.registration.scope
 // A new worker can activate without reloading any open page or touching IndexedDB.
