@@ -30,9 +30,11 @@
   for(let i=0;i<cargos.length;i++){
    let h=cargos[i],chunk=tail.slice(h.index+h[0].length,cargos[i+1]?.index??tail.length),first=titles(chunk)[0];
    if(!first)continue;
-   const title=flatten(chunk.slice(0,first.index));
+   let title=flatten(chunk.slice(0,first.index)),body=chunk.slice(first.index).trim();
+   // Some long specializations wrap before the first subject, e.g. TECNOLOGIA DA / INFORMAÇÃO.
+   if(/\b(?:DA|DE|DO|DAS|DOS|E)$/i.test(title)){const continuation=body.match(/^([A-ZÀ-Ý]{2,30})[ \t]*\n/);if(continuation){title+=' '+continuation[1];body=body.slice(continuation[0].length).trim()}}
    if(!title||title.length>300)continue;
-   blocks.push({code:h[1],title,body:chunk.slice(first.index).trim()});
+   blocks.push({code:h[1],title,body});
   }
   const code=numberOfRole(role),q=fold(role);
   const exact=blocks.filter(a=>{
@@ -40,10 +42,11 @@
    const title=fold(a.title),special=fold(a.title.split(/FORMA[ÇC][ÃA]O\s*:/i).at(-1));
    return q&&(q===title||q===special||(q.split(' ').length>=2&&title.startsWith(q+' ')));
   });
-  if(exact.length!==1)return {error:'Informe o número do cargo conforme o edital. Cargos encontrados: '+blocks.map(a=>'Cargo '+a.code+' – '+a.title).join('; ')};
+  const roles=blocks.map(a=>'CARGO '+a.code+': '+a.title);
+  if(exact.length!==1)return {roles,error:'Informe o número do cargo conforme o edital. Cargos encontrados: '+blocks.map(a=>'Cargo '+a.code+' – '+a.title).join('; ')};
   let c=exact[0],common=text.slice(b.index+b[0].length,sp.index).trim();
   const label='CARGO '+c.code+': '+c.title;
-  return {role:label,program:'CONTEÚDO PROGRAMÁTICO — '+label+'\nCONHECIMENTOS BÁSICOS\n'+common+'\nCONHECIMENTOS ESPECÍFICOS\n'+c.body};
+  return {role:label,roles,program:'CONTEÚDO PROGRAMÁTICO — '+label+'\nCONHECIMENTOS BÁSICOS\n'+common+'\nCONHECIMENTOS ESPECÍFICOS\n'+c.body};
  }
  function parseNumbered(raw){
   const text=String(raw||'');
