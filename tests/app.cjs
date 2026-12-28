@@ -114,3 +114,21 @@ ctx.FileReader=ctx.TestFileReader
  assert(run("checkPdfBytes90(new TextEncoder().encode('\\n%PDF-1.4\\n')).length===10"))
  console.log('OK: PDF válido, fallback FileReader, vazio, formato inválido e tamanho incompleto')
 })().catch(e=>{console.error(e);process.exitCode=1})
+
+// Synthetic structured two-role notice. No user's PDF or data is committed.
+ctx.sampleEdPages=[
+ '1\nSECRETARIA DE TESTE\nEDITAL – Nº 1/2026\nCargo Nível de Escolaridade Requisitos Remuneração Inicial* Total de Vagas\nAnalista de Teste Nível Superior Diploma de graduação R$ 8.000,00 12\nTécnico de Teste Nível Médio Certificado de conclusão R$ 4.000,00 4\n*Fonte: referência fictícia',
+ 'O valor da taxa de inscrição será de R$ 100,00 (cem reais) para o cargo de Analista de Teste e R$ 50,00 (cinquenta reais) para o cargo de Técnico de Teste.\nAplicação das Provas Objetiva e Discursiva 12/05/2027',
+ 'ANEXO I – CONTEÚDO PROGRAMÁTICO\nANALISTA DE TESTE\nMÓDULO I – CONHECIMENTOS BÁSICOS\nLíngua Portuguesa : 1. Textos. 1.1. Interpretação. 2. Gramática.\nMÓDULO II – CONHECIMENTOS ESPECÍFICOS\nAdministração : 1. Planejamento. 1.1. Indicadores. 2. Processos.\nCONTEÚDO PROGRAMÁTICO - TÉCNICO DE TESTE\nMÓDULO I – CONHECIMENTOS BÁSICOS\nLíngua Portuguesa . 1. Textos. 2. Sintaxe.\nMÓDULO II – CONHECIMENTOS ESPECÍFICOS\nInformática . 1. Planilhas. 1.1. Fórmulas. 2. Redes.\nANEXO II – ATRIBUIÇÕES DOS CARGOS\nTexto não programático',
+ 'ANEXO IV – CRONOGRAMA PREVISTO\nEvento Data / Período\nPeríodo de inscrições 01/02/2027 a 10/02/2027\nSolicitação de isenção da taxa de inscrição 01/02/2027 a 03/02/2027\nPrazo final para pagamento da taxa de inscrição 11/02/2027\nAplicação das Provas Objetiva e Discursiva 12/05/2027'
+]
+assert(run(`(()=>{
+ const j={role:'Analista de Teste'},r=choose179(sampleEdPages.join('\\n'),{role:j.role},j),topics=parse75(r),m=extract1710(sampleEdPages,j.role)
+ return j.programInfo.disciplines===2&&topics.length===6&&!r.includes('TÉCNICO DE TESTE')&&!r.includes('ATRIBUIÇÕES')&&topics.some(x=>x.d==='Administração'&&x.num==='1.1'&&x.p.length===2&&x.section==='Conhecimentos específicos')&&m.values.salary==='8.000,00'&&m.values.vacancies==='12'&&m.values.fee==='100,00'&&m.values.registrationStart==='2027-02-01'&&m.values.registrationEnd==='2027-02-10'&&m.values.exemptionEnd==='2027-02-03'&&m.values.paymentDeadline==='2027-02-11'&&m.values.examDate==='2027-05-12'&&!m.values.workload
+})()`))
+assert(run(`(()=>{
+ const j={role:'Técnico de Teste'},r=choose179(sampleEdPages.join('\\n'),{role:j.role},j),topics=parse75(r),m=extract1710(sampleEdPages,j.role)
+ return j.programInfo.disciplines===2&&topics.some(x=>x.d==='Informática')&&!topics.some(x=>x.d==='Administração')&&m.values.salary==='4.000,00'&&m.values.vacancies==='4'&&m.values.fee==='50,00'
+})()`))
+assert.throws(()=>run("choose179(sampleEdPages.join('\\n'),{role:'Cargo inexistente'},{role:'Cargo inexistente'})"),/Cargo não localizado/)
+console.log('OK: anexo por cargo, títulos, hierarquia, tabela de vagas e cronograma')
