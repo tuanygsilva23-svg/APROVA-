@@ -8,7 +8,7 @@
   const numbered=editalLayout21.roleProgram(raw,'');
   if(numbered?.roles?.length)return numbered.roles;
   if(numbered?.error)return [];
-  return editalPlus21.findRoleProgram(raw,'')?.roles||[];
+  return editalPlus21.findRoleProgram(raw,'')?.roles||editalCore15.roleNames(raw);
  }
  // One compact source per contest, kept in a separate browser database, not in the backup.
  // Only the requested role is parsed. The popup keeps the original text temporarily in memory.
@@ -22,9 +22,9 @@
   if(!source.roles.includes(role))throw Error('Selecione um cargo identificado no PDF.');
   const job={role},program=choose179(source.pages.join('\n'),{},job);
   if(!job.programInfo||!same(job.programInfo.role,role))throw Error('Não foi possível delimitar este cargo com segurança.');
-  const {values,sources,schedule}=extract1710(source.pages,role);
+  const {values,sources,schedule,evidence,issues}=extract1710(source.pages,role);
   for(const k in sources)sources[k]=source.numbers[sources[k]-1]||sources[k];
-  return {role:job.programInfo.role,program,values:{...values,role:job.programInfo.role},sources,schedule:editalLayout21.mapSchedule(schedule,source.numbers)};
+  return {role:job.programInfo.role,program,values:{...values,role:job.programInfo.role},sources,evidence,issues,numbers:source.numbers,schedule:editalLayout21.mapSchedule(schedule,source.numbers)};
  }
  const dbName='aprova-role-source21',storeName='edital';
  function openDB(){return new Promise((resolve,reject)=>{
@@ -165,7 +165,7 @@
    const selected=entry(source,role),p=prepare(c,selected,source),groups=new Map();
    for(const r of p.rows){if(!groups.has(r.section))groups.set(r.section,new Map());let m=groups.get(r.section);m.set(r.d,(m.get(r.d)||0)+1)}
    const values=selected.values||{};
-   out.innerHTML='<h4>'+esc(selected.role)+'</h4><div class="line"><b>'+p.rows.length+' tópicos e subtópicos</b>'+ (values.salary?'<span>Remuneração: R$ '+esc(values.salary)+'</span>':'')+(values.vacancies?'<span>Vagas: '+esc(values.vacancies)+'</span>':'')+'</div>'+[...groups].map(([g,m])=>'<details open><summary>'+esc(g||'Conteúdo programático')+' · '+m.size+' disciplinas</summary><ul>'+[...m].map(([d,n])=>'<li>'+esc(d)+' · '+n+'</li>').join('')+'</ul></details>').join('')+'<p>'+p.matches.filter(Boolean).length+' conteúdos existentes compatíveis; '+p.retired.length+' conteúdos anteriores sairão do edital ativo. '+p.kept.length+' com registros serão preservados; os demais podem ser extraídos novamente da fonte.'+(p.plans.length?' '+p.plans.length+' atividades futuras incompatíveis serão guardadas no histórico; será necessário replanejar.':'')+'</p><button type="button" onclick="roleSwitch14.confirm('+i+')">'+(same(c.role,selected.role)?'Reimportar e substituir conteúdo deste cargo':'Confirmar troca de cargo')+'</button><div id="roleApply14" role="status"></div>';
+   out.innerHTML='<h4>'+esc(selected.role)+'</h4><div class="line"><b>'+p.rows.length+' tópicos e subtópicos</b>'+ (values.salary?'<span>Remuneração: R$ '+esc(values.salary)+'</span>':'')+(values.vacancies?'<span>Vagas: '+esc(values.vacancies)+'</span>':'')+'</div>'+editalCore15.evidenceHtml(selected.evidence,selected.issues,contestFields,selected.numbers)+[...groups].map(([g,m])=>'<details open><summary>'+esc(g||'Conteúdo programático')+' · '+m.size+' disciplinas</summary><ul>'+[...m].map(([d,n])=>'<li>'+esc(d)+' · '+n+'</li>').join('')+'</ul></details>').join('')+'<p>'+p.matches.filter(Boolean).length+' conteúdos existentes compatíveis; '+p.retired.length+' conteúdos anteriores sairão do edital ativo. '+p.kept.length+' com registros serão preservados; os demais podem ser extraídos novamente da fonte.'+(p.plans.length?' '+p.plans.length+' atividades futuras incompatíveis serão guardadas no histórico; será necessário replanejar.':'')+'</p><button type="button" onclick="roleSwitch14.confirm('+i+')">'+(same(c.role,selected.role)?'Reimportar e substituir conteúdo deste cargo':'Confirmar troca de cargo')+'</button><div id="roleApply14" role="status"></div>';
   }catch(e){out.textContent='Não foi possível conferir: '+e.message}
  }
  async function confirm(i){

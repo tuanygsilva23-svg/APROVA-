@@ -184,3 +184,19 @@ assert(run(`(()=>{
  assert(result)
  console.log('OK: fonte única compactada, troca de cargos, preservação de progresso, histórico e outros registros')
 })().catch(e=>{console.error(e);process.exitCode=1})
+
+// Different layout from the table and numbered-role fixtures: labeled information,
+// long-form dates, single-role modules, unknown organizer and no announced results.
+ctx.plainNotice=[
+ 'Órgão: Agência Fictícia de Testes\nSeleção pública para o cargo de Assistente de Pesquisa, com cadastro de reserva.\nBanca organizadora: Instituto de Seleção Exemplo\nRemuneração: R$ 5.200\nJornada semanal: 30 horas\nVagas: 15\nEscolaridade exigida: diploma de graduação em qualquer área\nTaxa de inscrição: R$ 80\nInscrições: 1 a 15 de fevereiro de 2027\nIsenção: 1 a 3 de fevereiro de 2027\nPrazo de pagamento: 16 de fevereiro de 2027\nProva objetiva: 25 de abril de 2027\nLocal da prova: Cidade Exemplo\nO resultado definitivo será divulgado oportunamente.',
+ 'ANEXO I – CONTEÚDO PROGRAMÁTICO\nCONHECIMENTOS GERAIS\nLÍNGUA PORTUGUESA: 1. Textos. 1.1. Interpretação. 2. Sintaxe.\nCONHECIMENTOS ESPECÍFICOS\nADMINISTRAÇÃO: 1. Planejamento. 2. Indicadores.\nANEXO II – ATRIBUIÇÕES\nNão é programa.'
+]
+assert(run(`(()=>{
+ const role='Assistente de Pesquisa',j={role},m=extract1710(plainNotice,role),v=m.values,raw=choose179(plainNotice.join('\\n'),{},j),r=parse75(raw)
+ return v.org==='Agência Fictícia de Testes'&&v.board==='Instituto de Seleção Exemplo'&&v.salary==='5.200,00'&&v.fee==='80,00'&&v.workload==='30 horas semanais'&&v.vacancies==='15'&&v.requirements.includes('diploma')&&v.registrationStart==='2027-02-01'&&v.registrationEnd==='2027-02-15'&&v.exemptionEnd==='2027-02-03'&&v.paymentDeadline==='2027-02-16'&&v.examDate==='2027-04-25'&&v.examPlace==='Cidade Exemplo'&&!v.resultFinal&&j.programInfo.disciplines===2&&r.length===5&&!raw.includes('ATRIBUIÇÕES')&&m.evidence.salary[0].page===1&&roleSwitch14.catalog(plainNotice,[1,2]).roles.length===1
+})()`))
+assert(run(`(()=>{
+ const m=extract1710([plainNotice[0]+'\\nRemuneração: R$ 9.900'], 'Assistente de Pesquisa');
+ return !m.values.salary&&m.issues.salary&&m.evidence.salary.length===2
+})()`))
+console.log('OK: nova banca, campos rotulados, datas por extenso, cargo único e conflitos de evidências')
