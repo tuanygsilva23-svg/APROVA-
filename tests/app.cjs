@@ -148,3 +148,39 @@ assert.throws(()=>run("choose179(numberedNotice.join('\\n'),{role:'Especialista'
 assert.throws(()=>run("choose179(numberedNotice.join('\\n'),{role:'Cargo 9'},{role:'Cargo 9'})"),/número do cargo/)
 assert(run(`(()=>{let j={role:'Qualquer formação'};return choose179(numberedNotice.join('\\n'),{},j).includes('GESTÃO PÚBLICA:')&&j.programInfo.role.startsWith('CARGO 2:')})()`))
 console.log('OK: conhecimentos comuns, número do cargo, cronograma conjunto, datas abreviadas e recursos distintos')
+
+// On-demand role switching: source contains a single set of PDF pages, never a saved program for every role.
+ctx.CompressionStream=globalThis.CompressionStream
+ctx.DecompressionStream=globalThis.DecompressionStream
+ctx.Response=globalThis.Response
+assert(run(`(()=>{
+ const source=roleSwitch14.catalog(sampleEdPages,[1,2,3,4])
+ if(source.roles.length!==2||source.entries||source.program||roleSwitch14.describe(source).pages)return false
+ const role=source.roles.find(v=>v.includes('ANALISTA')),e=roleSwitch14.entry(source,role)
+ return roleSwitch14.entryRows(e).length===6&&!e.program.includes('TÉCNICO DE TESTE')
+})()`))
+assert(run(`(()=>{
+ const before=JSON.stringify(s),n=names.slice(),cs=colors.slice()
+ try{
+ const source=roleSwitch14.catalog(sampleEdPages,[1,2,3,4])
+ const a=roleSwitch14.entry(source,source.roles[0]),b=roleSwitch14.entry(source,source.roles[1])
+ const c={id:'role-test',name:'Teste de troca',role:a.role,steps:{0:true},linked:[]}
+ s.contests.push(c)
+ roleSwitch14.applyPrepared(c,roleSwitch14.prepare(c,a,source))
+ const old=linked96(c),shared=old.find(t=>t.t==='Textos'),exclusive=old.find(t=>t.t==='Planejamento')
+ if(!shared||!exclusive)return false
+ shared.done=true;exclusive.done=true
+ s.logs.push({id:'history-role-test',topicId:exclusive.id,day:'2026-12-28',n:3,a:2,m:30})
+ s.plans.push({id:'scheduled-role-test',topicId:exclusive.id,day:'2099-01-01',done:false})
+ const p=roleSwitch14.prepare(c,b,source)
+ roleSwitch14.applyPrepared(c,p)
+ if(c.id!=='role-test'||c.steps[0]!==true||c.role!==b.role||c.salary!=='4.000,00'||!c.roleSource14||c.roleSource14.pages||linked96(c).some(t=>t.t==='Planejamento')||!linked96(c).some(t=>t.id===shared.id&&t.done)||!s.topics.find(t=>t.id===exclusive.id)?.contestId.startsWith('role-history:')||!s.logs.some(l=>l.topicId===exclusive.id)||s.plans.some(l=>l.id==='scheduled-role-test')||!c.roleHistory14.at(-1).futurePlans.length)return false
+ roleSwitch14.applyPrepared(c,roleSwitch14.prepare(c,a,source))
+ return linked96(c).some(t=>t.id===exclusive.id&&t.done)&&!linked96(c).some(t=>t.t==='Planilhas')&&Backup21.validate(s)===s
+ }finally{s=JSON.parse(before);names.splice(0,names.length,...n);colors.splice(0,colors.length,...cs);delete pdf75raw['role-test']}
+})()`))
+;(async()=>{
+ const result=await run(`(async()=>{const source=roleSwitch14.catalog(numberedNotice,[1,2,3]);const record=await roleSwitch14.encode(source),restored=await roleSwitch14.decode(record);return restored.roles.length===3&&JSON.stringify(restored.pages)===JSON.stringify(source.pages)&&!roleSwitch14.describe(restored).pages})()`)
+ assert(result)
+ console.log('OK: fonte única compactada, troca de cargos, preservação de progresso, histórico e outros registros')
+})().catch(e=>{console.error(e);process.exitCode=1})

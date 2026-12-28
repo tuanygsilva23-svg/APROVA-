@@ -36,12 +36,13 @@
    heads.push({title:title.trim(),start:before.lastIndexOf('\n')+1,module:m.index});
   }
   if(!heads.length)return null;
-  const matched=heads.filter(h=>matchesRole(role,h.title));
+  let matched=heads.filter(h=>matchesRole(role,h.title));
+  if(!matched.length&&/^(analista|auditor|tecnico|especialista|assistente)$/.test(fold(role)))matched=heads.filter(h=>fold(h.title).split(' ')[0]===fold(role));
   if(matched.length!==1)return {ambiguous:true,roles:heads.map(h=>h.title)};
   const h=matched[0],next=heads[heads.indexOf(h)+1];
   const program=body.slice(h.module,next?.start??body.length).trim();
   // Retain module and discipline titles exactly as printed, plus a readable selected-role header.
-  return {role:h.title,program:'CONTEÚDO PROGRAMÁTICO — '+h.title+'\n'+program};
+  return {role:h.title,roles:heads.map(h=>h.title),program:'CONTEÚDO PROGRAMÁTICO — '+h.title+'\n'+program};
  }
  function parseEdProgram(raw){
   let text=String(raw||'');
