@@ -1,8 +1,8 @@
 const crypto=globalThis.crypto??require('node:crypto').webcrypto
-const vm=require('vm'),fs=require('fs'),b=process.argv[2]?JSON.parse(fs.readFileSync(process.argv[2])):{},scripts=[...fs.readFileSync('APROVA-mais-v21-11.html','utf8').matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)]
+const vm=require('vm'),fs=require('fs'),b=process.argv[2]?JSON.parse(fs.readFileSync(process.argv[2])):{},scripts=[...fs.readFileSync(require('node:path').join(__dirname,'../app/index.html'),'utf8').matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)]
 let data=JSON.stringify(b),el=()=>new Proxy({style:{},options:[],dataset:{},children:[],classList:{add(){},remove(){},toggle(){},contains(){return false}},querySelector:()=>null,querySelectorAll:()=>[],innerHTML:'',textContent:'',value:'',getBoundingClientRect:()=>({width:800,height:200}),getContext:()=>null},{get:(o,k)=>k in o?o[k]:()=>{}})
 let els={},doc=el();doc.getElementById=k=>els[k]??=el();doc.createElement=el;doc.body=el();doc.documentElement=el();doc.head=el()
-doc.createTreeWalker=()=>({nextNode:()=>null});doc.querySelector=k=>k.includes('contest48')||k.includes('restore77')?null:el();let ctx={scrollTo(){},NodeFilter:{SHOW_TEXT:4},document:doc,console,storage187:{read:()=>data,write:x=>{data=x},mode:()=>'IndexedDB'},location:{protocol:'file:'},navigator:{},localStorage:{getItem:()=>null,setItem(){}},matchMedia:()=>({matches:false}),requestAnimationFrame(){},addEventListener(){},setInterval(){},setTimeout(){},alert(){},confirm:()=>true,MutationObserver:class{observe(){}},crypto,URL,Blob,structuredClone,performance,queueMicrotask(){},innerWidth:1280,innerHeight:900}
+doc.createTreeWalker=()=>({nextNode:()=>null});doc.querySelector=k=>k.includes('contest48')||k.includes('restore77')?null:el();let ctx={scrollTo(){},NodeFilter:{SHOW_TEXT:4},document:doc,console,storage187:{read:()=>data,write:x=>{data=x},mode:()=>'IndexedDB'},location:{protocol:'file:',search:''},navigator:{},localStorage:{getItem:()=>null,setItem(){}},matchMedia:()=>({matches:false}),requestAnimationFrame(){},addEventListener(){},setInterval(){},setTimeout(){},alert(){},confirm:()=>true,MutationObserver:class{observe(){}},crypto,URL,URLSearchParams,Blob,structuredClone,performance,queueMicrotask(){},innerWidth:1280,innerHeight:900}
 ctx.TextEncoder=TextEncoder;ctx.window=ctx;vm.createContext(ctx)
 let run=x=>vm.runInContext(x,ctx,{timeout:150000})
 const assert=require('assert')
@@ -73,3 +73,44 @@ if(process.argv[3]){
  })
 }
 console.log('OK: integração')
+// Radar: use only actual links and the same state as Meus concursos.
+assert(run(`(()=>{
+ const base=s.topics.find(t=>!t.contestId&&names[t.d]),old=s.contests
+ try {
+ s.contests=[{id:'test-a',name:'Concurso de Teste A',linked:[base.id],examDate:'2027-12-01',steps:{}},{id:'test-b',name:'Concurso de Teste B',linked:[base.id],examDate:'2027-12-02',steps:{}}]
+ const linked=radarPlus21.linkedTopics()
+ if(linked.length!==1||linked[0].owners.size!==2)return false
+ if(!cmp69.radarHtml().includes('Concurso de Teste A'))return false
+ go(menus.indexOf('Radar de Concursos'))
+ if(!$('view').innerHTML.includes('Concurso de Teste B'))return false
+ radarPlus21.tab(2)
+ if(!$('view').innerHTML.includes('Tópicos vinculados à mesma base'))return false
+ radarPlus21.tab(1)
+ if(!$('view').innerHTML.includes('Selecionar dois ou mais editais'))return false
+ return menus.filter(n=>n==='Radar de Concursos').length===1
+ }finally{s.contests=old;go(7)}
+})()`))
+if(b.contests)assert.deepStrictEqual(JSON.parse(run("JSON.stringify(s.contests.map(c=>c.id))")),b.contests.map(c=>c.id))
+console.log('OK: Radar com base única e três abas')
+ctx.File=globalThis.File||require('node:buffer').File
+ctx.Uint8Array=Uint8Array
+ctx.clearTimeout=clearTimeout
+ctx.setTimeout=setTimeout
+ctx.fakePdf=Buffer.from('%PDF-1.4\n% Synthetic header for byte-reader regression\n')
+ctx.TestFileReader=class {readAsArrayBuffer(file){Promise.resolve(Blob.prototype.arrayBuffer.call(file)).then(b=>{this.result=b;this.onload()},e=>{this.error=e;this.onerror()})}}
+ctx.FileReader=ctx.TestFileReader
+;(async()=>{
+ assert(await run(`(async()=>{
+ const file=new File([fakePdf],'fixture.pdf',{type:'application/pdf'})
+ const bytes=await readPdfBytes90(file,{})
+ if(bytes.length!==file.size)return false
+ file.arrayBuffer=()=>Promise.reject(Error('simulação: acesso indisponível'))
+ const fallback=await readPdfFresh90(file)
+ return fallback.length===file.size
+ })()`))
+ await assert.rejects(run("readPdfFresh90(new File([],'vazio.pdf'))"),/0 bytes/)
+ assert.throws(()=>run("checkPdfBytes90(new TextEncoder().encode('<html>erro</html>'))"),/PDF válido/)
+ assert.throws(()=>run("checkPdfBytes90(new TextEncoder().encode('%PDF-1.4'),100)"),/incompleta/)
+ assert(run("checkPdfBytes90(new TextEncoder().encode('\\n%PDF-1.4\\n')).length===10"))
+ console.log('OK: PDF válido, fallback FileReader, vazio, formato inválido e tamanho incompleto')
+})().catch(e=>{console.error(e);process.exitCode=1})

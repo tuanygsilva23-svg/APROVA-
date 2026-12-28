@@ -1,7 +1,9 @@
 from pathlib import Path
 if Path('data/original.json').read_bytes()!=Path('data/mestre.json').read_bytes():raise ValueError('Catálogos divergentes. Atualize catalog21 antes de gerar.')
 import json,base64,re
-def load(k):return Path('src/'+k+'.js').read_text()
+def load(k):
+    root=Path(k+'.js')
+    return (root if root.is_file() else Path('src/'+k+'.js')).read_text()
 data=''.join('<script type="application/json" id="data21-'+f.stem+'">'+json.dumps(json.loads(f.read_text()),separators=(',',':'),ensure_ascii=False).replace('<',r'\u003c')+'</script>' for f in sorted(Path('data').glob('*.json')) if f.stem!='original')
 for i,n in [('lib','pdf'),('worker','pdf.worker')]:
  data+='<script type="application/octet-stream" id="pdf-'+i+'21">'+base64.b64encode(Path('vendor/compat.js').read_bytes()+b'\n'+Path('vendor/'+n+'.min.mjs').read_bytes()).decode()+'</script>'
