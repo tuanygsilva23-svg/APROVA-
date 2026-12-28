@@ -132,3 +132,19 @@ assert(run(`(()=>{
 })()`))
 assert.throws(()=>run("choose179(sampleEdPages.join('\\n'),{role:'Cargo inexistente'},{role:'Cargo inexistente'})"),/Cargo não localizado/)
 console.log('OK: anexo por cargo, títulos, hierarquia, tabela de vagas e cronograma')
+
+// Synthetic common curriculum with numbered roles and a separate schedule annex.
+ctx.numberedNotice=[
+ '1\nCARGO 1: ESPECIALISTA – FORMAÇÃO: DIREITO\nCARGO 2: ESPECIALISTA – FORMAÇÃO: QUALQUER FORMAÇÃO',
+ '17.2.2 CONHECIMENTOS BÁSICOS PARA TODOS OS CARGOS\nLÍNGUA PORTUGUESA: 1 Textos. 1.1 Interpretação. 2 Gramática.\n17.2.3 CONHECIMENTOS ESPECÍFICOS\nCARGO 1: ESPECIALISTA – FORMAÇÃO: DIREITO\nDIREITO: 1 Contratos. 2 Recursos.\nCARGO 2: ESPECIALISTA – FORMAÇÃO: QUALQUER FORMAÇÃO\nGESTÃO PÚBLICA: 1 Planejamento. 1.1 Indicadores. 2 Governança.\nCARGO 3: ESPECIALISTA – FORMAÇÃO: TECNOLOGIA\nINFORMÁTICA: 1 Redes. 2 Sistemas.',
+ 'ANEXO I\nCRONOGRAMA PREVISTO\nAtividade Datas previstas\nPeríodo de solicitação de inscrições e de isenção da taxa de inscrição\n10/01/2027 a 20/01/2027\nConsulta à situação provisória da solicitação de isenção de taxa de inscrição\n23 a 25/1/2027\nPrazo para a interposição de recursos contra o resultado provisório da solicitação de isenção\n24 e 25/1/2027\nConsulta à situação final da solicitação de isenção de taxa de inscrição\n27/01/2027\nData final para o pagamento da taxa de inscrição\n30/01/2027\nAplicação das provas objetivas e discursiva\n01/03/2027\nPrazo para a interposição de recursos contra os gabaritos oficiais preliminares\n3 e 4/3/2027\nDivulgação dos gabaritos oficiais preliminares das provas objetivas\n04/03/2027\nDivulgação do resultado final nas provas objetivas\n15/03/2027\nANEXO II'
+]
+assert(run(`(()=>{
+ const j={role:'Cargo 2'},raw=choose179(numberedNotice.join('\\n'),{role:j.role},j),rows=parse75(raw),r=extract1710(numberedNotice,j.programInfo.role)
+ const v=r.values,cal=r.schedule
+ return rows.length===6&&rows.filter(x=>x.section==='Conhecimentos básicos').length===3&&rows.filter(x=>x.d==='Gestão Pública').length===3&&!raw.includes('INFORMÁTICA')&&!raw.includes('DIREITO:')&&j.programInfo.role.includes('CARGO 2')&&v.registrationStart==='2027-01-10'&&v.registrationEnd==='2027-01-20'&&v.exemptionStart===v.registrationStart&&v.exemptionEnd===v.registrationEnd&&v.exemptionResult==='2027-01-27'&&v.paymentDeadline==='2027-01-30'&&v.examDate==='2027-03-01'&&v.appealStart==='2027-03-03'&&v.appealEnd==='2027-03-04'&&v.answerPrelim==='2027-03-04'&&!v.resultFinal&&cal.length===9&&cal[1].start==='2027-01-23'&&cal[2].end==='2027-01-25'&&summaryDates1712({schedule21:cal}).includes('Cronograma do edital · 9 eventos')&&editalLayout21.mapSchedule(cal,[15,16,73])[0].page===73
+})()`))
+assert.throws(()=>run("choose179(numberedNotice.join('\\n'),{role:'Especialista'},{role:'Especialista'})"),/número do cargo/)
+assert.throws(()=>run("choose179(numberedNotice.join('\\n'),{role:'Cargo 9'},{role:'Cargo 9'})"),/número do cargo/)
+assert(run(`(()=>{let j={role:'Qualquer formação'};return choose179(numberedNotice.join('\\n'),{},j).includes('GESTÃO PÚBLICA:')&&j.programInfo.role.startsWith('CARGO 2:')})()`))
+console.log('OK: conhecimentos comuns, número do cargo, cronograma conjunto, datas abreviadas e recursos distintos')

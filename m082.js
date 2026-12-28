@@ -11,16 +11,16 @@ function bulk34(i,j,ids,checked){let x=draft77(i).rows[j];x.ids=checked?[...new 
 const listOld34=list77;list77=function(i,j){listOld34(i,j);let el=$('list77'+j),x=draft77(i).rows[j],d=$('disc77'+j).value;if(!el)return;let pool=s.topics.filter(t=>!t.contestId&&(d===''||+t.d===+d)),groups=new Map();for(let t of pool){let p=path83(t);for(let k of laws34(p.join(' › '))){let title=p.find(z=>laws34(z).includes(k))||k;if(!groups.has(k))groups.set(k,{title,ids:[]});groups.get(k).ids.push(t.id)}}let box=document.createElement('div');box.className='bulk34';function add(title,ids){let l=document.createElement('label'),b=document.createElement('input');b.type='checkbox';b.checked=ids.every(id=>x.ids.includes(id));b.indeterminate=!b.checked&&ids.some(id=>x.ids.includes(id));b.onchange=()=>bulk34(i,j,ids,b.checked);l.append(b,document.createTextNode(' '+title+' ('+ids.length+')'));box.append(l)}if(d!==''&&pool.length)add('Selecionar disciplina completa',pool.map(t=>t.id));for(let g of groups.values())add('Norma completa — '+g.title,g.ids);if(box.childNodes.length)el.prepend(box);for(let det of el.querySelectorAll('details.macro114')){let inputs=[...det.querySelectorAll('input[type=checkbox]')],b=document.createElement('input');b.type='checkbox';b.checked=inputs.every(e=>e.checked);b.indeterminate=!b.checked&&inputs.some(e=>e.checked);b.title='Selecionar grupo exibido';b.onclick=e=>e.stopPropagation();b.onchange=()=>{for(let a of inputs){a.checked=b.checked;a.onchange?.()}list77(i,j)};det.querySelector('summary')?.prepend(b)} };
 // Replacement PDF: stage text and metadata, then explicitly apply; retain existing saved links/history.
 const editalOld34=edital96;edital96=function(c,i){return editalOld34(c,i).replace('<div id="preview61"></div>',`<details class="replace34"><summary>Substituir edital (PDF) / reanalisar</summary><input type="file" accept="application/pdf,.pdf" id="replaceFile34"><label>Páginas (opcional) <input id="replacePages34" placeholder="1-8, 39-45"></label><button onclick="replace34(${i})">Ler novo PDF</button><div id="replaceStatus34"></div></details><div id="preview61"></div>`)};
-function preview27(i,out,raw,values){
+function preview27(i,out,raw,values,meta={}){
  const c=s.contests[i],body=document.createElement('div'),form=document.createElement('details'),fields=[]
  let rows=[]
  const intro=document.createElement('p'),text=document.createElement('textarea'),edit=document.createElement('details'),again=document.createElement('button'),apply=document.createElement('button'),msg=document.createElement('p')
- form.innerHTML='<summary>Dados gerais · conferir campos marcados</summary>'
+ form.innerHTML='<summary>Dados gerais · conferir campos marcados</summary>';const calendar=document.createElement('div');calendar.innerHTML=editalLayout21.scheduleHtml(meta.schedule,true);calendar.hidden=!meta.schedule?.length
  for(const [key,label] of contestFields){
  if(!values[key])continue
  const line=document.createElement('label'),box=document.createElement('input')
  box.type='checkbox';box.checked=true
- line.append(box,document.createTextNode(' '+label+' · '+values[key]));form.append(line);fields.push([key,box])
+ line.append(box,document.createTextNode(' '+label+' · '+values[key]+(meta.sources?.[key]?' · pág. '+meta.sources[key]:'')));form.append(line);fields.push([key,box])
  }
  edit.innerHTML='<summary>Conferir ou corrigir o texto extraído</summary>'
  text.value=raw;text.rows=6;text.style.width='100%';edit.append(text)
@@ -54,7 +54,8 @@ function preview27(i,out,raw,values){
  if(apply.disabled||!rows.length||s.contests[i]!==c||jobs1711.has(c.id))return
  const d=draft77(i),patch={}
  for(const [k,b] of fields)if(b.checked&&String(values[k]??'').trim())patch[k]=values[k]
- if(!await ask18('Abrir '+rows.length+' itens no refinamento e aplicar '+Object.keys(patch).length+' campos gerais? O rascunho anterior será substituído. Os conteúdos consolidados e o histórico serão mantidos.'))return
+ if(calendar.querySelector('[data-ed-calendar]')?.checked&&meta.schedule?.length)patch.schedule21=meta.schedule;
+ if(!await ask18('Abrir '+rows.length+' itens no refinamento e aplicar '+Object.keys(patch).filter(k=>k!=='schedule21').length+' campos gerais'+(patch.schedule21?' e o cronograma':'')+'? O rascunho anterior será substituído. Os conteúdos consolidados e o histórico serão mantidos.'))return
  if(!out.isConnected||s.contests[i]!==c||jobs1711.has(c.id))return
  if(d.rows?.length&&!await ask18('Já existe um rascunho de refinamento. Substituir as edições desse rascunho pela nova análise?'))return
  apply.disabled=true
@@ -76,11 +77,11 @@ function preview27(i,out,raw,values){
  })
  }catch(e){msg.textContent='Falha ao preparar o refinamento. '+e.message;apply.disabled=false}
  }
- body.className='tree27';out.replaceChildren(intro,body,edit,again,form,apply,msg)
+ body.className='tree27';out.replaceChildren(intro,body,edit,again,form,calendar,apply,msg)
  const current=$('preview61')
  if(current&&!s.importDraft77?.[c.id]?.rows?.length)current.textContent=''
  analyze()
 }
-async function replace34(i){let c=s.contests[i],f=$('replaceFile34')?.files[0],out=$('replaceStatus34');if(!f||!out)return notify21('Selecione um PDF.');if(jobs1711.has(c.id))return notify21('Aguarde a análise atual.');try{out.textContent='Lendo PDF…';let lib=await timeout178(pdf21(),25000,'Leitor PDF');lib.GlobalWorkerOptions.workerSrc=worker21;let doc=await lib.getDocument({data:await readPdfBytes90(f)}).promise,job={pages:$('replacePages34').value,role:c.role||'',code:'',cancelled:false},pages=await pages177(doc,job,out),raw=choose179(pages.join('\n'),c,job);if(raw===null){out.textContent='Leitura cancelada.';return}if(!out.isConnected||s.contests[i]!==c)return;let {values}=extract1710(pages,c.role);preview27(i,out,raw||pages.join('\n'),values)}catch(e){out.textContent='PDF anterior preservado: '+e.message}}
+async function replace34(i){let c=s.contests[i],f=$('replaceFile34')?.files[0],out=$('replaceStatus34');if(!f||!out)return notify21('Selecione um PDF.');if(jobs1711.has(c.id))return notify21('Aguarde a análise atual.');try{out.textContent='Lendo PDF…';let lib=await timeout178(pdf21(),25000,'Leitor PDF');lib.GlobalWorkerOptions.workerSrc=worker21;let doc=await timeout178(lib.getDocument({data:await readPdfBytes90(f,$('replaceFile34'))}).promise,30000,'Abertura do PDF'),job={pages:$('replacePages34').value,role:c.role||'',code:'',cancelled:false},pages=await pages177(doc,job,out),raw=choose179(pages.join('\n'),c,job);if(raw===null){out.textContent='Leitura cancelada.';return}if(!out.isConnected||s.contests[i]!==c)return;let selectedRole=job.programInfo?.role||c.role,{values,sources,schedule}=extract1710(pages,selectedRole);for(const k in sources)sources[k]=job.numbers[sources[k]-1]||sources[k];if(job.programInfo?.role)values.role=job.programInfo.role;preview27(i,out,raw||pages.join('\n'),values,{sources,schedule:editalLayout21.mapSchedule(schedule,job.numbers)})}catch(e){out.textContent='PDF anterior preservado: '+e.message}}
 const extractOld34=extract1710;extract1710=function(pages,role){let r=extractOld34(pages,role);if(!r.values.workload)for(let [i,p] of pages.entries()){let m=p.match(/JORNADA DE TRABALHO(?:\s+DIURNA)?\s*:\s*([\s\S]{10,500}?)(?=\s*\d+(?:\.\d+)*\s+(?:DOS? |DAS? |[A-ZÁÉÍÓÚÇ]{4,})|\n\s*Banca:|$)/i);if(m){r.values.workload=m[1].replace(/\s+/g,' ').trim();r.sources.workload=i+1;break}}return r};
 
